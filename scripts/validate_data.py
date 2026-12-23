@@ -70,10 +70,27 @@ if isinstance(modul, dict):
         tide = river.get("tide", []) if isinstance(river, dict) else []
         check(f"pasang surut {river.get('name', '?') if isinstance(river, dict) else '?'}", isinstance(tide, list) and len(tide) > 0, f"{len(tide) if isinstance(tide, list) else 0} titik")
 
+locations = load("cuaca-locations.json")
+if isinstance(locations, dict):
+    location_areas = locations.get("areas", [])
+    village_codes = [v.get("adm4") for a in location_areas if isinstance(a, dict) for v in a.get("villages", []) if isinstance(v, dict)]
+    check("cuaca-locations.json: cakupan", len(location_areas) == 15 and len(village_codes) == 206, str(len(location_areas)) + " kecamatan; " + str(len(village_codes)) + " desa/kelurahan")
+    check("cuaca-locations.json: kode ADM4", len(set(village_codes)) == len(village_codes) and all(isinstance(x, str) and len(x.split(".")) == 4 for x in village_codes), "kode ADM4 unik dan lengkap")
 cuaca = load("cuaca.json")
 if isinstance(cuaca, dict):
     days, areas = cuaca.get("days"), cuaca.get("areas")
     check("cuaca.json: tanggal", valid_date(cuaca.get("asOf")), f"asOf={cuaca.get('asOf')}")
+    if cuaca.get("analysisDate"):
+        try:
+            from datetime import datetime
+            datetime.fromisoformat(cuaca["analysisDate"].replace("Z", "+00:00"))
+            timestamp_ok = True
+        except (TypeError, ValueError):
+            timestamp_ok = False
+        check("cuaca.json: waktu sumber BMKG", timestamp_ok, "analysisDate tersedia dan valid")
+    if cuaca.get("coverage"):
+        coverage = cuaca["coverage"]
+        check("cuaca.json: cakupan BMKG", coverage.get("districts") == 15 and coverage.get("villages") == 206, str(coverage.get("districts")) + " kecamatan; " + str(coverage.get("villages")) + " desa/kelurahan")
     check("cuaca.json: cakupan", isinstance(days, list) and len(days) > 0 and isinstance(areas, list) and len(areas) > 0, f"{len(areas) if isinstance(areas, list) else 0} area; {len(days) if isinstance(days, list) else 0} hari")
     if isinstance(days, list) and isinstance(areas, list):
         for area in areas:
