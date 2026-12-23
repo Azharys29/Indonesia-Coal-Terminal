@@ -32,7 +32,7 @@ def get_json(code):
         try:
             with urllib.request.urlopen(req, timeout=30) as response:
                 data = json.loads(response.read().decode("utf-8"))
-            if not instance(data, dict):
+            if not isinstance(data, dict):
                 raise ValueError("response is not a JSON object")
             return data
         except urllib.error.HTTPError as exc:
@@ -61,7 +61,7 @@ def extract(payload, area, village):
         if not isinstance(block, list) or not block: raise ValueError("empty forecast block")
         rows = []
         for item in block:
-            if not instance(item, dict) or not item.get("local_datetime"):
+            if not isinstance(item, dict) or not item.get("local_datetime"):
                 raise ValueError("missing local_datetime")
             code = int(item.get("weather"))
             desc = item.get("weather_desc") or LABELS.get(code)
