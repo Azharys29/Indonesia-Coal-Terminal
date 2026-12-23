@@ -122,6 +122,64 @@ def main():
             "countries":sum(1 for x in items),
             "records":sum(x["records"] for x in items),
         })
+    # Reconcile the four HS 2701 destination aggregates against the BPS monthly coal tables.
+    reconciliation = {
+        "status":"not_available",
+        "reference":"data/bps-ekspor.json; BPS tables 2323 (value) and 2324 (net weight)",
+        "tolerancePct":0.01,
+        "periodsCompared":[],
+        "note":"Only overlapping periods with complete BPS values are compared. BPS table values are rounded to 0.1 million US$ and 0.1 thousand tonnes."
+    }
+    bps_summary_path = ROOT / "data" / "bps-ekspor.json"
+    if bps_summary_path.exists():
+        try:
+            bps_summary = json.loads(bps_summary_path.read_text(encoding="utf-8"))
+            exim_by_period = defaultdict(lambda: {"valueUSD":0.0,"netWeightKg":0.0})
+            for (y,m,_country), values in monthly.items():
+                period = f"{y:04d}-{m:02d}"
+                exim_by_period[period]["valueUSD"] += values["valueUSD"]
+                exim_by_period[period]["netWeightKg"] += values["netWeightKg"]
+            comparisons = []
+            for bps_row in bps_summary.get("series", []):
+                period = bps_row.get("period")
+                exim_row = exim_by_period.get(period)
+                if not exim_row or not isinstance(bps_row.get("valueMillionUSD"), (int,float)) or not isinstance(bps_row.get("weightThousandTon"), (int,float)):
+                    continue
+                bps_value = bps_row["valueMillionUSD"] * 1_000_000
+                bps_weight = bps_row["weightThousandTon"] * 1_000_000
+                value_diff = exim_row["valueUSD"] - bps_value
+                weight_diff = exim_row["netWeightKg"] - bps_weight
+                value_pct = (value_diff / bps_value * 100) if bps_value else None
+                weight_pct = (weight_diff / bps_weight * 100) if bps_weight else None
+                comparisons.append({
+                    "period":period,
+                    "dataeximValueUSD":round(exim_row["valueUSD"],2),
+                    "bpsValueUSD":round(bps_value,2),
+                    "valueDifferenceUSD":round(value_diff,2),
+                    "valueDifferencePct":round(value_pct,6) if value_pct is not None else None,
+                    "dataeximNetWeightKg":round(exim_row["netWeightKg"],2),
+                    "bpsNetWeightKg":round(bps_weight,2),
+                    "weightDifferenceKg":round(weight_diff,2),
+                    "weightDifferencePct":round(weight_pct,6) if weight_pct is not None else None
+                })
+            reconciliation["periodsCompared"] = comparisons
+            if comparisons:
+                reconciliation["status"] = "reconciled" if all(
+                    x["valueDifferencePct"] is not None and x["weightDifferencePct"] is not None
+                    and abs(x["valueDifferencePct"]) <= reconciliation["tolerancePct"]
+                    and abs(x["weightDifferencePct"]) <= reconciliation["tolerancePct"]
+                    for x in comparisons
+                ) else "difference_above_tolerance"
+                reconciliation["periodStart"] = comparisons[0]["period"]
+                reconciliation["periodEnd"] = comparisons[-1]["period"]
+                reconciliation["maxAbsValueDifferencePct"] = round(max(abs(x["valueDifferencePct"] or 0) for x in comparisons),6)
+                reconciliation["maxAbsWeightDifferencePct"] = round(max(abs(x["weightDifferencePct"] or 0) for x in comparisons),6)
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            reconciliation["status"] = "comparison_error"
+            reconciliation["note"] += f" Comparison unavailable: {type(exc).__name__}"
+    else:
+        reconciliation["note"] += " BPS summary file not present at fetch time."
+
     payload = {
         "source":"Badan Pusat Statistik (BPS) — WebAPI Foreign Trade Data",
         "sourcePage":"https://www.bps.go.id/id/exim",
@@ -142,6 +200,7 @@ def main():
         "destinations":destinations,
         "monthlyDestinations":monthly_destinations,
         "recordCount":total_rows,
+        "reconciliation":reconciliation,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     serialized = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
