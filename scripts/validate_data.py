@@ -34,6 +34,12 @@ pasar = load("pasar.json")
 if isinstance(pasar, dict):
     check("pasar.json: struktur", all(k in pasar for k in ("updated", "periods", "hba", "australia", "log")), "field utama tersedia")
     check("pasar.json: tanggal", valid_date(pasar.get("updated")), f"updated={pasar.get('updated')}")
+    australia = pasar.get("australia")
+    check("pasar.json: harga Australia", isinstance(australia, list) and len(australia) > 0 and all(isinstance(row, list) and len(row) >= 2 and isinstance(row[0], str) and isinstance(row[1], (int, float)) and row[1] > 0 for row in australia), "seri harga dan nilai numerik tersedia")
+    if pasar.get("australiaAsOf"):
+        import re
+        asof_ok = bool(re.fullmatch(r"\\d{4}-\\d{2}", str(pasar["australiaAsOf"])))
+        check("pasar.json: periode sumber Australia", asof_ok, "format periode YYYY-MM")
     periods = pasar.get("periods", [])
     series = pasar.get("hba", {})
     check("pasar.json: seri HBA", isinstance(periods, list) and isinstance(series, dict) and bool(series), "periode dan seri tersedia")
