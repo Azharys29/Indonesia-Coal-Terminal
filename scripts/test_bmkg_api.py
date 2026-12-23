@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Smoke-test BMKG's documented open forecast endpoint against current ADM4 IDs."""
+# Trigger initial workflow run after registration.
 import json
 import sys
 import time
