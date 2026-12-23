@@ -1,0 +1,45 @@
+# Kebijakan pembaruan data — Indonesia Coal Terminal
+
+## Status implementasi (23 Desember 2026)
+
+Tahap pertama memasang pemeriksaan integritas otomatis. GitHub Actions menjalankannya setiap hari pukul 00.30 WIB dan dapat dijalankan manual dari tab **Actions**. Pemeriksaan ini **tidak mengubah JSON dan tidak mengklaim data menjadi lebih baru**.
+
+Pembaruan otomatis per modul belum diaktifkan karena setiap sumber memiliki metode akses, periode rilis, dan metadata yang berbeda. Mengganti angka hanya karena workflow berjalan akan menghasilkan tanggal pembaruan palsu.
+
+## Audit sumber dan langkah integrasi
+
+| Modul | Sumber rujukan saat ini | Frekuensi sumber | Status otomatisasi |
+|---|---|---|---|
+| HBA | Pengumuman Kementerian ESDM | Umumnya dua periode per bulan | Manual sampai tersedia feed/API resmi yang dapat diakses stabil |
+| Produksi, ekspor, domestik, cadangan | HEESI/ESDM; BPS untuk ekspor menurut HS dan negara | Bulanan/tahunan sesuai seri | Manual; perlu pemetaan definisi, HS, periode, dan endpoint resmi |
+| Harga batubara Australia | World Bank Commodity Markets / Pink Sheet | Bulanan | Belum diintegrasikan; perlu mengikat seri dan satuan secara eksplisit |
+| Emiten | Laporan keuangan, paparan publik, keterbukaan informasi BEI | Kuartalan/ketika ada keterbukaan | Manual; tidak mengambil angka dari media sebagai pengganti laporan primer |
+| Katalis | Sumber resmi dan berita yang ditautkan per item | Harian/ketika ada publikasi | Kurasi manual; tidak membuat berita atau sentimen otomatis |
+| Cuaca kecamatan | BMKG Data Terbuka | Prakiraan 3 hari, diperbarui 2 kali sehari | Belum diaktifkan: data saat ini hanya menyimpan kode kecamatan (ADM3), sedangkan endpoint prakiraan publik BMKG mensyaratkan kode desa/kelurahan (ADM4). Harus dipetakan ke desa representatif yang disetujui, bukan menebak kode |
+| Pasang surut Mahakam/Barito | Halaman BMKG Maritim/Stasiun Meteorologi yang dicantumkan | Mengikuti produk BMKG | Manual sampai tersedia endpoint data terbuka yang sesuai |
+
+## Aturan keselamatan data
+
+1. Jangan mengubah angka atau tanggal sumber jika pengambilan gagal.
+2. Simpan tanggal referensi sumber terpisah dari waktu workflow mengambil data.
+3. Jangan mencampur statistik ekspor BPS berbasis dokumen kepabeanan dengan statistik produksi/ekspor ESDM tanpa menjelaskan perbedaan cakupan.
+4. Simpan URL, nama sumber, periode referensi, satuan, dan waktu pengambilan untuk setiap seri yang diotomatisasi.
+5. Validasi struktur, nilai numerik, rentang tanggal, dan kelengkapan sebelum mengganti file yang sedang dipakai dashboard.
+6. Jika data baru tidak lolos validasi, pertahankan data terakhir yang valid dan laporkan kegagalan pada GitHub Actions.
+
+## Referensi teknis awal
+
+- BMKG Data Prakiraan Cuaca: https://www.bmkg.go.id/data/prakiraan-cuaca
+- BMKG Ketentuan Penggunaan: https://www.bmkg.go.id/ketentuan-penggunaan
+- BPS WebAPI: https://webapi.bps.go.id/developer/
+- BPS Ekspor-Impor: https://www.bps.go.id/id/exim
+- Kemendag Satu Data Perdagangan: https://satudata.kemendag.go.id/data-informasi/perdagangan-luar-negeri/ekspor-non-migas-komoditi
+- World Bank Commodity Markets: https://www.worldbank.org/en/research/commodity-markets
+
+## Tahap berikutnya
+
+1. Daftarkan aplikasi pada WebAPI BPS bila seri ekspor yang dibutuhkan tersedia di API dan ketentuan penggunaan sesuai.
+2. Tetapkan kode desa/kelurahan ADM4 yang mewakili setiap lokasi tambang untuk prakiraan BMKG, lalu uji respons API untuk seluruh lokasi.
+3. Integrasikan seri harga World Bank dengan definisi dan frekuensi yang cocok dengan grafik dashboard.
+4. Pertahankan HBA, emiten, berita, dan data tahunan sebagai pembaruan terkurasi sampai sumber primer menyediakan jalur otomatis yang dapat diverifikasi.
+5. Setelah masing-masing adapter lolos pengujian, baru aktifkan penulisan JSON otomatis dan tampilkan timestamp sumber di dashboard.
