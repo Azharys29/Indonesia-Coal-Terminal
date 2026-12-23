@@ -1,96 +1,61 @@
 #!/usr/bin/env python3
-"""Probe official BPS static-table detail and Excel links; never print API key."""
+"""Discover official BPS static-table IDs for coal export tables."""
 from __future__ import annotations
 import json, os, time
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
-BASE = "https://webapi.bps.go.id/v1/api/view"
+BASE = "https://webapi.bps.go.id/v1/api"
 KEY = os.environ.get("INDONESIA_COAL_TERMINAL", "").strip()
-TABLES = {
-    "2324": ("MjMyNCMy", "Berat bersih ekspor hasil tambang"),
-    "2323": ("MjMyMyMy", "Nilai ekspor hasil tambang"),
-}
+QUERIES = [
+    "Berat Bersih Ekspor Bulanan Hasil Tambang Menurut Komoditas Tidak Termasuk Migas",
+    "Nilai Ekspor Bulanan Hasil Tambang Menurut Komoditas Tidak Termasuk Migas",
+]
 
-def request_json(url: str):
+def get_json(url):
     last = None
-    for attempt, delay in enumerate((0, 1, 3, 6), 1):
+    for delay in (0, 1, 3):
         if delay:
             time.sleep(delay)
-        req = Request(url, headers={"User-Agent": "Indonesia-Coal-Terminal/1.0", "Accept": "application/json"})
+        req = Request(url, headers={"User-Agent":"Indonesia-Coal-Terminal/1.0","Accept":"application/json"})
         try:
-            with urlopen(req, timeout=45) as response:
-                raw = response.read()
-            return json.loads(raw.decode("utf-8-sig"))
-        except HTTPError as exc:
-            body = exc.read().decode("utf-8", "replace")[:350]
-            last = f"HTTP {exc.code}: {body}"
-            if exc.code not in (429, 500, 502, 503, 504):
-                break
-        except (URLError, TimeoutError, ValueError) as exc:
-            last = f"{type(exc).__name__}: {str(exc)[:250]}"
+            with urlopen(req, timeout=45) as r:
+                return json.loads(r.read().decode("utf-8-sig"))
+        except HTTPError as e:
+            last = f"HTTP {e.code}: {e.read().decode('utf-8','replace')[:250]}"
+            if e.code not in (429,500,502,503,504): break
+        except Exception as e:
+            last = f"{type(e).__name__}: {str(e)[:200]}"
     raise RuntimeError(last or "request failed")
 
-def find_excel(value):
-    if isinstance(value, dict):
-        for k, v in value.items():
-            if k.lower() == "excel" and isinstance(v, str):
-                return v
-            found = find_excel(v)
-            if found:
-                return found
-    elif isinstance(value, list):
-        for item in value:
-            found = find_excel(item)
-            if found:
-                return found
-    return None
+def data_items(payload):
+    data=payload.get("data")
+    if isinstance(data,list) and len(data)>1 and isinstance(data[1],list):
+        return data[1]
+    if isinstance(data,list):
+        return data
+    return []
 
 def main():
-    if not KEY:
-        raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
-    failed = False
-    for table_id, (encoded_id, label) in TABLES.items():
-        params = {"domain": "0000", "model": "tablestatistic", "lang": "ind", "id": encoded_id, "key": KEY}
-        url = BASE + "?" + urlencode(params)
+    if not KEY: raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
+    failed=False
+    for q in QUERIES:
+        params={"model":"statictable","domain":"0000","lang":"ind","key":KEY,"keyword":q}
+        url=BASE+"/list?"+urlencode(params)
         try:
-            payload = request_json(url)
-            status = payload.get("status")
-            print(f"TABLE {table_id} | {label} | api_status={status} | availability={payload.get('data-availability')}")
-            print(f"RESPONSE_FIELDS | {','.join(sorted(payload.keys()))}")
-            data = payload.get("data")
-            if status != "OK" or not data:
-                print("FAIL | BPS tidak mengembalikan data detail tabel")
-                failed = True
-                continue
-            excel_url = find_excel(data)
-            print(f"DATA_SHAPE | {type(data).__name__} | excel_link={'yes' if excel_url else 'no'}")
-            if not excel_url:
-                print("FAIL | respons tidak memuat tautan Excel")
-                failed = True
-                continue
-            if excel_url.startswith("//"):
-                excel_url = "https:" + excel_url
-            if not excel_url.startswith("https://"):
-                print("FAIL | tautan unduhan bukan HTTPS")
-                failed = True
-                continue
-            req = Request(excel_url, headers={"User-Agent": "Indonesia-Coal-Terminal/1.0"})
-            with urlopen(req, timeout=60) as response:
-                content = response.read()
-                ctype = response.headers.get("Content-Type", "")
-                disposition = response.headers.get("Content-Disposition", "")
-            print(f"DOWNLOAD | bytes={len(content)} | content_type={ctype} | disposition={disposition[:120]}")
-            if len(content) < 1000:
-                print("FAIL | berkas unduhan terlalu kecil")
-                failed = True
-        except Exception as exc:
-            print(f"FAIL | tabel {table_id} | {type(exc).__name__}: {str(exc)[:350]}")
-            failed = True
-    if failed:
-        raise SystemExit(1)
-    print("PASS | Kedua tabel BPS berhasil diakses dan berkas unduhannya terverifikasi. Data dashboard belum diubah.")
-
-if __name__ == "__main__":
-    main()
+            payload=get_json(url)
+            print(f"QUERY | {q[:44]} | status={payload.get('status')} | availability={payload.get('data-availability')}")
+            if payload.get("status")!="OK":
+                print("ERROR | "+str(payload.get("message",""))[:250]); failed=True; continue
+            items=data_items(payload)
+            print(f"ITEMS | {len(items)}")
+            for item in items:
+                if isinstance(item,dict):
+                    print("TABLE | "+json.dumps(item,ensure_ascii=False)[:900])
+            if not items: failed=True
+        except Exception as e:
+            print(f"FAIL | {type(e).__name__}: {str(e)[:300]}"); failed=True
+    if failed: raise SystemExit(1)
+    print("PASS | Daftar tabel statis BPS berhasil diakses; belum ada data dashboard yang diubah.")
+if __name__=="__main__": main()
