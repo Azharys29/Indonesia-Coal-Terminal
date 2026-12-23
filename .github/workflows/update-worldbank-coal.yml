@@ -1,0 +1,62 @@
+name: Update World Bank coal price
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test the World Bank workbook without changing pasar.json"
+        required: false
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_worldbank_coal.py"
+      - ".github/workflows/update-worldbank-coal.yml"
+  schedule:
+    # 09:00 WIB on days 5, 6, and 7 each month; update only when source changes.
+    - cron: "0 2 5-7 * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-worldbank-coal
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install workbook reader
+        run: pip install openpyxl==3.1.5
+      - name: Check updater syntax
+        run: python -m py_compile scripts/update_worldbank_coal.py
+      - name: Fetch and parse World Bank Pink Sheet
+        id: update
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/update_worldbank_coal.py --dry-run
+          else
+            python scripts/update_worldbank_coal.py
+          fi
+      - name: Validate dashboard data
+        if: ${{ inputs.dry_run != true }}
+        run: python scripts/validate_data.py
+      - name: Commit updated coal price
+        if: ${{ steps.update.outputs.changed == 'true' && inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pasar.json
+          git commit -m "Update World Bank Australian coal price"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
