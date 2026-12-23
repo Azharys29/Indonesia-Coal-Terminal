@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "source": "Kementerian Dalam Negeri administrative region codes, compiled in cahyadsn/wilayah",
+  "sourceUrl": "https://raw.githubusercontent.com/cahyadsn/wilayah/de2d06da1d965cf78c4e47d3e6df801b0262c1f6/db/wilayah.sql",
+  "sourceCommit": "de2d06da1d965cf78c4e47d3e6df801b0262c1f6",
+  "sourceBasis": "Kepmendagri No. 300.2.2-2138 Tahun 2025; repository README also references amendment No. 300.2.2-2430 Tahun 2025",
+  "sourceLastEdit": "2026-02-13",
+  "createdAt": "2026-12-23",
+  "note": "Seluruh desa/kelurahan dalam setiap kecamatan dimasukkan. Kode ADM4 dipakai untuk mengambil prakiraan BMKG; bukan satu desa representatif.",
+  "totalDistricts": 15,
+  "totalVillages": 206,
+  "areas": [
+    {
+      "kec": "Sangatta Utara",
+      "kab": "Kutai Timur",
+      "prov": "Kalimantan Timur",
+      "kode": "64.08.04",
+      "villages": [
+        {
+          "adm4": "64.08.04.1010",
+          "name": "Teluk Lingga"
+        },
+        {
+          "adm4": "64.08.04.2001",
+          "name": "Sangatta Utara"
+        },
+        {
+          "adm4": "64.08.04.2011",
+          "name": "Singa Gembara"
+        },
+        {
+          "adm4": "64.08.04.2012",
+          "name": "Swarga Bara"
+        }
+      ]
+    },
+    {
+      "kec": "Bengalon",
+      "kab": "Kutai Timur",
+      "prov": "Kalimantan Timur",
+      "kode": "64.08.09",
+      "villages": [
+        {
+          "adm4": "64.08.09.2001",
+          "name": "Sepaso"
+        },
+        {
+          "adm4": "64.08.09.2002",
+          "name": "Sekerat"
+        },
+        {
+          "adm4": "64.08.09.2003",
+          "name": "Keraitan"
+        },
+        {
+          "adm4": "64.08.09.2004",
+          "name": "Tepian Langsat"
+        },
+        {
+          "adm4": "64.08.09.2005",
+          "name": "Tebangan Lembak"
+        },
+        {
+          "adm4": "64.08.09.2006",
+          "name": "Sepaso Timur"
+        },
+        {
+          "adm4": "64.08.09.2007",
+          "name": "Sepaso Selatan"
+        },
+        {
+          "adm4": "64.08.09.2008",
+          "name": "Muara Bengalon"
+        },
+        {
+          "adm4": "64.08.09.2009",
+          "name": "Tepian Baru"
+        },
+        {
+          "adm4": "64.08.09.2010",
+          "name": "Tepian Indah"
+        },
+        {
+          "adm4": "64.08.09.2011",
+          "name": "Sepaso Barat"
+        }
+      ]
+    },
+    {
+      "kec": "Tabang",
+      "kab": "Kutai Kartanegara",
+      "prov": "Kalimantan Timur",
+      "kode": "64.02.12",
+      "villages": [
+        {
+          "adm4": "64.02.12.2001",
+          "name": "Gunung Sari"
+        },
+        {
+          "adm4": "64.02.12.2002",
+          "name": "Long Lalang"
+        },
+        {
+          "adm4": "64.02.12.2003",
+          "name": "Muara Ritan"
+        },
+        {
+          "adm4": "64.02.12.2004",
+          "name": "Buluk Sen"
+        },
+        {
+          "adm4": "64.02.12.2005",
+          "name": "Umaq Dian"
+        },
+        {
+          "adm4": "64.02.12.2006",
+          "name": "Muara Pedohon"
+        },
+        {
+          "adm4": "64.02.12.2007",
+          "name": "Bila Talang"
+        },
+        {
+          "adm4": "64.02.12.2008",
+          "name": "Kampung Baru"
+        },
+        {
+          "adm4": "64.02.12.2009",
+          "name": "Umaq Tukung"
+        },
+        {
+          "adm4": "64.02.12.2010",
+          "name": "Sidomulyo"
+        },
+        {
+          "adm4": "64.02.12.2011",
+          "name": "Umaq Bekuay"
+        },
+        {
+          "adm4": "64.02.12.2012",
+          "name": "Tabang Lama"
+        },
+        {
+          "adm4": "64.02.12.2013",
+          "name": "Muara Tiq"
+        },
+        {
+          "adm4": "64.02.12.2014",
+          "name": "Muara Salung"
+        },
+        {
+          "adm4": "64.02.12.2015",
+          "name": "Muara Kebaq"
+        },
+        {
+          "adm4": "64.02.12.2016",
+          "name": "Muara Belinau"
+        },
+        {
+          "adm4": "64.02.12.2017",
+          "name": "Muara Tubo"
+        },
+        {
+          "adm4": "64.02.12.2018",
+          "name": "Ritan Baru"
+        },
+        {
+          "adm4": "64.02.12.2019",
+          "name": "Tukung Ritan"
+        }
+      ]
+    },
+    {
+      "kec": "Tenggarong Seberang",
+      "kab": "Kutai Kartanegara",
+      "prov": "Kalimantan Timur",
+      "kode": "64.02.16",
+      "villages": [
+        {
+          "adm4": "64.02.16.2001",
+          "name": "Manunggal Jaya"
+        },
+        {
+          "adm4": "64.02.16.2002",
+          "name": "Bukit Raya"
+        },
+        {
+          "adm4": "64.02.16.2003",
+          "name": "Embalut"
+        },
+        {
+          "adm4": "64.02.16.2004",
+          "name": "Bangun Rejo"
+        },
+        {
+          "adm4": "64.02.16.2005",
+          "name": "Kerta Buana"
+        },
+        {
+          "adm4": "64.02.16.2006",
+          "name": "Separi"
+        },
+        {
+          "adm4": "64.02.16.2007",
+          "name": "Bukit Pariaman"
+        },
+        {
+          "adm4": "64.02.16.2008",
+          "name": "Bhuana Jaya"
+        },
+        {
+          "adm4": "64.02.16.2009",
+          "name": "Mulawarman"
+        },
+        {
+          "adm4": "64.02.16.2010",
+          "name": "Loa Ulung"
+        },
+        {
+          "adm4": "64.02.16.2011",
+          "name": "Loa Raya"
+        },
+        {
+          "adm4": "64.02.16.2012",
+          "name": "Perjiwa"
+        },
+        {
+          "adm4": "64.02.16.2013",
+          "name": "Teluk Dalam"
+        },
+        {
+          "adm4": "64.02.16.2014",
+          "name": "Loa Lepu"
+        },
+        {
+          "adm4": "64.02.16.2015",
+          "name": "Suka Maju"
+        },
+        {
+          "adm4": "64.02.16.2016",
+          "name": "Loa Pari"
+        },
+        {
+          "adm4": "64.02.16.2017",
+          "name": "Karang Tunggal"
+        },
+        {
+          "adm4": "64.02.16.2018",
+          "name": "Tanjung Batu"
+        }
+      ]
+    },
+    {
+      "kec": "Muara Lawa",
+      "kab": "Kutai Barat",
+      "prov": "Kalimantan Timur",
+      "kode": "64.07.09",
+      "villages": [
+        {
+          "adm4": "64.07.09.2001",
+          "name": "Muara Begai"
+        },
+        {
+          "adm4": "64.07.09.2002",
+          "name": "Lotaq"
+        },
+        {
+          "adm4": "64.07.09.2003",
+          "name": "Payang"
+        },
+        {
+          "adm4": "64.07.09.2004",
+          "name": "Dingin"
+        },
+        {
+          "adm4": "64.07.09.2005",
+          "name": "Muara Lawa"
+        },
+        {
+          "adm4": "64.07.09.2006",
+          "name": "Lambing"
+        },
+        {
+          "adm4": "64.07.09.2007",
+          "name": "Benggeris"
+        },
+        {
+          "adm4": "64.07.09.2008",
+          "name": "Cempedas"
+        }
+      ]
+    },
+    {
+      "kec": "Batu Sopang",
+      "kab": "Paser",
+      "prov": "Kalimantan Timur",
+      "kode": "64.01.01",
+      "villages": [
+        {
+          "adm4": "64.01.01.2009",
+          "name": "Samurangau"
+        },
+        {
+          "adm4": "64.01.01.2010",
+          "name": "Busui"
+        },
+        {
+          "adm4": "64.01.01.2011",
+          "name": "Batu Kajang"
+        },
+        {
+          "adm4": "64.01.01.2012",
+          "name": "Legai"
+        },
+        {
+          "adm4": "64.01.01.2013",
+          "name": "Sungai Terik"
+        },
+        {
+          "adm4": "64.01.01.2014",
+          "name": "Kasungai"
+        },
+        {
+          "adm4": "64.01.01.2015",
+          "name": "Rantau Buta"
+        },
+        {
+          "adm4": "64.01.01.2016",
+          "name": "Rantau Layung"
+        },
+        {
+          "adm4": "64.01.01.2017",
+          "name": "Songka"
+        }
+      ]
+    },
+    {
+      "kec": "Sambaliung",
+      "kab": "Berau",
+      "prov": "Kalimantan Timur",
+      "kode": "64.03.03",
+      "villages": [
+        {
+          "adm4": "64.03.03.1013",
+          "name": "Sambaliung"
+        },
+        {
+          "adm4": "64.03.03.2001",
+          "name": "Long Lanuk"
+        },
+        {
+          "adm4": "64.03.03.2002",
+          "name": "Tumbit Dayak"
+        },
+        {
+          "adm4": "64.03.03.2004",
+          "name": "Inaran"
+        },
+        {
+          "adm4": "64.03.03.2005",
+          "name": "Pegat Bukur"
+        },
+        {
+          "adm4": "64.03.03.2006",
+          "name": "Rantau Panjang"
+        },
+        {
+          "adm4": "64.03.03.2007",
+          "name": "Suaran"
+        },
+        {
+          "adm4": "64.03.03.2008",
+          "name": "Pilanjau"
+        },
+        {
+          "adm4": "64.03.03.2009",
+          "name": "Pesayan"
+        },
+        {
+          "adm4": "64.03.03.2010",
+          "name": "Sei Bebanir Bangun"
+        },
+        {
+          "adm4": "64.03.03.2011",
+          "name": "Gurimbang"
+        },
+        {
+          "adm4": "64.03.03.2012",
+          "name": "Sukan Tengah"
+        },
+        {
+          "adm4": "64.03.03.2014",
+          "name": "Tanjung Perangat"
+        },
+        {
+          "adm4": "64.03.03.2015",
+          "name": "Bena Baru"
+        }
+      ]
+    },
+    {
+      "kec": "Tanta",
+      "kab": "Tabalong",
+      "prov": "Kalimantan Selatan",
+      "kode": "63.09.03",
+      "villages": [
+        {
+          "adm4": "63.09.03.2001",
+          "name": "Murung Baru"
+        },
+        {
+          "adm4": "63.09.03.2002",
+          "name": "Lukbayur"
+        },
+        {
+          "adm4": "63.09.03.2003",
+          "name": "Walangkir"
+        },
+        {
+          "adm4": "63.09.03.2004",
+          "name": "Warukin"
+        },
+        {
+          "adm4": "63.09.03.2005",
+          "name": "Barimbun"
+        },
+        {
+          "adm4": "63.09.03.2006",
+          "name": "Mangkusip"
+        },
+        {
+          "adm4": "63.09.03.2007",
+          "name": "Pamarangan Kanan"
+        },
+        {
+          "adm4": "63.09.03.2008",
+          "name": "Pulau Ku'u"
+        },
+        {
+          "adm4": "63.09.03.2009",
+          "name": "Tanta"
+        },
+        {
+          "adm4": "63.09.03.2010",
+          "name": "Padang Panjang"
+        },
+        {
+          "adm4": "63.09.03.2011",
+          "name": "Puain Kanan"
+        },
+        {
+          "adm4": "63.09.03.2012",
+          "name": "Padangin"
+        },
+        {
+          "adm4": "63.09.03.2013",
+          "name": "Tamiyang"
+        },
+        {
+          "adm4": "63.09.03.2014",
+          "name": "Tanta Hulu"
+        }
+      ]
+    },
+    {
+      "kec": "Paringin",
+      "kab": "Balangan",
+      "prov": "Kalimantan Selatan",
+      "kode": "63.11.06",
+      "villages": [
+        {
+          "adm4": "63.11.06.1019",
+          "name": "Paringin Timur"
+        },
+        {
+          "adm4": "63.11.06.1023",
+          "name": "Paringin Kota"
+        },
+        {
+          "adm4": "63.11.06.2005",
+          "name": "Balang"
+        },
+        {
+          "adm4": "63.11.06.2006",
+          "name": "Kalahiang"
+        },
+        {
+          "adm4": "63.11.06.2007",
+          "name": "Lasung Batu"
+        },
+        {
+          "adm4": "63.11.06.2008",
+          "name": "Paran"
+        },
+        {
+          "adm4": "63.11.06.2009",
+          "name": "Layap"
+        },
+        {
+          "adm4": "63.11.06.2012",
+          "name": "Murung Ilung"
+        },
+        {
+          "adm4": "63.11.06.2013",
+          "name": "Mangkayahu"
+        },
+        {
+          "adm4": "63.11.06.2014",
+          "name": "Lok Batung"
+        },
+        {
+          "adm4": "63.11.06.2015",
+          "name": "Lamida Bawah"
+        },
+        {
+          "adm4": "63.11.06.2017",
+          "name": "Dahai"
+        },
+        {
+          "adm4": "63.11.06.2022",
+          "name": "Hujan Mas"
+        },
+        {
+          "adm4": "63.11.06.2024",
+          "name": "Babayau"
+        },
+        {
+          "adm4": "63.11.06.2034",
+          "name": "Balida"
+        },
+        {
+          "adm4": "63.11.06.2038",
+          "name": "Sungai Ketapi"
+        }
+      ]
+    },
+    {
+      "kec": "Satui",
+      "kab": "Tanah Bumbu",
+      "prov": "Kalimantan Selatan",
+      "kode": "63.10.04",
+      "villages": [
+        {
+          "adm4": "63.10.04.2003",
+          "name": "Setarap"
+        },
+        {
+          "adm4": "63.10.04.2004",
+          "name": "Satui Timur"
+        },
+        {
+          "adm4": "63.10.04.2005",
+          "name": "Sungaicuka"
+        },
+        {
+          "adm4": "63.10.04.2006",
+          "name": "Jombang"
+        },
+        {
+          "adm4": "63.10.04.2008",
+          "name": "Satui Barat"
+        },
+        {
+          "adm4": "63.10.04.2009",
+          "name": "Sekapuk"
+        },
+        {
+          "adm4": "63.10.04.2010",
+          "name": "Sungaidanau"
+        },
+        {
+          "adm4": "63.10.04.2011",
+          "name": "Wonorejo"
+        },
+        {
+          "adm4": "63.10.04.2012",
+          "name": "Sumber Makmur"
+        },
+        {
+          "adm4": "63.10.04.2013",
+          "name": "Tegal Sari"
+        },
+        {
+          "adm4": "63.10.04.2019",
+          "name": "Sumber Arum"
+        },
+        {
+          "adm4": "63.10.04.2022",
+          "name": "Sejahtera Mulia"
+        },
+        {
+          "adm4": "63.10.04.2023",
+          "name": "Al Kautsar"
+        },
+        {
+          "adm4": "63.10.04.2024",
+          "name": "Makmur Mulia"
+        },
+        {
+          "adm4": "63.10.04.2025",
+          "name": "Sinar Bulan"
+        },
+        {
+          "adm4": "63.10.04.2026",
+          "name": "Pandamaran Jaya"
+        },
+        {
+          "adm4": "63.10.04.2027",
+          "name": "Sido Rejo"
+        },
+        {
+          "adm4": "63.10.04.2028",
+          "name": "Beruntung Raya"
+        },
+        {
+          "adm4": "63.10.04.2029",
+          "name": "Barakat Mufakat"
+        },
+        {
+          "adm4": "63.10.04.2030",
+          "name": "Makmur Jaya"
+        }
+      ]
+    },
+    {
+      "kec": "Kusan Hulu",
+      "kab": "Tanah Bumbu",
+      "prov": "Kalimantan Selatan",
+      "kode": "63.10.05",
+      "villages": [
+        {
+          "adm4": "63.10.05.2001",
+          "name": "Lasung"
+        },
+        {
+          "adm4": "63.10.05.2002",
+          "name": "Manuntung"
+        },
+        {
+          "adm4": "63.10.05.2003",
+          "name": "Anjir Baru"
+        },
+        {
+          "adm4": "63.10.05.2004",
+          "name": "Binawara"
+        },
+        {
+          "adm4": "63.10.05.2005",
+          "name": "Pacakan"
+        },
+        {
+          "adm4": "63.10.05.2012",
+          "name": "Sungai Rukam"
+        },
+        {
+          "adm4": "63.10.05.2015",
+          "name": "Bakarangan"
+        },
+        {
+          "adm4": "63.10.05.2019",
+          "name": "Karang Mulya"
+        },
+        {
+          "adm4": "63.10.05.2020",
+          "name": "Harapan Jaya"
+        },
+        {
+          "adm4": "63.10.05.2021",
+          "name": "Wonorejo"
+        },
+        {
+          "adm4": "63.10.05.2022",
+          "name": "Karang Sari"
+        }
+      ]
+    },
+    {
+      "kec": "Lawang Kidul",
+      "kab": "Muara Enim",
+      "prov": "Sumatera Selatan",
+      "kode": "16.03.07",
+      "villages": [
+        {
+          "adm4": "16.03.07.1001",
+          "name": "Tanjung Enim"
+        },
+        {
+          "adm4": "16.03.07.1002",
+          "name": "Pasar Tanjung Enim"
+        },
+        {
+          "adm4": "16.03.07.1003",
+          "name": "Tanjung Enim Selatan"
+        },
+        {
+          "adm4": "16.03.07.2004",
+          "name": "Tegal Rejo"
+        },
+        {
+          "adm4": "16.03.07.2005",
+          "name": "Lingga"
+        },
+        {
+          "adm4": "16.03.07.2006",
+          "name": "Keban Agung"
+        },
+        {
+          "adm4": "16.03.07.2007",
+          "name": "Darmo"
+        }
+      ]
+    },
+    {
+      "kec": "Merapi Barat",
+      "kab": "Lahat",
+      "prov": "Sumatera Selatan",
+      "kode": "16.04.09",
+      "villages": [
+        {
+          "adm4": "16.04.09.2010",
+          "name": "Suka Cinta"
+        },
+        {
+          "adm4": "16.04.09.2011",
+          "name": "Gunung Agung"
+        },
+        {
+          "adm4": "16.04.09.2012",
+          "name": "Tanjung Pinang"
+        },
+        {
+          "adm4": "16.04.09.2013",
+          "name": "Suka Marga"
+        },
+        {
+          "adm4": "16.04.09.2014",
+          "name": "Payo"
+        },
+        {
+          "adm4": "16.04.09.2015",
+          "name": "Karang Endah"
+        },
+        {
+          "adm4": "16.04.09.2016",
+          "name": "Tanjung Telang"
+        },
+        {
+          "adm4": "16.04.09.2017",
+          "name": "Lubuk Kepayang"
+        },
+        {
+          "adm4": "16.04.09.2018",
+          "name": "Muara Temiang"
+        },
+        {
+          "adm4": "16.04.09.2019",
+          "name": "Ulak Pandan"
+        },
+        {
+          "adm4": "16.04.09.2020",
+          "name": "Negeri Agung"
+        },
+        {
+          "adm4": "16.04.09.2021",
+          "name": "Lebak Budi"
+        },
+        {
+          "adm4": "16.04.09.2022",
+          "name": "Tanjung Baru"
+        },
+        {
+          "adm4": "16.04.09.2023",
+          "name": "Kebur"
+        },
+        {
+          "adm4": "16.04.09.2024",
+          "name": "Telatang"
+        },
+        {
+          "adm4": "16.04.09.2025",
+          "name": "Muara Maung"
+        },
+        {
+          "adm4": "16.04.09.2026",
+          "name": "Merapi"
+        },
+        {
+          "adm4": "16.04.09.2040",
+          "name": "Purwosari"
+        },
+        {
+          "adm4": "16.04.09.2041",
+          "name": "Karang Rejo"
+        }
+      ]
+    },
+    {
+      "kec": "Montallat",
+      "kab": "Barito Utara",
+      "prov": "Kalimantan Tengah",
+      "kode": "62.05.01",
+      "villages": [
+        {
+          "adm4": "62.05.01.1001",
+          "name": "Montallat I"
+        },
+        {
+          "adm4": "62.05.01.1002",
+          "name": "Montallat II"
+        },
+        {
+          "adm4": "62.05.01.1003",
+          "name": "Tumpung Laung I"
+        },
+        {
+          "adm4": "62.05.01.1004",
+          "name": "Tumpung Laung II"
+        },
+        {
+          "adm4": "62.05.01.2005",
+          "name": "Sikan"
+        },
+        {
+          "adm4": "62.05.01.2006",
+          "name": "Rubei"
+        },
+        {
+          "adm4": "62.05.01.2007",
+          "name": "Pepas"
+        },
+        {
+          "adm4": "62.05.01.2008",
+          "name": "Ruji"
+        },
+        {
+          "adm4": "62.05.01.2009",
+          "name": "Paring Lahung"
+        },
+        {
+          "adm4": "62.05.01.2010",
+          "name": "Kamawen"
+        }
+      ]
+    },
+    {
+      "kec": "Laung Tuhup",
+      "kab": "Murung Raya",
+      "prov": "Kalimantan Tengah",
+      "kode": "62.12.03",
+      "villages": [
+        {
+          "adm4": "62.12.03.1003",
+          "name": "Muara Laung I"
+        },
+        {
+          "adm4": "62.12.03.1006",
+          "name": "Muara Tuhup"
+        },
+        {
+          "adm4": "62.12.03.1031",
+          "name": "Batu Bua I"
+        },
+        {
+          "adm4": "62.12.03.2001",
+          "name": "Batu Tuhup"
+        },
+        {
+          "adm4": "62.12.03.2002",
+          "name": "Tumbang Bahan"
+        },
+        {
+          "adm4": "62.12.03.2004",
+          "name": "Muara Laung II"
+        },
+        {
+          "adm4": "62.12.03.2005",
+          "name": "Beras Balange"
+        },
+        {
+          "adm4": "62.12.03.2010",
+          "name": "Pelaci"
+        },
+        {
+          "adm4": "62.12.03.2011",
+          "name": "Biha"
+        },
+        {
+          "adm4": "62.12.03.2012",
+          "name": "Dirung Pundu"
+        },
+        {
+          "adm4": "62.12.03.2013",
+          "name": "Dirung Pinang"
+        },
+        {
+          "adm4": "62.12.03.2014",
+          "name": "Muara Tupuh"
+        },
+        {
+          "adm4": "62.12.03.2015",
+          "name": "Narui"
+        },
+        {
+          "adm4": "62.12.03.2016",
+          "name": "Tumbang Bana"
+        },
+        {
+          "adm4": "62.12.03.2017",
+          "name": "Lakutan"
+        },
+        {
+          "adm4": "62.12.03.2018",
+          "name": "Tawai Haui"
+        },
+        {
+          "adm4": "62.12.03.2026",
+          "name": "Penda Siron"
+        },
+        {
+          "adm4": "62.12.03.2027",
+          "name": "Muara Maruwei I"
+        },
+        {
+          "adm4": "62.12.03.2028",
+          "name": "Muara Maruwei II"
+        },
+        {
+          "adm4": "62.12.03.2029",
+          "name": "Beralang"
+        },
+        {
+          "adm4": "62.12.03.2030",
+          "name": "Kalang Dohong"
+        },
+        {
+          "adm4": "62.12.03.2032",
+          "name": "Batu Bua II"
+        },
+        {
+          "adm4": "62.12.03.2033",
+          "name": "Tahujan Laung"
+        },
+        {
+          "adm4": "62.12.03.2034",
+          "name": "Tumbang Bondang"
+        },
+        {
+          "adm4": "62.12.03.2035",
+          "name": "Tumbang Tonduk"
+        },
+        {
+          "adm4": "62.12.03.2037",
+          "name": "Batu Karang"
+        }
+      ]
+    }
+  ]
+}
