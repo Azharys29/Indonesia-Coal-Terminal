@@ -23,7 +23,7 @@ def main():
         raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
     failed = False
     for table_id, (encoded_id, label) in TABLES.items():
-        url = BASE + "?" + urlencode({"model": "tablestatistic", "id": encoded_id, "key": KEY, "lang": "ind"})
+        url = BASE + "/model/tablestatistic/id/" + encoded_id + "/key/" + KEY + "?lang=ind"
         try:
             raw, headers = get(url)
             payload = json.loads(raw.decode("utf-8-sig"))
