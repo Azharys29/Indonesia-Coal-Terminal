@@ -1,0 +1,1063 @@
+{
+  "asOf": "2026-12-23",
+  "taken": "23 Desember 2026, sekitar 15.45 WIB",
+  "title": "Cuaca tambang: Kaltim relatif kering, Sumsel paling berisiko hujan",
+  "intro": "Hujan menghentikan alat berat, membuat jalan angkut licin, dan menggenangi lubang tambang terbuka. Empat provinsi ini menghasilkan sekitar sembilan dari sepuluh ton batubara Indonesia.",
+  "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "areas": [
+    {
+      "kode": "64.08.04",
+      "prov": "Kalimantan Timur",
+      "kab": "Kutai Timur",
+      "kec": "Sangatta Utara",
+      "tambang": "Kaltim Prima Coal",
+      "emiten": "BUMI",
+      "w": [
+        [
+          "Berawan",
+          25,
+          28
+        ],
+        [
+          "Udara Kabur",
+          25,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          28
+        ],
+        [
+          "Berawan",
+          25,
+          29
+        ],
+        [
+          "Berawan",
+          25,
+          31
+        ],
+        [
+          "Udara Kabur",
+          25,
+          27
+        ],
+        [
+          "Udara Kabur",
+          24,
+          30
+        ],
+        [
+          "Berawan",
+          23,
+          25
+        ]
+      ]
+    },
+    {
+      "kode": "64.08.09",
+      "prov": "Kalimantan Timur",
+      "kab": "Kutai Timur",
+      "kec": "Bengalon",
+      "tambang": "Kaltim Prima Coal",
+      "emiten": "BUMI",
+      "w": [
+        [
+          "Berawan",
+          24,
+          27
+        ],
+        [
+          "Kabut/Asap",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          23,
+          26
+        ],
+        [
+          "Berawan",
+          24,
+          29
+        ],
+        [
+          "Udara Kabur",
+          24,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          26
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          27
+        ],
+        [
+          "Udara Kabur",
+          23,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "64.02.12",
+      "prov": "Kalimantan Timur",
+      "kab": "Kutai Kartanegara",
+      "kec": "Tabang",
+      "tambang": "Bara Tabang",
+      "emiten": "BYAN",
+      "w": [
+        [
+          "Kabut/Asap",
+          22,
+          24
+        ],
+        [
+          "Kabut/Asap",
+          21,
+          29
+        ],
+        [
+          "Kabut/Asap",
+          21,
+          30
+        ],
+        [
+          "Kabut/Asap",
+          21,
+          30
+        ],
+        [
+          "Kabut/Asap",
+          21,
+          30
+        ],
+        [
+          "Berawan",
+          21,
+          30
+        ],
+        [
+          "Kabut/Asap",
+          21,
+          29
+        ],
+        [
+          "Kabut/Asap",
+          22,
+          29
+        ],
+        [
+          "Udara Kabur",
+          21,
+          26
+        ],
+        [
+          "Berawan",
+          21,
+          22
+        ]
+      ]
+    },
+    {
+      "kode": "64.02.16",
+      "prov": "Kalimantan Timur",
+      "kab": "Kutai Kartanegara",
+      "kec": "Tenggarong Seberang",
+      "tambang": "Mahakam Sumber Jaya",
+      "emiten": "HRUM",
+      "w": [
+        [
+          "Berawan",
+          25,
+          28
+        ],
+        [
+          "Kabut/Asap",
+          24,
+          32
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          32
+        ],
+        [
+          "Berawan",
+          25,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          27
+        ],
+        [
+          "Berawan",
+          25,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          30
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "kode": "64.07.09",
+      "prov": "Kalimantan Timur",
+      "kab": "Kutai Barat",
+      "kec": "Muara Lawa",
+      "tambang": "Trubaindo",
+      "emiten": "ITMG",
+      "w": [
+        [
+          "Hujan Ringan",
+          25,
+          25
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "kode": "64.01.01",
+      "prov": "Kalimantan Timur",
+      "kab": "Paser",
+      "kec": "Batu Sopang",
+      "tambang": "Kideco Jaya Agung",
+      "emiten": "INDY",
+      "w": [
+        [
+          "Kabut/Asap",
+          24,
+          25
+        ],
+        [
+          "Kabut/Asap",
+          23,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          30
+        ],
+        [
+          "Hujan Petir",
+          23,
+          30
+        ],
+        [
+          "Petir",
+          23,
+          31
+        ],
+        [
+          "Udara Kabur",
+          23,
+          29
+        ],
+        [
+          "Udara Kabur",
+          23,
+          28
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          29
+        ],
+        [
+          "Hujan Petir",
+          23,
+          30
+        ],
+        [
+          "Udara Kabur",
+          23,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "64.03.03",
+      "prov": "Kalimantan Timur",
+      "kab": "Berau",
+      "kec": "Sambaliung",
+      "tambang": "Wilayah tambang Berau",
+      "emiten": "",
+      "w": [
+        [
+          "Berawan",
+          23,
+          25
+        ],
+        [
+          "Udara Kabur",
+          23,
+          29
+        ],
+        [
+          "Udara Kabur",
+          23,
+          27
+        ],
+        [
+          "Udara Kabur",
+          23,
+          29
+        ],
+        [
+          "Udara Kabur",
+          23,
+          26
+        ],
+        [
+          "Udara Kabur",
+          23,
+          29
+        ],
+        [
+          "Berawan",
+          23,
+          26
+        ],
+        [
+          "Udara Kabur",
+          23,
+          26
+        ],
+        [
+          "Berawan",
+          24,
+          25
+        ],
+        [
+          "Berawan",
+          23,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "63.09.03",
+      "prov": "Kalimantan Selatan",
+      "kab": "Tabalong",
+      "kec": "Tanta",
+      "tambang": "Adaro Indonesia",
+      "emiten": "AADI",
+      "w": [
+        [
+          "Hujan Petir",
+          25,
+          26
+        ],
+        [
+          "Hujan Petir",
+          24,
+          32
+        ],
+        [
+          "Hujan Petir",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Petir",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          32
+        ],
+        [
+          "Berawan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          27
+        ],
+        [
+          "Petir",
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "63.11.06",
+      "prov": "Kalimantan Selatan",
+      "kab": "Balangan",
+      "kec": "Paringin",
+      "tambang": "Adaro Indonesia",
+      "emiten": "AADI",
+      "w": [
+        [
+          "Hujan Petir",
+          25,
+          26
+        ],
+        [
+          "Hujan Petir",
+          24,
+          32
+        ],
+        [
+          "Hujan Petir",
+          24,
+          32
+        ],
+        [
+          "Udara Kabur",
+          24,
+          32
+        ],
+        [
+          "Udara Kabur",
+          24,
+          32
+        ],
+        [
+          "Udara Kabur",
+          24,
+          32
+        ],
+        [
+          "Berawan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          27
+        ],
+        [
+          "Petir",
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "63.10.04",
+      "prov": "Kalimantan Selatan",
+      "kab": "Tanah Bumbu",
+      "kec": "Satui",
+      "tambang": "Arutmin",
+      "emiten": "BUMI",
+      "w": [
+        [
+          "Petir",
+          25,
+          27
+        ],
+        [
+          "Hujan Sedang",
+          24,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Petir",
+          24,
+          32
+        ],
+        [
+          "Berawan",
+          24,
+          29
+        ],
+        [
+          "Berawan",
+          24,
+          28
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          30
+        ],
+        [
+          "Petir",
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "kode": "63.10.05",
+      "prov": "Kalimantan Selatan",
+      "kab": "Tanah Bumbu",
+      "kec": "Kusan Hulu",
+      "tambang": "Borneo Indobara",
+      "emiten": "GEMS",
+      "w": [
+        [
+          "Petir",
+          25,
+          26
+        ],
+        [
+          "Hujan Petir",
+          24,
+          32
+        ],
+        [
+          "Hujan Petir",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          32
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          25,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          29
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          31
+        ],
+        [
+          "Hujan Petir",
+          24,
+          28
+        ],
+        [
+          "Petir",
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "kode": "16.03.07",
+      "prov": "Sumatera Selatan",
+      "kab": "Muara Enim",
+      "kec": "Lawang Kidul",
+      "tambang": "Bukit Asam, Tanjung Enim",
+      "emiten": "PTBA",
+      "w": [
+        [
+          "Hujan Ringan",
+          23,
+          29
+        ],
+        [
+          "Berawan",
+          19,
+          31
+        ],
+        [
+          "Berawan",
+          20,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          22,
+          31
+        ],
+        [
+          "Berawan",
+          22,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          30
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Udara Kabur",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "16.04.09",
+      "prov": "Sumatera Selatan",
+      "kab": "Lahat",
+      "kec": "Merapi Barat",
+      "tambang": "Wilayah tambang Lahat",
+      "emiten": "",
+      "w": [
+        [
+          "Hujan Ringan",
+          23,
+          30
+        ],
+        [
+          "Berawan",
+          19,
+          31
+        ],
+        [
+          "Berawan",
+          20,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          22,
+          30
+        ],
+        [
+          "Hujan Ringan",
+          22,
+          30
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          29
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Berawan",
+          24,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          24
+        ]
+      ]
+    },
+    {
+      "kode": "62.05.01",
+      "prov": "Kalimantan Tengah",
+      "kab": "Barito Utara",
+      "kec": "Montallat",
+      "tambang": "Wilayah tambang Barito Utara",
+      "emiten": "",
+      "w": [
+        [
+          "Hujan Ringan",
+          25,
+          25
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          33
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          33
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          30
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          31
+        ],
+        [
+          "Hujan Petir",
+          24,
+          31
+        ],
+        [
+          "Hujan Petir",
+          24,
+          30
+        ],
+        [
+          "Berawan",
+          24,
+          25
+        ]
+      ]
+    },
+    {
+      "kode": "62.12.03",
+      "prov": "Kalimantan Tengah",
+      "kab": "Murung Raya",
+      "kec": "Laung Tuhup",
+      "tambang": "Wilayah tambang Murung Raya",
+      "emiten": "",
+      "w": [
+        [
+          "Hujan Ringan",
+          24,
+          25
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          32
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          23,
+          31
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          30
+        ],
+        [
+          "Hujan Ringan",
+          24,
+          30
+        ],
+        [
+          "Hujan Petir",
+          24,
+          28
+        ],
+        [
+          "Hujan Petir",
+          24,
+          24
+        ]
+      ]
+    }
+  ],
+  "prov": [
+    {
+      "name": "Kalimantan Timur",
+      "produksi": "368 juta ton",
+      "tahun": "2024",
+      "view": "Paling kering dari empat provinsi, kecuali Kutai Barat dan Paser. Tambang lebih leluasa beroperasi, tetapi muka air Mahakam tetap perlu dipantau.",
+      "sinyal": "mendukung produksi",
+      "facts": [
+        [
+          "Hujan 11–20 Desember",
+          "umumnya rendah, 0–50 mm",
+          "Kutai Barat dan Paser lebih basah. Tertinggi 149 mm di Bongan, Kutai Barat",
+          "BMKG Samarinda",
+          "https://stamet-samarinda.bmkg.go.id/iklim/analisis-hujan"
+        ],
+        [
+          "Prediksi 21–31 Desember",
+          "menengah, 50–150 mm",
+          "Sebagian Kutai Timur dan Berau hanya 20–50 mm",
+          "BMKG Samarinda",
+          "https://stamet-samarinda.bmkg.go.id/iklim/prakiraan-hujan"
+        ],
+        [
+          "Prediksi Januari 2027",
+          "rendah–menengah, 50–200 mm",
+          "Umumnya di bawah normal",
+          "BMKG Samarinda",
+          "https://stamet-samarinda.bmkg.go.id/iklim/prakiraan-hujan"
+        ]
+      ]
+    },
+    {
+      "name": "Kalimantan Selatan",
+      "produksi": "237 juta ton",
+      "tahun": "2024",
+      "view": "Hujan menguat di akhir Desember, dan hampir separuh wilayah diprediksi lebih basah dari normal pada Januari.",
+      "sinyal": "waspada",
+      "facts": [
+        [
+          "Hujan 11–20 Desember",
+          "menengah di 78,2% wilayah",
+          "Tabalong bagian tengah dan sebagian kecil Tanah Bumbu masuk kategori tinggi",
+          "Staklim Kalsel",
+          "https://staklim-kalsel.bmkg.go.id/analisis-hujan-dasarian-ii-desember-2026/"
+        ],
+        [
+          "Prediksi 21–31 Desember",
+          "100–200 mm",
+          "Bagian timur 100–150 mm, bagian barat 150–200 mm",
+          "Staklim Kalsel",
+          "https://staklim-kalsel.bmkg.go.id/prediksi-curah-hujan-dasarian-iii-desember-2026/"
+        ],
+        [
+          "Prediksi Januari 2027",
+          "58,2% menengah, 41,8% tinggi",
+          "Tinggi berarti 300–500 mm sebulan. Di atas normal pada 49,3% wilayah",
+          "Staklim Kalsel",
+          "https://staklim-kalsel.bmkg.go.id/prediksi-hujan-bulanan/"
+        ]
+      ]
+    },
+    {
+      "name": "Sumatera Selatan",
+      "produksi": "120 juta ton",
+      "tahun": "2025",
+      "view": "Risiko hujan terbesar. Kecamatan tambang di Muara Enim dan Lahat masuk peringatan dini sampai akhir Desember. Prakiraan harian di bawah tampak lebih tenang daripada peringatan ini.",
+      "sinyal": "menekan produksi",
+      "facts": [
+        [
+          "Hujan 11–20 Desember",
+          "umumnya menengah",
+          "Tertinggi 502,5 mm di Kikim Selatan, Lahat, hanya dalam sepuluh hari",
+          "Staklim Sumsel",
+          "https://staklim-sumsel.bmkg.go.id/informasi-iklim-dasarian-ii-desember-2026/"
+        ],
+        [
+          "Peringatan dini 21–31 Desember",
+          "waspada, 150–200 mm",
+          "Termasuk Lawang Kidul, Tanjung Agung, Merapi Barat, dan Merapi Timur",
+          "Staklim Sumsel",
+          "https://staklim-sumsel.bmkg.go.id/peringatan-dini-curah-hujan-tinggi-dan-kekeringan-meteorologis-dasarian-iii-desember-2026-update-20-desember-2026/"
+        ],
+        [
+          "Prediksi Januari 2027",
+          "umumnya tinggi, 301–500 mm",
+          "Lahat bagian timur di atas 500 mm. Sebagian besar provinsi di atas normal",
+          "Staklim Sumsel",
+          "https://staklim-sumsel.bmkg.go.id/prediksi-hujan-bulan-januari-2027-update-desember-2026/"
+        ]
+      ]
+    },
+    {
+      "name": "Kalimantan Tengah",
+      "produksi": "39 juta ton",
+      "tahun": "2024",
+      "view": "Hujan ringan hampir setiap hari di wilayah tambang, tetapi jumlahnya masih kategori menengah.",
+      "sinyal": "waspada",
+      "facts": [
+        [
+          "Hujan 11–20 Desember",
+          "umumnya menengah, 50–150 mm",
+          "Pada peta, sebagian timur Murung Raya dan Barito Utara di bawah 75 mm",
+          "BMKG Kalteng",
+          "https://kalteng.bmkg.go.id/produk/analisis-curah-hujan-dasarian"
+        ],
+        [
+          "Prediksi 21–31 Desember",
+          "umumnya menengah",
+          "Sebagian kecil Murung Raya masuk kategori tinggi",
+          "BMKG Kalteng",
+          "https://kalteng.bmkg.go.id/produk/prediksi-curah-hujan-dasarian"
+        ],
+        [
+          "Prediksi Januari 2027",
+          "umumnya tinggi, 300–400 mm",
+          "Barito Utara dan Murung Raya bagian timur lebih rendah, 100–300 mm",
+          "BMKG Kalteng",
+          "https://kalteng.bmkg.go.id/produk/prediksi-curah-hujan-bulanan"
+        ]
+      ]
+    }
+  ],
+  "srcProd": [
+    [
+      "Investor Trust, produksi Kalimantan",
+      "https://investortrust.id/business/72085/esdm-selama-dunia-butuh-terang-industri-batu-bara-tak-boleh-padam"
+    ],
+    [
+      "Bisnis Indonesia, produksi Sumsel",
+      "https://ekonomi.bisnis.com/read/20260126/44/1947366/produksi-batu-bara-sumsel-tembus-120-juta-ton-sepanjang-2025"
+    ]
+  ],
+  "srcLoc": [
+    [
+      "Arutmin",
+      "https://arutmin.com/business-info/operation"
+    ],
+    [
+      "Global Energy Monitor",
+      "https://www.gem.wiki/Category:Coal_mines_in_Indonesia"
+    ]
+  ],
+  "noteProd": "Sumber produksi Kalimantan tidak menyebut tahun; 2024 disimpulkan karena cocok dengan total nasional 836 juta ton."
+}
