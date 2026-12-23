@@ -7,7 +7,7 @@ from urllib.error import HTTPError
 
 BASE="https://webapi.bps.go.id/v1/api/list"
 KEY=os.environ.get("INDONESIA_COAL_TERMINAL","").strip()
-TERMS=("batubara","ekspor")
+TERMS=("batu bara","tambang","hasil tambang","2324")
 
 def get_json(url):
     last=None
