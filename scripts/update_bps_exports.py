@@ -11,7 +11,7 @@ from urllib.error import HTTPError, URLError
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "bps-ekspor.json"
 KEY = os.environ.get("INDONESIA_COAL_TERMINAL", "").strip()
-BASE = "https://webapi.bps.go.id/v1/api/view"
+BASE = "https://webapi.bps.go.id/v1/api/view"  # Official BPS detail endpoint for tables 2324 and 2323.
 TABLES = {
     "weight": {"id": "MjMyNCMy", "table": 2324, "unit": "Ribu ton"},
     "value": {"id": "MjMyMyMy", "table": 2323, "unit": "Juta US$"},
