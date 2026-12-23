@@ -1,0 +1,49 @@
+name: Update BPS coal exports
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 1 25 * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_bps_exports.py"
+      - ".github/workflows/update-bps-exports.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-bps-exports
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch official BPS monthly coal export data
+        env:
+          INDONESIA_COAL_TERMINAL: ${{ secrets.INDONESIA_COAL_TERMINAL }}
+        run: python scripts/update_bps_exports.py
+      - name: Validate all dashboard data
+        run: python scripts/validate_data.py
+      - name: Commit changed BPS data
+        run: |
+          if git diff --quiet -- data/bps-ekspor.json; then
+            echo "No BPS data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bps-ekspor.json
+          git commit -m "Update BPS monthly coal export data"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
