@@ -43,8 +43,8 @@ def main():
     if not KEY:
         raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
     results = []
-    # BTKI 2022 eight-digit coal subheadings; test the reference year with confirmed chapter data.
-    cases = [("2024", code, "2") for code in ("27011100","27011210","27011290","27011900","27012000")]
+    # Test the three coal subheadings that returned records in 2024 across 2024-2026.
+    cases = [(year, code, "2") for year in ("2024","2025","2026") for code in ("27011100","27011210","27011290")]
     for year, hs_code, hs_type in cases:
         try:
             result = probe(year, hs_code, hs_type)
