@@ -1,0 +1,608 @@
+[
+  {
+    "code": "BUMI",
+    "name": "Bumi Resources",
+    "produksi": [
+      60.8,
+      "9M26",
+      ""
+    ],
+    "penjualan": [
+      60.4,
+      "9M26",
+      ""
+    ],
+    "asp": [
+      62.9,
+      "1H26",
+      "harga FOB gabungan KPC dan Arutmin"
+    ],
+    "pendapatan": [
+      1440.3,
+      "9M26",
+      "KPC tidak dikonsolidasi penuh (PSAK 111), jadi tidak sebanding dengan volumenya"
+    ],
+    "royalti": [
+      140.83,
+      "1H26",
+      ""
+    ],
+    "konsesi": [
+      95750,
+      "terbaru",
+      "KPC 61.543 ha dan Arutmin 34.207 ha"
+    ],
+    "ekspor": [
+      63.2,
+      "9M26",
+      "dari volume"
+    ],
+    "dmo": "Domestik 36,8%. Porsi DMO tidak dirinci.",
+    "guidance": "Penjualan 82–84 juta ton, harga FOB US$60–62 per ton, biaya produksi US$42–44 per ton.",
+    "gsrc": "Earnings call Agustus 2026",
+    "src": [
+      [
+        "Kinerja 9M26, Suara",
+        "https://www.suara.com/bisnis/2026/11/26/115126/berkinerja-positif-laba-bersih-bumi-resources-melonjak-405-pada-9-bulan-tahun-2026"
+      ],
+      [
+        "Ekspor, NH Korindo",
+        "https://www.nhis.co.id/notes-bumi-dec-26/"
+      ],
+      [
+        "Guidance, IMA",
+        "https://ima-api.org/kisi-kisi-kinerja-emiten-batu-bara-ptba-indy-bumi-semester-ii-2026/"
+      ],
+      [
+        "Konsesi, Inilah",
+        "https://www.inilah.com/para-raja-tambang-dan-jaringan-kekuasaan-di-balik-titah-prabowo"
+      ],
+      [
+        "Royalti 1H26, Receh.in",
+        "https://www.receh.in/2026/08/daftar-royalti-emiten-batu-bara.html"
+      ],
+      [
+        "Porsi royalti, Rikopedia",
+        "https://www.rikopedia.com/2026/08/bumi-resources-1h26-laba-batubara.html"
+      ]
+    ],
+    "biaya": [
+      43.1,
+      "1H26",
+      62.9,
+      "belum termasuk royalti"
+    ],
+    "kupas": [
+      7.6,
+      "9M26"
+    ],
+    "target": [
+      "penjualan",
+      82,
+      84
+    ],
+    "sim": [
+      83,
+      "titik tengah guidance",
+      17,
+      "porsi royalti 1H26 menurut Rikopedia"
+    ]
+  },
+  {
+    "code": "BYAN",
+    "name": "Bayan Resources",
+    "produksi": [
+      32.9,
+      "1H26",
+      ""
+    ],
+    "penjualan": [
+      32.2,
+      "1H26",
+      ""
+    ],
+    "asp": [
+      54,
+      "1H26",
+      "termasuk penjualan non-batubara"
+    ],
+    "pendapatan": [
+      2430,
+      "9M26",
+      ""
+    ],
+    "royalti": [
+      136.52,
+      "1H26",
+      ""
+    ],
+    "konsesi": [
+      107087,
+      "2025",
+      ""
+    ],
+    "ekspor": [
+      81,
+      "1H26",
+      "dari volume"
+    ],
+    "dmo": "Domestik 19% (1H26). Porsi DMO tidak dirinci.",
+    "guidance": "Produksi 39–76 juta ton, penjualan 39–78 juta ton, ASP US$46–48 per ton, pendapatan US$1,8–3,8 miliar. Revisi RKAB tiga anak usaha disetujui September 2026, menambah 15–20 juta ton.",
+    "gsrc": "Pedoman manajemen Maret 2026; Kementerian ESDM September 2026",
+    "src": [
+      [
+        "Investor update 2Q26",
+        "https://www.bayan.com.sg/cfind/source/files/investor/investor-update/investor-update-2q-2026.pdf"
+      ],
+      [
+        "Laporan tahunan 2025",
+        "https://www.bayan.com.sg/cfind/source/files/annual-report/annual-report-byan-2025-ojk.pdf"
+      ],
+      [
+        "Pendapatan, Databoks",
+        "https://databoks.katadata.co.id/pasar/statistik/6af6602484df5/laba-byan-naik-per-kuartal-iii-2026-kini-masuk-daftar-hsc"
+      ],
+      [
+        "RKAB, Bisnis",
+        "https://ekonomi.bisnis.com/read/20260921/44/2005817/revisi-rkab-3-anak-usaha-bayan-byan-disetujui-kuota-tambah-15-20-juta-ton"
+      ],
+      [
+        "Royalti 1H26, Receh.in",
+        "https://www.receh.in/2026/08/daftar-royalti-emiten-batu-bara.html"
+      ]
+    ],
+    "biaya": [
+      35,
+      "1H26",
+      54,
+      "termasuk royalti, tongkang, dan umum"
+    ],
+    "kupas": [
+      4.9,
+      "1H26"
+    ],
+    "target": [
+      "produksi",
+      39,
+      76
+    ],
+    "sim": [
+      67.2,
+      "kontrak dan komitmen per Juli 2026",
+      7.9,
+      "royalti dibagi nilai penjualan 1H26"
+    ]
+  },
+  {
+    "code": "AADI",
+    "name": "Adaro Andalan Indonesia",
+    "produksi": [
+      50.9,
+      "9M26",
+      ""
+    ],
+    "penjualan": [
+      51.4,
+      "9M26",
+      ""
+    ],
+    "asp": [
+      72.5,
+      "9M26",
+      ""
+    ],
+    "pendapatan": [
+      3959.2,
+      "9M26",
+      ""
+    ],
+    "royalti": [
+      541.52,
+      "9M26",
+      ""
+    ],
+    "konsesi": [
+      33442,
+      "terbaru",
+      "satu IUPK dan empat IUP"
+    ],
+    "ekspor": [
+      75,
+      "2025",
+      "dari volume"
+    ],
+    "dmo": "Domestik 25% (2025). Porsi DMO tidak dirinci.",
+    "guidance": "Penjualan 65–67 juta ton, nisbah kupas 4,3 kali.",
+    "gsrc": "Laporan tahunan 2025",
+    "src": [
+      [
+        "Laporan tahunan 2025",
+        "https://adaroindonesia.com/app/webroot/upload/files/Laporan%20Tahunan/AADI%20Annual%20Report%202025.pdf"
+      ],
+      [
+        "Kinerja 9M26, Aldiracita",
+        "https://aldiracita.com/wp-content/uploads/2026/11/AADI_9M26_EarningsFlash.pdf"
+      ],
+      [
+        "Royalti, Depok24jam",
+        "https://www.depok24jam.com/2026/11/02/laba-adaro-andalan-indonesia-aadi-kuartal-iii-2026/"
+      ],
+      [
+        "Konsesi, situs AADI",
+        "https://www.adaroindonesia.com/pages/view/Adaro_Mining.html"
+      ]
+    ],
+    "biaya": [
+      50.2,
+      "9M26",
+      72.5,
+      "cakupan royalti tidak disebut"
+    ],
+    "kupas": [
+      4.1,
+      "9M26"
+    ],
+    "target": [
+      "penjualan",
+      65,
+      67
+    ],
+    "sim": [
+      66,
+      "titik tengah guidance",
+      14.5,
+      "royalti dibagi nilai penjualan 9M26"
+    ]
+  },
+  {
+    "code": "GEMS",
+    "name": "Golden Energy Mines",
+    "produksi": [
+      45.4,
+      "9M26",
+      ""
+    ],
+    "penjualan": null,
+    "asp": null,
+    "pendapatan": [
+      2380,
+      "9M26",
+      ""
+    ],
+    "royalti": null,
+    "konsesi": [
+      66204,
+      "2026",
+      "seluruh blok di Jambi, Sumatera, dan Kalimantan"
+    ],
+    "ekspor": [
+      65,
+      "2025",
+      "dari penjualan"
+    ],
+    "dmo": "Domestik 35% (2025). Porsi DMO tidak dirinci.",
+    "guidance": "Produksi dan penjualan masing-masing 54–58 juta ton.",
+    "gsrc": "Situs perusahaan, Business Outlook 2026",
+    "src": [
+      [
+        "Outlook 2026, GEMS",
+        "https://www.goldenenergymines.com/investor-relation/financial-information/business-outlook-projection/"
+      ],
+      [
+        "Kinerja 9M26, Kontan",
+        "https://investasi.kontan.co.id/news/simak-rekomendasi-saham-dan-prospek-golden-energy-mines-gems-di-tahun-depan"
+      ],
+      [
+        "Ekspor, Harian Energi",
+        "https://harianenergi.com/detail/1441721/gems-kejar-penjualan-58-juta-ton-batu-bara-bbrm-tambah-kapal-ahts"
+      ],
+      [
+        "Paparan publik Maret 2026",
+        "https://www.goldenenergymines.com/wp-content/files/EN_Materi_Public_Expose_GEMS_2026_fn2.pdf"
+      ]
+    ],
+    "biaya": null,
+    "kupas": [
+      5.4,
+      "2025"
+    ],
+    "target": [
+      "produksi",
+      54,
+      58
+    ],
+    "sim": null
+  },
+  {
+    "code": "PTBA",
+    "name": "Bukit Asam",
+    "produksi": [
+      34.41,
+      "9M26",
+      ""
+    ],
+    "penjualan": [
+      32.23,
+      "9M26",
+      ""
+    ],
+    "asp": [
+      61.64,
+      "9M26",
+      "ekspor US$72,3 dan domestik US$49,7"
+    ],
+    "pendapatan": [
+      1955,
+      "9M26",
+      "Rp35,20 triliun, dikonversi dengan kurs sekitar Rp18.000"
+    ],
+    "royalti": null,
+    "konsesi": null,
+    "ekspor": [
+      48,
+      "9M26",
+      "dari volume"
+    ],
+    "dmo": "Domestik 52%. Porsi DMO 34% untuk 2026, turun dari 50% pada 2025.",
+    "guidance": "Penjualan 48 juta ton, dipangkas dari 49,5 juta ton. Tambang Ombilin aktif kembali 2027.",
+    "gsrc": "Earnings call 5 November 2026",
+    "src": [
+      [
+        "Kinerja 9M26, Kontan",
+        "https://investasi.kontan.co.id/news/ekspansi-logistik-topang-kinerja-bukit-asam-ptba-simak-rekomendasi-sahamnya"
+      ],
+      [
+        "DMO dan ASP, Investor.id",
+        "https://investor.id/market/461353/siapsiap-bukit-asam-ptba"
+      ],
+      [
+        "Guidance, Media Kompeten",
+        "https://www.mediakompeten.co.id/ptba-pangkas-target-penjualan-ombilin"
+      ],
+      [
+        "Nisbah kupas, Koran Manado",
+        "https://www.koranmanado.co.id/laba-bukit-asam-melonjak-2026"
+      ]
+    ],
+    "biaya": [
+      53.83,
+      "9M26",
+      61.64,
+      "cakupan royalti tidak disebut"
+    ],
+    "kupas": [
+      5.6,
+      "target 2026"
+    ],
+    "target": [
+      "penjualan",
+      48,
+      48
+    ],
+    "sim": [
+      48,
+      "guidance",
+      11.5,
+      "asumsi tarif IUP kalori 4.200–5.200"
+    ]
+  },
+  {
+    "code": "INDY",
+    "name": "Indika Energy (Kideco)",
+    "produksi": [
+      23.5,
+      "9M26",
+      ""
+    ],
+    "penjualan": [
+      22.6,
+      "9M26",
+      ""
+    ],
+    "asp": [
+      56.3,
+      "9M26",
+      ""
+    ],
+    "pendapatan": [
+      1345.6,
+      "9M26",
+      "Kideco saja; total grup US$1.842,3 juta"
+    ],
+    "royalti": [
+      210.58,
+      "9M26",
+      "dari ulasan laporan keuangan di Stockbit, belum dicek ke laporan asli"
+    ],
+    "konsesi": [
+      47500,
+      "2023",
+      "perkiraan, sumber lama"
+    ],
+    "ekspor": [
+      54.8,
+      "9M26",
+      "dari volume"
+    ],
+    "dmo": "Domestik 45,2%. Porsi DMO tidak dirinci.",
+    "guidance": "Belum ditemukan angka resmi volume 2026.",
+    "gsrc": "",
+    "src": [
+      [
+        "Paparan publik November 2026",
+        "https://indikaenergy.co.id/wp-content/uploads/2026/11/INDY-Materi-PE-19-Nov-2026.pdf"
+      ],
+      [
+        "Porsi pasar, StockWatch",
+        "https://stockwatch.id/indika-energy-indy-raup-laba-us202-juta-hingga-kuartal-iii2026-pendapatan-tumbuh-277/"
+      ]
+    ],
+    "biaya": [
+      38.2,
+      "9M26",
+      56.3,
+      "belum termasuk royalti"
+    ],
+    "kupas": null,
+    "target": null,
+    "sim": [
+      30.1,
+      "penjualan 9M26 disetahunkan",
+      16.6,
+      "royalti dibagi nilai penjualan Kideco 9M26"
+    ]
+  },
+  {
+    "code": "ITMG",
+    "name": "Indo Tambangraya Megah",
+    "produksi": [
+      15.9,
+      "9M26",
+      ""
+    ],
+    "penjualan": [
+      18.7,
+      "9M26",
+      ""
+    ],
+    "asp": [
+      86,
+      "9M26",
+      ""
+    ],
+    "pendapatan": [
+      1600,
+      "9M26",
+      ""
+    ],
+    "royalti": [
+      178,
+      "9M26",
+      ""
+    ],
+    "konsesi": [
+      83277,
+      "2025",
+      "delapan wilayah izin"
+    ],
+    "ekspor": [
+      83,
+      "1H26",
+      "dari pendapatan, bukan volume"
+    ],
+    "dmo": "Domestik 17% dari pendapatan (1H26). Porsi DMO tidak dirinci.",
+    "guidance": "Produksi 22–22,9 juta ton, penjualan hingga 27,5 juta ton.",
+    "gsrc": "Manajemen, September 2026",
+    "src": [
+      [
+        "Kinerja 9M26, Industry",
+        "https://www.industry.co.id/read/159072/indo-tambangraya-megah-itmg-raup-pendapatan-us160-miliar-laba-bersih-tumbuh-25-hingga-september-2026"
+      ],
+      [
+        "Guidance, ICN",
+        "https://www.indonesiancoalandnickel.com/itmg-bidik-produksi-229-juta-ton-pada-2026/"
+      ],
+      [
+        "Konsesi, laporan keberlanjutan 2025",
+        "https://www.itmg.co.id/files/sustainability_assets/ITM_SR_2025_web.pdf"
+      ],
+      [
+        "Biaya 2025, Ajaib",
+        "https://ajaib.co.id/api/docs/Company%20Update%20-%20ITMG%20(20260503).pdf"
+      ],
+      [
+        "Nisbah kupas, StockWatch",
+        "https://stockwatch.id/indo-tambangraya-itmg-pasang-target-produksi-batubara-229-juta-ton-sorot-kinerja-2026/"
+      ]
+    ],
+    "biaya": [
+      43.5,
+      "2025",
+      76,
+      "belum termasuk royalti menurut perbandingan antar riset"
+    ],
+    "kupas": [
+      10.3,
+      "1H26"
+    ],
+    "target": [
+      "produksi",
+      22,
+      22.9
+    ],
+    "sim": [
+      24.9,
+      "penjualan 9M26 disetahunkan",
+      11.1,
+      "royalti dibagi nilai penjualan 9M26"
+    ]
+  },
+  {
+    "code": "HRUM",
+    "name": "Harum Energy",
+    "produksi": [
+      1.8,
+      "9M26",
+      ""
+    ],
+    "penjualan": [
+      1.7,
+      "9M26",
+      ""
+    ],
+    "asp": [
+      104,
+      "9M26",
+      ""
+    ],
+    "pendapatan": [
+      1825,
+      "9M26",
+      "total grup, mayoritas nikel"
+    ],
+    "royalti": [
+      22.12,
+      "1H26",
+      "tingkat grup"
+    ],
+    "konsesi": null,
+    "ekspor": [
+      83.3,
+      "2025",
+      "dari pendapatan batubara"
+    ],
+    "dmo": "Domestik 16,7% dari pendapatan batubara (2025). Porsi DMO tidak dirinci.",
+    "guidance": "Produksi batubara 3 juta ton.",
+    "gsrc": "Ringkasan kinerja 9M26",
+    "src": [
+      [
+        "Ringkasan 9M26, HRUM",
+        "https://www.harumenergy.com/cfind/source/files/mdna/hrum_9m2026-summary-and-highlights.pdf"
+      ],
+      [
+        "Laporan tahunan 2025",
+        "https://www.harumenergy.com/cfind/source/files/annual-report/hrum_ar-2025.pdf"
+      ],
+      [
+        "Royalti 1H26, Receh.in",
+        "https://www.receh.in/2026/08/daftar-royalti-emiten-batu-bara.html"
+      ]
+    ],
+    "biaya": null,
+    "kupas": [
+      15,
+      "9M26"
+    ],
+    "target": [
+      "produksi",
+      3,
+      3
+    ],
+    "sim": [
+      3,
+      "guidance produksi",
+      13.5,
+      "asumsi tarif IUP kalori di atas 5.200"
+    ]
+  }
+]
