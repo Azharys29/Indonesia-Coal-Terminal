@@ -26,7 +26,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Probe official BPS dataexim for coal HS 2701
+      - name: Probe official BPS dataexim for coal-related BTKI HS lines
         env:
           INDONESIA_COAL_TERMINAL: ${{ secrets.INDONESIA_COAL_TERMINAL }}
         run: python scripts/test_bps_dataexim.py
