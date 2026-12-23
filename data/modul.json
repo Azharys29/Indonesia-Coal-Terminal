@@ -1,0 +1,1517 @@
+{
+  "asOf": "2026-12-23",
+  "titles": {
+    "buyers": "Pasar pembeli: produksi China turun, stok India naik",
+    "logistics": "Logistik: sungai membaik setelah gangguan El Niño",
+    "target": "Realisasi dibanding guidance 2026",
+    "rivers": "Pasang surut dan cuaca Mahakam dan Barito"
+  },
+  "sim": {
+    "hba": 115.5,
+    "label": "rata-rata HBA 6.322 Januari–September 2026 dari periode yang terkumpul"
+  },
+  "buyers": [
+    {
+      "name": "China",
+      "view": "Produksi dalam negeri turun dan harga pelabuhan tinggi, tetapi pembeli masih menahan impor.",
+      "rows": [
+        [
+          "Produksi batubara, November",
+          "396,3 juta ton",
+          "turun 7,7% setahun",
+          "mendukung",
+          "BigMint, data NBS",
+          "https://www.bigmint.co/insights/detail/china-raw-coal-output-rises-m-o-m-in-nov26-but-y-o-y-decline-widens-818358"
+        ],
+        [
+          "Produksi, Januari–November",
+          "4,22 miliar ton",
+          "turun 4,2%",
+          "mendukung",
+          "Discovery Alert, data NBS",
+          "https://discoveryalert.com/analysis/china-coal-output-copper-smelters-december-2026/"
+        ],
+        [
+          "Impor batubara, November",
+          "40,3 juta ton",
+          "turun 9%",
+          "menekan",
+          "IndexBox, data bea cukai",
+          "https://www.indexbox.io/blog/china-november-coal-imports-fall-9-as-buyers-await-lower-prices/"
+        ],
+        [
+          "Stok pembangkit",
+          "sekitar 17 hari",
+          "turun, 11 Desember",
+          "mendukung",
+          "Futu, data SteelHome",
+          "https://news.futunn.com/en/post/1007478718/rising-coal-prices-combined-with-record-production-and-sales-at"
+        ],
+        [
+          "Harga Qinhuangdao 5.500 kcal",
+          "1.023 yuan/ton",
+          "naik 34,4% setahun",
+          "mendukung",
+          "BigGo, data Sinolink",
+          "https://finance.biggo.com/news/b9d18d80-833b-4e70-8da2-4f1d67fe297e"
+        ]
+      ]
+    },
+    {
+      "name": "India",
+      "view": "Produksi dan pengiriman domestik tumbuh, sehingga kebutuhan impor lebih longgar.",
+      "rows": [
+        [
+          "Produksi batubara, November",
+          "96,6 juta ton",
+          "naik 4,2% setahun",
+          "menekan",
+          "Kementerian Batubara India",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344736&reg=48&lang=2"
+        ],
+        [
+          "Produksi, April–November",
+          "636,5 juta ton",
+          "naik 2,7%",
+          "menekan",
+          "Business Standard",
+          "https://www.business-standard.com/industry/news/india-s-coal-production-rises-4-2-in-november-offtake-grows-9-3-126120201220_1.html"
+        ],
+        [
+          "Pasokan ke pembangkit, November",
+          "75,6 juta ton",
+          "naik 9,5%",
+          "menekan",
+          "Kementerian Batubara India",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344736&reg=48&lang=2"
+        ],
+        [
+          "Stok pembangkit",
+          "27,3 juta ton",
+          "naik, setara 9 hari",
+          "menekan",
+          "BigMint",
+          "https://www.bigmint.co/insights/detail/india-portside-indonesian-thermal-coal-prices-remain-stable-power-plant-inventories-rise-817409"
+        ]
+      ]
+    }
+  ],
+  "logistics": [
+    [
+      "Tarif kapal",
+      "Kalimantan ke India barat, Panamax",
+      "US$14,95/ton",
+      "2 Desember 2026",
+      "netral",
+      "BigMint",
+      "https://www.bigmint.co/insights/detail/asian-thermal-coal-diverges-as-australian-high-cv-strengthens-and-chinese-buying-stays-selective-815722"
+    ],
+    [
+      "Tarif kapal",
+      "Kalimantan Timur ke Navlakhi, Supramax",
+      "US$21,80/ton",
+      "akhir November 2026, turun US$0,30",
+      "mendukung",
+      "BigMint",
+      "https://www.bigmint.co/insights/detail/weekly-round-up-indian-coal-markets-show-mixed-trends-amid-cautious-buying-improved-inventory-situation-813143"
+    ],
+    [
+      "Tarif kapal",
+      "Kalimantan Selatan ke Navlakhi, Supramax",
+      "US$20,80/ton",
+      "akhir November 2026, turun US$0,50",
+      "mendukung",
+      "BigMint",
+      "https://www.bigmint.co/insights/detail/weekly-round-up-indian-coal-markets-show-mixed-trends-amid-cautious-buying-improved-inventory-situation-813143"
+    ],
+    [
+      "Sungai",
+      "Kondisi umum angkutan sungai",
+      "Mulai membaik",
+      "awal Desember 2026",
+      "mendukung",
+      "BigMint",
+      "https://www.bigmint.co/insights/detail/asian-thermal-coal-diverges-as-australian-high-cv-strengthens-and-chinese-buying-stays-selective-815722"
+    ],
+    [
+      "Sungai",
+      "Mahakam, kapasitas kirim",
+      "turun 25–30%",
+      "puncak gangguan, September 2026",
+      "menekan",
+      "Perhapi",
+      "https://perhapi.or.id/efek-el-nino-perhapi-ungkap-39-juta-ton-batu-bara-gagal-dikirim/"
+    ],
+    [
+      "Sungai",
+      "Barito, penjualan AADI",
+      "terganggu",
+      "kuartal III 2026",
+      "menekan",
+      "Media Kompeten",
+      "https://www.mediakompeten.co.id/adaro-andalan-laba-kuartal-tiga"
+    ],
+    [
+      "Sungai",
+      "Biaya tongkang ITMG",
+      "naik 30–40%",
+      "perkiraan manajemen, September 2026",
+      "menekan",
+      "Liputan6",
+      "https://www.liputan6.com/saham/read/8287940/debit-sungai-mahakam-menyusut-biaya-angkut-batu-bara-itmg-melonjak"
+    ],
+    [
+      "Cuaca",
+      "Puncak hujan sebagian besar Kalimantan",
+      "Desember 2026",
+      "menaikkan muka air, tetapi hujan lebat mengganggu tambang",
+      "netral",
+      "Cakra101, data BMKG",
+      "https://cakra101.com/el-nino-sangat-kuat-bmkg-prediksi-musim-hujan-mundur-di-529-zom/"
+    ],
+    [
+      "Cuaca",
+      "Awal musim hujan",
+      "mundur 20–30 hari",
+      "El Niño sangat kuat dan IOD positif",
+      "menekan",
+      "BeritaSatu, data BMKG",
+      "https://www.beritasatu.com/nusantara/3046564/daftar-wilayah-waspada-hujan-lebat-hingga-februari-2027"
+    ]
+  ],
+  "rivers": {
+    "asOf": "2026-12-23",
+    "items": [
+      {
+        "name": "Sungai Mahakam",
+        "place": "Pasang surut di Terminal Peti Kemas Palaran, Samarinda",
+        "zone": "WITA",
+        "offset": "+08:00",
+        "taken": "23 Desember 2026, sekitar 16.30 WITA",
+        "src": "BMKG Stasiun Meteorologi APT Pranoto",
+        "url": "https://stamet-samarinda.bmkg.go.id/cuaca/mahakam",
+        "tide": [
+          [
+            "2026-12-23T00:00",
+            2.23
+          ],
+          [
+            "2026-12-23T01:00",
+            2.01
+          ],
+          [
+            "2026-12-23T02:00",
+            1.93
+          ],
+          [
+            "2026-12-23T03:00",
+            2.06
+          ],
+          [
+            "2026-12-23T04:00",
+            2.31
+          ],
+          [
+            "2026-12-23T05:00",
+            2.53
+          ],
+          [
+            "2026-12-23T06:00",
+            2.69
+          ],
+          [
+            "2026-12-23T07:00",
+            2.74
+          ],
+          [
+            "2026-12-23T08:00",
+            2.66
+          ],
+          [
+            "2026-12-23T09:00",
+            2.44
+          ],
+          [
+            "2026-12-23T10:00",
+            2.18
+          ],
+          [
+            "2026-12-23T11:00",
+            1.96
+          ],
+          [
+            "2026-12-23T12:00",
+            1.84
+          ],
+          [
+            "2026-12-23T13:00",
+            1.84
+          ],
+          [
+            "2026-12-23T14:00",
+            2.02
+          ],
+          [
+            "2026-12-23T15:00",
+            2.43
+          ],
+          [
+            "2026-12-23T16:00",
+            2.95
+          ],
+          [
+            "2026-12-23T17:00",
+            3.41
+          ],
+          [
+            "2026-12-23T18:00",
+            3.7
+          ],
+          [
+            "2026-12-23T19:00",
+            3.83
+          ],
+          [
+            "2026-12-23T20:00",
+            3.8
+          ],
+          [
+            "2026-12-23T21:00",
+            3.59
+          ],
+          [
+            "2026-12-23T22:00",
+            3.26
+          ],
+          [
+            "2026-12-23T23:00",
+            2.88
+          ],
+          [
+            "2026-12-24T00:00",
+            2.52
+          ],
+          [
+            "2026-12-24T01:00",
+            2.18
+          ],
+          [
+            "2026-12-24T02:00",
+            1.93
+          ],
+          [
+            "2026-12-24T03:00",
+            1.88
+          ],
+          [
+            "2026-12-24T04:00",
+            2.06
+          ],
+          [
+            "2026-12-24T05:00",
+            2.35
+          ],
+          [
+            "2026-12-24T06:00",
+            2.59
+          ],
+          [
+            "2026-12-24T07:00",
+            2.75
+          ],
+          [
+            "2026-12-24T08:00",
+            2.78
+          ],
+          [
+            "2026-12-24T09:00",
+            2.65
+          ],
+          [
+            "2026-12-24T10:00",
+            2.39
+          ],
+          [
+            "2026-12-24T11:00",
+            2.11
+          ],
+          [
+            "2026-12-24T12:00",
+            1.89
+          ],
+          [
+            "2026-12-24T13:00",
+            1.78
+          ],
+          [
+            "2026-12-24T14:00",
+            1.8
+          ],
+          [
+            "2026-12-24T15:00",
+            2.04
+          ],
+          [
+            "2026-12-24T16:00",
+            2.53
+          ],
+          [
+            "2026-12-24T17:00",
+            3.09
+          ],
+          [
+            "2026-12-24T18:00",
+            3.54
+          ],
+          [
+            "2026-12-24T19:00",
+            3.8
+          ],
+          [
+            "2026-12-24T20:00",
+            3.91
+          ],
+          [
+            "2026-12-24T21:00",
+            3.85
+          ],
+          [
+            "2026-12-24T22:00",
+            3.6
+          ],
+          [
+            "2026-12-24T23:00",
+            3.24
+          ],
+          [
+            "2026-12-25T00:00",
+            2.86
+          ],
+          [
+            "2026-12-25T01:00",
+            2.48
+          ],
+          [
+            "2026-12-25T02:00",
+            2.13
+          ],
+          [
+            "2026-12-25T03:00",
+            1.9
+          ],
+          [
+            "2026-12-25T04:00",
+            1.91
+          ],
+          [
+            "2026-12-25T05:00",
+            2.15
+          ],
+          [
+            "2026-12-25T06:00",
+            2.46
+          ],
+          [
+            "2026-12-25T07:00",
+            2.7
+          ],
+          [
+            "2026-12-25T08:00",
+            2.82
+          ],
+          [
+            "2026-12-25T09:00",
+            2.79
+          ],
+          [
+            "2026-12-25T10:00",
+            2.61
+          ],
+          [
+            "2026-12-25T11:00",
+            2.33
+          ],
+          [
+            "2026-12-25T12:00",
+            2.05
+          ],
+          [
+            "2026-12-25T13:00",
+            1.85
+          ],
+          [
+            "2026-12-25T14:00",
+            1.75
+          ],
+          [
+            "2026-12-25T15:00",
+            1.81
+          ],
+          [
+            "2026-12-25T16:00",
+            2.12
+          ],
+          [
+            "2026-12-25T17:00",
+            2.66
+          ],
+          [
+            "2026-12-25T18:00",
+            3.22
+          ],
+          [
+            "2026-12-25T19:00",
+            3.62
+          ],
+          [
+            "2026-12-25T20:00",
+            3.84
+          ],
+          [
+            "2026-12-25T21:00",
+            3.9
+          ],
+          [
+            "2026-12-25T22:00",
+            3.79
+          ],
+          [
+            "2026-12-25T23:00",
+            3.51
+          ],
+          [
+            "2026-12-26T00:00",
+            3.15
+          ],
+          [
+            "2026-12-26T01:00",
+            2.77
+          ],
+          [
+            "2026-12-26T02:00",
+            2.41
+          ],
+          [
+            "2026-12-26T03:00",
+            2.07
+          ],
+          [
+            "2026-12-26T04:00",
+            1.9
+          ],
+          [
+            "2026-12-26T05:00",
+            2
+          ],
+          [
+            "2026-12-26T06:00",
+            2.31
+          ],
+          [
+            "2026-12-26T07:00",
+            2.62
+          ],
+          [
+            "2026-12-26T08:00",
+            2.8
+          ],
+          [
+            "2026-12-26T09:00",
+            2.86
+          ],
+          [
+            "2026-12-26T10:00",
+            2.78
+          ],
+          [
+            "2026-12-26T11:00",
+            2.57
+          ],
+          [
+            "2026-12-26T12:00",
+            2.28
+          ],
+          [
+            "2026-12-26T13:00",
+            2.01
+          ],
+          [
+            "2026-12-26T14:00",
+            1.83
+          ],
+          [
+            "2026-12-26T15:00",
+            1.76
+          ],
+          [
+            "2026-12-26T16:00",
+            1.88
+          ],
+          [
+            "2026-12-26T17:00",
+            2.27
+          ],
+          [
+            "2026-12-26T18:00",
+            2.82
+          ],
+          [
+            "2026-12-26T19:00",
+            3.33
+          ],
+          [
+            "2026-12-26T20:00",
+            3.64
+          ],
+          [
+            "2026-12-26T21:00",
+            3.8
+          ],
+          [
+            "2026-12-26T22:00",
+            3.81
+          ],
+          [
+            "2026-12-26T23:00",
+            3.65
+          ],
+          [
+            "2026-12-27T00:00",
+            3.34
+          ],
+          [
+            "2026-12-27T01:00",
+            2.98
+          ],
+          [
+            "2026-12-27T02:00",
+            2.63
+          ],
+          [
+            "2026-12-27T03:00",
+            2.29
+          ],
+          [
+            "2026-12-27T04:00",
+            2.01
+          ],
+          [
+            "2026-12-27T05:00",
+            1.95
+          ],
+          [
+            "2026-12-27T06:00",
+            2.16
+          ],
+          [
+            "2026-12-27T07:00",
+            2.5
+          ],
+          [
+            "2026-12-27T08:00",
+            2.76
+          ],
+          [
+            "2026-12-27T09:00",
+            2.88
+          ],
+          [
+            "2026-12-27T10:00",
+            2.88
+          ],
+          [
+            "2026-12-27T11:00",
+            2.77
+          ],
+          [
+            "2026-12-27T12:00",
+            2.52
+          ],
+          [
+            "2026-12-27T13:00",
+            2.23
+          ],
+          [
+            "2026-12-27T14:00",
+            1.99
+          ],
+          [
+            "2026-12-27T15:00",
+            1.84
+          ],
+          [
+            "2026-12-27T16:00",
+            1.82
+          ],
+          [
+            "2026-12-27T17:00",
+            2.01
+          ],
+          [
+            "2026-12-27T18:00",
+            2.45
+          ],
+          [
+            "2026-12-27T19:00",
+            2.98
+          ],
+          [
+            "2026-12-27T20:00",
+            3.39
+          ],
+          [
+            "2026-12-27T21:00",
+            3.62
+          ],
+          [
+            "2026-12-27T22:00",
+            3.7
+          ],
+          [
+            "2026-12-27T23:00",
+            3.65
+          ],
+          [
+            "2026-12-28T00:00",
+            3.43
+          ],
+          [
+            "2026-12-28T01:00",
+            3.1
+          ],
+          [
+            "2026-12-28T02:00",
+            2.77
+          ],
+          [
+            "2026-12-28T03:00",
+            2.45
+          ],
+          [
+            "2026-12-28T04:00",
+            2.15
+          ],
+          [
+            "2026-12-28T05:00",
+            1.98
+          ],
+          [
+            "2026-12-28T06:00",
+            2.05
+          ],
+          [
+            "2026-12-28T07:00",
+            2.35
+          ],
+          [
+            "2026-12-28T08:00",
+            2.67
+          ],
+          [
+            "2026-12-28T09:00",
+            2.86
+          ],
+          [
+            "2026-12-28T10:00",
+            2.93
+          ],
+          [
+            "2026-12-28T11:00",
+            2.9
+          ],
+          [
+            "2026-12-28T12:00",
+            2.74
+          ],
+          [
+            "2026-12-28T13:00",
+            2.48
+          ],
+          [
+            "2026-12-28T14:00",
+            2.21
+          ],
+          [
+            "2026-12-28T15:00",
+            2.01
+          ],
+          [
+            "2026-12-28T16:00",
+            1.9
+          ],
+          [
+            "2026-12-28T17:00",
+            1.93
+          ],
+          [
+            "2026-12-28T18:00",
+            2.18
+          ],
+          [
+            "2026-12-28T19:00",
+            2.62
+          ],
+          [
+            "2026-12-28T20:00",
+            3.08
+          ],
+          [
+            "2026-12-28T21:00",
+            3.39
+          ],
+          [
+            "2026-12-28T22:00",
+            3.53
+          ],
+          [
+            "2026-12-28T23:00",
+            3.55
+          ],
+          [
+            "2026-12-29T00:00",
+            3.43
+          ],
+          [
+            "2026-12-29T01:00",
+            3.16
+          ],
+          [
+            "2026-12-29T02:00",
+            2.83
+          ],
+          [
+            "2026-12-29T03:00",
+            2.53
+          ],
+          [
+            "2026-12-29T04:00",
+            2.25
+          ],
+          [
+            "2026-12-29T05:00",
+            2.03
+          ],
+          [
+            "2026-12-29T06:00",
+            1.99
+          ],
+          [
+            "2026-12-29T07:00",
+            2.19
+          ],
+          [
+            "2026-12-29T08:00",
+            2.52
+          ],
+          [
+            "2026-12-29T09:00",
+            2.79
+          ],
+          [
+            "2026-12-29T10:00",
+            2.93
+          ],
+          [
+            "2026-12-29T11:00",
+            2.96
+          ],
+          [
+            "2026-12-29T12:00",
+            2.9
+          ],
+          [
+            "2026-12-29T13:00",
+            2.71
+          ],
+          [
+            "2026-12-29T14:00",
+            2.45
+          ],
+          [
+            "2026-12-29T15:00",
+            2.22
+          ],
+          [
+            "2026-12-29T16:00",
+            2.05
+          ],
+          [
+            "2026-12-29T17:00",
+            1.98
+          ],
+          [
+            "2026-12-29T18:00",
+            2.06
+          ],
+          [
+            "2026-12-29T19:00",
+            2.35
+          ],
+          [
+            "2026-12-29T20:00",
+            2.76
+          ],
+          [
+            "2026-12-29T21:00",
+            3.12
+          ],
+          [
+            "2026-12-29T22:00",
+            3.32
+          ],
+          [
+            "2026-12-29T23:00",
+            3.4
+          ],
+          [
+            "2026-12-30T00:00",
+            3.35
+          ],
+          [
+            "2026-12-30T01:00",
+            3.17
+          ],
+          [
+            "2026-12-30T02:00",
+            2.88
+          ],
+          [
+            "2026-12-30T03:00",
+            2.57
+          ],
+          [
+            "2026-12-30T04:00",
+            2.3
+          ],
+          [
+            "2026-12-30T05:00",
+            2.08
+          ],
+          [
+            "2026-12-30T06:00",
+            1.98
+          ],
+          [
+            "2026-12-30T07:00",
+            2.07
+          ],
+          [
+            "2026-12-30T08:00",
+            2.33
+          ],
+          [
+            "2026-12-30T09:00",
+            2.64
+          ],
+          [
+            "2026-12-30T10:00",
+            2.86
+          ],
+          [
+            "2026-12-30T11:00",
+            2.97
+          ],
+          [
+            "2026-12-30T12:00",
+            2.99
+          ],
+          [
+            "2026-12-30T13:00",
+            2.9
+          ],
+          [
+            "2026-12-30T14:00",
+            2.7
+          ],
+          [
+            "2026-12-30T15:00",
+            2.47
+          ],
+          [
+            "2026-12-30T16:00",
+            2.27
+          ],
+          [
+            "2026-12-30T17:00",
+            2.12
+          ],
+          [
+            "2026-12-30T18:00",
+            2.08
+          ],
+          [
+            "2026-12-30T19:00",
+            2.2
+          ],
+          [
+            "2026-12-30T20:00",
+            2.47
+          ],
+          [
+            "2026-12-30T21:00",
+            2.8
+          ],
+          [
+            "2026-12-30T22:00",
+            3.05
+          ],
+          [
+            "2026-12-30T23:00",
+            3.19
+          ]
+        ],
+        "facts": [
+          [
+            "Status 33 titik pantau",
+            "27 aman, 6 waspada",
+            "Waspada: Long Pahangai, Long Bagun, Melak, Sekolaq Darat, Muara Kaman, dan Sebulu, semuanya karena hujan ringan"
+          ],
+          [
+            "Muka air di hulu",
+            "tidak tampil",
+            "Titik duga air Balai Wilayah Sungai Kalimantan IV gagal dimuat di halaman BMKG saat data diambil"
+          ]
+        ],
+        "cols": [
+          "Tanggal",
+          "Pasang",
+          "Surut"
+        ],
+        "days": [
+          [
+            "23 Des",
+            "3,84 m (19.10)",
+            "1,82 m (12.30)"
+          ],
+          [
+            "24 Des",
+            "3,91 m (20.00)",
+            "1,77 m (13.10)"
+          ],
+          [
+            "25 Des",
+            "3,90 m (20.40)",
+            "1,74 m (14.10)"
+          ],
+          [
+            "26 Des",
+            "3,83 m (21.30)",
+            "1,76 m (14.50)"
+          ],
+          [
+            "27 Des",
+            "3,71 m (22.10)",
+            "1,81 m (15.30)"
+          ],
+          [
+            "28 Des",
+            "3,56 m (22.30)",
+            "1,89 m (16.10)"
+          ],
+          [
+            "29 Des",
+            "3,43 m (00.00)",
+            "1,98 m (05.40)"
+          ],
+          [
+            "30 Des",
+            "3,35 m (00.00)",
+            "1,98 m (06.00)"
+          ]
+        ],
+        "pointsTitle": "Kondisi di 33 titik sepanjang Mahakam",
+        "pointCols": [
+          "Titik",
+          "Status",
+          "Cuaca",
+          "Angin",
+          "Suhu",
+          "Kelembapan"
+        ],
+        "points": [
+          [
+            "Long Apari",
+            "Aman",
+            "Udara kabur",
+            "0,8 km/jam dari utara",
+            "22 °C",
+            "99%"
+          ],
+          [
+            "Long Pahangai",
+            "Waspada",
+            "Hujan ringan",
+            "2,6 km/jam dari barat laut",
+            "26 °C",
+            "98%"
+          ],
+          [
+            "Long Bagun",
+            "Waspada",
+            "Hujan ringan",
+            "2,6 km/jam dari tenggara",
+            "24 °C",
+            "98%"
+          ],
+          [
+            "Laham",
+            "Aman",
+            "Berawan",
+            "6,2 km/jam dari timur",
+            "26 °C",
+            "95%"
+          ],
+          [
+            "Long Hubung",
+            "Aman",
+            "Berawan",
+            "2,9 km/jam dari barat daya",
+            "27 °C",
+            "95%"
+          ],
+          [
+            "Long Iram",
+            "Aman",
+            "Berawan",
+            "1,9 km/jam dari barat laut",
+            "27 °C",
+            "93%"
+          ],
+          [
+            "Tering",
+            "Aman",
+            "Berawan",
+            "4,4 km/jam dari timur",
+            "27 °C",
+            "92%"
+          ],
+          [
+            "Melak",
+            "Waspada",
+            "Hujan ringan",
+            "5,6 km/jam dari timur laut",
+            "26 °C",
+            "94%"
+          ],
+          [
+            "Mook Manaar Bulatn",
+            "Aman",
+            "Berawan",
+            "7,4 km/jam dari tenggara",
+            "26 °C",
+            "97%"
+          ],
+          [
+            "Barong Tongkok",
+            "Aman",
+            "Udara kabur",
+            "8 km/jam dari timur",
+            "26 °C",
+            "98%"
+          ],
+          [
+            "Sekolaq Darat",
+            "Waspada",
+            "Hujan ringan",
+            "5,6 km/jam dari timur laut",
+            "26 °C",
+            "96%"
+          ],
+          [
+            "Muara Pahu",
+            "Aman",
+            "Berawan",
+            "4,8 km/jam dari timur laut",
+            "27 °C",
+            "97%"
+          ],
+          [
+            "Penyinggahan",
+            "Aman",
+            "Berawan",
+            "4,4 km/jam dari timur",
+            "27 °C",
+            "94%"
+          ],
+          [
+            "Muara Muntai",
+            "Aman",
+            "Berawan",
+            "6,2 km/jam dari tenggara",
+            "26 °C",
+            "98%"
+          ],
+          [
+            "Muara Wis",
+            "Aman",
+            "Berawan",
+            "1,4 km/jam dari selatan",
+            "27 °C",
+            "97%"
+          ],
+          [
+            "Kota Bangun",
+            "Aman",
+            "Berawan",
+            "3,9 km/jam dari tenggara",
+            "28 °C",
+            "87%"
+          ],
+          [
+            "Muara Kaman",
+            "Waspada",
+            "Hujan ringan",
+            "4,1 km/jam dari timur laut",
+            "26 °C",
+            "97%"
+          ],
+          [
+            "Sebulu",
+            "Waspada",
+            "Hujan ringan",
+            "6,7 km/jam dari selatan",
+            "26 °C",
+            "98%"
+          ],
+          [
+            "Tenggarong Seberang",
+            "Aman",
+            "Berawan",
+            "10,5 km/jam dari timur laut",
+            "28 °C",
+            "85%"
+          ],
+          [
+            "Tenggarong",
+            "Aman",
+            "Udara kabur",
+            "6,5 km/jam dari tenggara",
+            "26 °C",
+            "99%"
+          ],
+          [
+            "Loa Kulu",
+            "Aman",
+            "Berawan",
+            "7,1 km/jam dari timur laut",
+            "29 °C",
+            "82%"
+          ],
+          [
+            "Loa Janan",
+            "Aman",
+            "Udara kabur",
+            "0,7 km/jam dari tenggara",
+            "26 °C",
+            "98%"
+          ],
+          [
+            "Loa Janan Ilir",
+            "Aman",
+            "Berawan",
+            "6,4 km/jam dari barat daya",
+            "28 °C",
+            "88%"
+          ],
+          [
+            "Sungai Kunjang",
+            "Aman",
+            "Berawan",
+            "6,4 km/jam dari barat daya",
+            "27 °C",
+            "93%"
+          ],
+          [
+            "Samarinda Ulu",
+            "Aman",
+            "Berawan",
+            "6,4 km/jam dari barat daya",
+            "28 °C",
+            "88%"
+          ],
+          [
+            "Samarinda Seberang",
+            "Aman",
+            "Berawan",
+            "6,4 km/jam dari barat daya",
+            "28 °C",
+            "89%"
+          ],
+          [
+            "Samarinda Kota",
+            "Aman",
+            "Berawan",
+            "6,1 km/jam dari timur laut",
+            "28 °C",
+            "86%"
+          ],
+          [
+            "Samarinda Ilir",
+            "Aman",
+            "Berawan",
+            "6,9 km/jam dari timur laut",
+            "28 °C",
+            "85%"
+          ],
+          [
+            "Palaran",
+            "Aman",
+            "Berawan",
+            "6,1 km/jam dari timur laut",
+            "28 °C",
+            "86%"
+          ],
+          [
+            "Sambutan",
+            "Aman",
+            "Berawan",
+            "8,3 km/jam dari timur laut",
+            "29 °C",
+            "78%"
+          ],
+          [
+            "Anggana",
+            "Aman",
+            "Berawan",
+            "8,4 km/jam dari timur laut",
+            "28 °C",
+            "79%"
+          ],
+          [
+            "Sanga Sanga",
+            "Aman",
+            "Berawan",
+            "9 km/jam dari timur laut",
+            "28 °C",
+            "79%"
+          ],
+          [
+            "Muara Jawa",
+            "Aman",
+            "Udara kabur",
+            "0,7 km/jam dari tenggara",
+            "26 °C",
+            "98%"
+          ]
+        ]
+      },
+      {
+        "name": "Sungai Barito",
+        "place": "Pasang surut di Pelabuhan Muara Sungai Barito, Banjarmasin, tiap 3 jam mulai 24 Desember pukul 07.00",
+        "zone": "WIB",
+        "offset": "+07:00",
+        "taken": "23 Desember 2026, 15.30 WIB",
+        "src": "BMKG Maritim",
+        "url": "https://maritim.bmkg.go.id/cuaca/pelabuhan/pelabuhan-muara-sungai-barito-banjarmasin",
+        "tide": [
+          [
+            "2026-12-23T07:00",
+            -1.22
+          ],
+          [
+            "2026-12-23T08:00",
+            -1.48
+          ],
+          [
+            "2026-12-23T09:00",
+            -1.66
+          ],
+          [
+            "2026-12-23T10:00",
+            -1.55
+          ],
+          [
+            "2026-12-23T11:00",
+            -0.75
+          ],
+          [
+            "2026-12-23T12:00",
+            -0.36
+          ],
+          [
+            "2026-12-23T13:00",
+            0.41
+          ],
+          [
+            "2026-12-23T14:00",
+            1.14
+          ],
+          [
+            "2026-12-23T15:00",
+            1.45
+          ],
+          [
+            "2026-12-23T16:00",
+            1.38
+          ],
+          [
+            "2026-12-23T17:00",
+            1.02
+          ],
+          [
+            "2026-12-23T18:00",
+            0.69
+          ],
+          [
+            "2026-12-23T19:00",
+            0.45
+          ],
+          [
+            "2026-12-23T20:00",
+            0.24
+          ],
+          [
+            "2026-12-23T21:00",
+            0.06
+          ],
+          [
+            "2026-12-23T22:00",
+            -0.01
+          ],
+          [
+            "2026-12-23T23:00",
+            0
+          ],
+          [
+            "2026-12-24T00:00",
+            0.26
+          ],
+          [
+            "2026-12-24T01:00",
+            0.59
+          ],
+          [
+            "2026-12-24T02:00",
+            0.78
+          ],
+          [
+            "2026-12-24T03:00",
+            0.94
+          ],
+          [
+            "2026-12-24T04:00",
+            0.7
+          ],
+          [
+            "2026-12-24T05:00",
+            0.32
+          ],
+          [
+            "2026-12-24T06:00",
+            -0.27
+          ],
+          [
+            "2026-12-24T07:00",
+            -0.97
+          ],
+          [
+            "2026-12-24T10:00",
+            -1.93
+          ],
+          [
+            "2026-12-24T13:00",
+            -0.39
+          ],
+          [
+            "2026-12-24T16:00",
+            1.55
+          ],
+          [
+            "2026-12-24T19:00",
+            1.13
+          ],
+          [
+            "2026-12-24T22:00",
+            0.25
+          ],
+          [
+            "2026-12-25T01:00",
+            0.29
+          ],
+          [
+            "2026-12-25T04:00",
+            0.69
+          ],
+          [
+            "2026-12-25T07:00",
+            -0.58
+          ],
+          [
+            "2026-12-25T10:00",
+            -1.95
+          ],
+          [
+            "2026-12-25T13:00",
+            -1.02
+          ],
+          [
+            "2026-12-25T16:00",
+            1.22
+          ],
+          [
+            "2026-12-25T19:00",
+            1.4
+          ],
+          [
+            "2026-12-25T22:00",
+            0.44
+          ],
+          [
+            "2026-12-26T01:00",
+            -0.06
+          ],
+          [
+            "2026-12-26T04:00",
+            0.65
+          ],
+          [
+            "2026-12-26T07:00",
+            -0.02
+          ]
+        ],
+        "facts": [
+          [
+            "Cuaca 23 Desember pukul 15.00",
+            "Hujan ringan",
+            "Angin dari barat 6 knot dengan hembusan 16 knot, gelombang 0,8 m, arus 0,7 knot"
+          ],
+          [
+            "Jarak pandang terendah",
+            "4 km",
+            "25 Desember pukul 13.00–22.00, udara kabur dan hujan ringan"
+          ]
+        ],
+        "cols": [
+          "Tanggal",
+          "Pasang",
+          "Surut",
+          "Gelombang",
+          "Hembusan"
+        ],
+        "days": [
+          [
+            "23 Des",
+            "+1,45 m (15.00)",
+            "−1,66 m (09.00)",
+            "1,1 m",
+            "16 knot"
+          ],
+          [
+            "24 Des",
+            "+1,55 m (16.00)",
+            "−1,93 m (10.00)",
+            "0,6 m",
+            "13 knot"
+          ],
+          [
+            "25 Des",
+            "+1,40 m (19.00)",
+            "−1,95 m (10.00)",
+            "0,7 m",
+            "13 knot"
+          ]
+        ]
+      }
+    ]
+  }
+}
