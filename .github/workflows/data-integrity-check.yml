@@ -1,0 +1,27 @@
+name: Data integrity check
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:30 WIB setiap hari (17:30 UTC hari sebelumnya)
+    - cron: "30 17 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-integrity-check
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate dashboard JSON
+        run: python scripts/validate_data.py
