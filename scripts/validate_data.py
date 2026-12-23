@@ -122,6 +122,23 @@ if isinstance(bps, dict):
     check("bps-ekspor.json: atribusi", bps.get("attribution") == "Layanan ini menggunakan API Badan Pusat Statistik (BPS).", "atribusi BPS sesuai ketentuan")
     check("bps-ekspor.json: sumber", str(bps.get("sourcePage","")).startswith("https://") and bool(bps.get("weightLastUpdated")) and bool(bps.get("valueLastUpdated")), "tautan sumber dan waktu pembaruan tersedia")
 
+
+bps_trade = load("bps-destinasi.json")
+if isinstance(bps_trade, dict):
+    trade_dest = bps_trade.get("destinations")
+    trade_monthly = bps_trade.get("monthlyDestinations")
+    trade_codes = [x.get("code") for x in bps_trade.get("hsCodes", []) if isinstance(x, dict)]
+    expected_codes = ["27011100", "27011210", "27011290"]
+    check("bps-destinasi.json: kode HS", trade_codes == expected_codes, f"kode tercakup: {trade_codes}")
+    check("bps-destinasi.json: tahun", bps_trade.get("years") == [2024, 2025, 2026], f"tahun={bps_trade.get('years')}")
+    check("bps-destinasi.json: negara tujuan", isinstance(trade_dest, list) and len(trade_dest) > 0 and all(isinstance(x, dict) and bool(str(x.get("country","")).strip()) and x.get("year") in [2024,2025,2026] and isinstance(x.get("valueUSD"), (int,float)) and x["valueUSD"] >= 0 and isinstance(x.get("netWeightKg"), (int,float)) and x["netWeightKg"] >= 0 for x in trade_dest), f"{len(trade_dest) if isinstance(trade_dest,list) else 0} baris negara-tahun")
+    trade_periods = [x.get("period") for x in trade_monthly if isinstance(x, dict)] if isinstance(trade_monthly, list) else []
+    check("bps-destinasi.json: seri bulanan", bool(trade_periods) and trade_periods == sorted(trade_periods) and all(re.fullmatch(r"\\d{4}-\\d{2}", str(x)) for x in trade_periods), f"{len(trade_periods)} baris negara-bulan")
+    check("bps-destinasi.json: periode terakhir", bps_trade.get("asOf") == max(trade_periods) if trade_periods else False, f"asOf={bps_trade.get('asOf')}")
+    check("bps-destinasi.json: HS breakdown", isinstance(bps_trade.get("hsBreakdown"), list) and len(bps_trade["hsBreakdown"]) == 9, f"{len(bps_trade.get('hsBreakdown', []))} baris tahun-kode")
+    check("bps-destinasi.json: atribusi", bps_trade.get("attribution") == "Layanan ini menggunakan API Badan Pusat Statistik (BPS).", "atribusi BPS sesuai ketentuan")
+    check("bps-destinasi.json: cakupan", "bukan keseluruhan ekspor batubara" in str(bps_trade.get("coverageNote","")).lower() and bool(bps_trade.get("definition")), "cakupan parsial dan definisi dinyatakan")
+
 failed = [item for item in checks if not item[1]]
 print(f"Data checks: {len(checks) - len(failed)} lulus, {len(failed)} gagal.")
 for label, ok, detail in checks:
