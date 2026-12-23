@@ -8,9 +8,9 @@ from urllib.error import HTTPError, URLError
 KEY = os.environ.get("INDONESIA_COAL_TERMINAL", "").strip()
 BASE = "https://webapi.bps.go.id/v1/api/dataexim"
 
-def probe(year: str) -> dict:
-    # BPS dataexim: export=1, HS full-code classification=2, monthly=1.
-    url = f"{BASE}/sumber/1/kodehs/2701/jenishs/2/tahun/{year}/periode/1/key/{KEY}/"
+def probe(year: str, hs_code: str, hs_type: str) -> dict:
+    # BPS dataexim: export=1, HS full-code classification=2 or chapter=1, monthly=1.
+    url = f"{BASE}/sumber/1/kodehs/{hs_code}/jenishs/{hs_type}/tahun/{year}/periode/1/key/{KEY}/"
     req = Request(url, headers={"User-Agent":"Indonesia-Coal-Terminal/1.0","Accept":"application/json"})
     with urlopen(req, timeout=60) as response:
         body = response.read().decode("utf-8-sig")
@@ -43,16 +43,20 @@ def main():
     if not KEY:
         raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
     results = []
-    for year in ("2026", "2025"):
+    cases = [("2026","2701","2"),("2025","2701","2"),("2024","2701","2"),("2024","27","1")]
+    for year, hs_code, hs_type in cases:
         try:
-            results.append(probe(year))
+            result = probe(year, hs_code, hs_type)
+            result["hsQuery"] = hs_code
+            result["hsType"] = hs_type
+            results.append(result)
         except HTTPError as exc:
             detail = exc.read().decode("utf-8","replace")[:240]
             raise RuntimeError(f"BPS dataexim HTTP {exc.code} untuk {year}: {detail}") from exc
         except (URLError, TimeoutError, ValueError) as exc:
             raise RuntimeError(f"BPS dataexim gagal untuk {year}: {type(exc).__name__}: {str(exc)[:240]}") from exc
         time.sleep(1)
-    print(json.dumps({"endpoint": BASE, "query": {"sumber":1,"kodehs":"2701","jenishs":2,"periode":1}, "results":results}, ensure_ascii=False, indent=2))
+    print(json.dumps({"endpoint": BASE, "query": {"sumber":1,"kodehs":"2701 (full HS) and 27 (2-digit chapter)","jenishs":"2 and 1","periode":1}, "results":results}, ensure_ascii=False, indent=2))
 
 if __name__ == "__main__":
     try:
