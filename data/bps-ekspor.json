@@ -1,0 +1,79 @@
+{
+  "source": "Badan Pusat Statistik (BPS) — WebAPI",
+  "sourcePage": "https://www.bps.go.id/id/exim",
+  "apiEndpoint": "https://webapi.bps.go.id/v1/api/view",
+  "attribution": "Layanan ini menggunakan API Badan Pusat Statistik (BPS).",
+  "definition": "Diolah dari dokumen kepabeanan Ditjen Bea dan Cukai (PEB dan PIB).",
+  "weightTableId": 2324,
+  "valueTableId": 2323,
+  "weightUnit": "Ribu ton",
+  "valueUnit": "Juta US$",
+  "weightLastUpdated": "2026-12-22 10:16:52",
+  "valueLastUpdated": "2026-12-22 10:16:44",
+  "asOf": "2026-10",
+  "fetchedAt": "2026-12-23T10:55:12+00:00",
+  "series": [
+    {
+      "period": "2026-01",
+      "month": "Januari 2026",
+      "weightThousandTon": 29537.4,
+      "valueMillionUSD": 1820.4
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari 2026",
+      "weightThousandTon": 26854.4,
+      "valueMillionUSD": 1656.9
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret 2026",
+      "weightThousandTon": 29477.9,
+      "valueMillionUSD": 2026.2
+    },
+    {
+      "period": "2026-04",
+      "month": "April 2026",
+      "weightThousandTon": 28666.4,
+      "valueMillionUSD": 2068.6
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei 2026",
+      "weightThousandTon": 29026.7,
+      "valueMillionUSD": 2174.9
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni 2026",
+      "weightThousandTon": 28891.8,
+      "valueMillionUSD": 2291.7
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli 2026",
+      "weightThousandTon": 29020.3,
+      "valueMillionUSD": 2431.2
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus 2026",
+      "weightThousandTon": 26226.0,
+      "valueMillionUSD": 2113.2
+    },
+    {
+      "period": "2026-09",
+      "month": "September 2026",
+      "weightThousandTon": 27346.6,
+      "valueMillionUSD": 2223.7
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober 2026",
+      "weightThousandTon": 30446.9,
+      "valueMillionUSD": 2617.5
+    }
+  ],
+  "notes": "Statistik kepabeanan BPS ditampilkan terpisah dari seri produksi/ekspor ESDM. Jangan menjumlahkan atau membandingkan langsung tanpa menyamakan cakupan dan definisi.",
+  "sourceNote": "Catatan: \t\t\t\t\t\t\t\t\t\nDiolah dari dokumen kepabeanan Ditjen Bea dan Cukai (PEB dan PIB)"
+}
