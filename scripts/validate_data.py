@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Validate dashboard data files without changing source data."""
+# Triggered on pushes, manually, and daily by GitHub Actions.
 from __future__ import annotations
 import json
 import os
