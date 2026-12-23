@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Validate dashboard data files without changing source data."""
+from __future__ import annotations
+import json
+import os
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+checks: list[tuple[str, bool, str]] = []
+
+def check(label: str, ok: bool, detail: str) -> None:
+    checks.append((label, ok, detail))
+
+def load(name: str):
+    path = DATA / name
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        check(name, False, f"JSON tidak dapat dibaca: {exc}")
+        return None
+
+def valid_date(value) -> bool:
+    try:
+        date.fromisoformat(value)
+        return True
+    except (TypeError, ValueError):
+        return False
+
+pasar = load("pasar.json")
+if isinstance(pasar, dict):
+    check("pasar.json: struktur", all(k in pasar for k in ("updated", "periods", "hba", "australia", "log")), "field utama tersedia")
+    check("pasar.json: tanggal", valid_date(pasar.get("updated")), f"updated={pasar.get('updated')}")
+    periods = pasar.get("periods", [])
+    series = pasar.get("hba", {})
+    check("pasar.json: seri HBA", isinstance(periods, list) and isinstance(series, dict) and bool(series), "periode dan seri tersedia")
+    if isinstance(periods, list) and isinstance(series, dict):
+        for key, values in series.items():
+            ok = isinstance(values, list) and len(values) == len(periods) and all(v is None or isinstance(v, (int, float)) for v in values)
+            check(f"pasar.json: {key}", ok, f"{len(values) if isinstance(values, list) else 'bukan array'} nilai untuk {len(periods)} periode")
+
+emiten = load("emiten.json")
+if isinstance(emiten, list):
+    codes = [x.get("code") for x in emiten if isinstance(x, dict)]
+    check("emiten.json: daftar", len(emiten) > 0 and len(codes) == len(emiten) and len(set(codes)) == len(codes), f"{len(emiten)} emiten; kode unik")
+    for row in emiten:
+        if not isinstance(row, dict):
+            check("emiten.json: record", False, "record bukan object")
+            continue
+        check(f"emiten {row.get('code', '?')}: sumber", isinstance(row.get("src"), list) and len(row["src"]) > 0, "referensi sumber tersedia" if row.get("src") else "referensi sumber belum ada")
+
+katalis = load("katalis.json")
+if isinstance(katalis, dict):
+    items = katalis.get("items")
+    check("katalis.json: struktur", isinstance(items, list) and len(items) > 0, f"{len(items) if isinstance(items, list) else 0} item")
+    check("katalis.json: tanggal", valid_date(katalis.get("asOf")), f"asOf={katalis.get('asOf')}")
+    for i, item in enumerate(items or []):
+        ok = isinstance(item, dict) and bool(item.get("title")) and str(item.get("url", "")).startswith("https://")
+        check(f"katalis item {i+1}", ok, "judul dan tautan HTTPS tersedia")
+
+modul = load("modul.json")
+if isinstance(modul, dict):
+    rivers = (modul.get("rivers") or {}).get("items", [])
+    check("modul.json: tanggal", valid_date(modul.get("asOf")), f"asOf={modul.get('asOf')}")
+    check("modul.json: pasang surut", isinstance(rivers, list) and len(rivers) > 0, f"{len(rivers) if isinstance(rivers, list) else 0} lokasi")
+    for river in rivers or []:
+        tide = river.get("tide", []) if isinstance(river, dict) else []
+        check(f"pasang surut {river.get('name', '?') if isinstance(river, dict) else '?'}", isinstance(tide, list) and len(tide) > 0, f"{len(tide) if isinstance(tide, list) else 0} titik")
+
+cuaca = load("cuaca.json")
+if isinstance(cuaca, dict):
+    days, areas = cuaca.get("days"), cuaca.get("areas")
+    check("cuaca.json: tanggal", valid_date(cuaca.get("asOf")), f"asOf={cuaca.get('asOf')}")
+    check("cuaca.json: cakupan", isinstance(days, list) and len(days) > 0 and isinstance(areas, list) and len(areas) > 0, f"{len(areas) if isinstance(areas, list) else 0} area; {len(days) if isinstance(days, list) else 0} hari")
+    if isinstance(days, list) and isinstance(areas, list):
+        for area in areas:
+            if not isinstance(area, dict):
+                check("cuaca area", False, "record bukan object")
+                continue
+            forecast = area.get("w")
+            ok = isinstance(forecast, list) and len(forecast) == len(days) and all(isinstance(v, list) and len(v) >= 3 for v in forecast)
+            check(f"cuaca {area.get('kec', '?')}", ok, f"{len(forecast) if isinstance(forecast, list) else 0} prakiraan untuk {len(days)} hari")
+
+failed = [item for item in checks if not item[1]]
+print(f"Data checks: {len(checks) - len(failed)} lulus, {len(failed)} gagal.")
+for label, ok, detail in checks:
+    print(f"{'PASS' if ok else 'FAIL'} | {label} | {detail}")
+
+summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+if summary_path:
+    with open(summary_path, "a", encoding="utf-8") as summary:
+        summary.write("# Indonesia Coal Terminal — pemeriksaan data\n\n")
+        summary.write(f"**{len(checks) - len(failed)} lulus · {len(failed)} gagal**\n\n")
+        summary.write("| Status | Pemeriksaan | Hasil |\n|---|---|---|\n")
+        for label, ok, detail in checks:
+            summary.write(f"| {'PASS' if ok else 'FAIL'} | {label} | {detail} |\n")
+
+sys.exit(1 if failed else 0)
