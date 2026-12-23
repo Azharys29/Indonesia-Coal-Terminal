@@ -74,8 +74,10 @@ locations = load("cuaca-locations.json")
 if isinstance(locations, dict):
     location_areas = locations.get("areas", [])
     village_codes = [v.get("adm4") for a in location_areas if isinstance(a, dict) for v in a.get("villages", []) if isinstance(v, dict)]
+    supported_codes = [v.get("adm4") for a in location_areas if isinstance(a, dict) for v in a.get("villages", []) if isinstance(v, dict) and v.get("supported", True)]
     check("cuaca-locations.json: cakupan", len(location_areas) == 15 and len(village_codes) == 206, str(len(location_areas)) + " kecamatan; " + str(len(village_codes)) + " desa/kelurahan")
     check("cuaca-locations.json: kode ADM4", len(set(village_codes)) == len(village_codes) and all(isinstance(x, str) and len(x.split(".")) == 4 for x in village_codes), "kode ADM4 unik dan lengkap")
+    check("cuaca-locations.json: dukungan BMKG", len(supported_codes) == 202 and len(village_codes) - len(supported_codes) == 4, str(len(supported_codes)) + " didukung; " + str(len(village_codes)-len(supported_codes)) + " belum tersedia")
 cuaca = load("cuaca.json")
 if isinstance(cuaca, dict):
     days, areas = cuaca.get("days"), cuaca.get("areas")
@@ -90,7 +92,7 @@ if isinstance(cuaca, dict):
         check("cuaca.json: waktu sumber BMKG", timestamp_ok, "analysisDate tersedia dan valid")
     if cuaca.get("coverage"):
         coverage = cuaca["coverage"]
-        check("cuaca.json: cakupan BMKG", coverage.get("districts") == 15 and coverage.get("villages") == 206, str(coverage.get("districts")) + " kecamatan; " + str(coverage.get("villages")) + " desa/kelurahan")
+        check("cuaca.json: cakupan BMKG", coverage.get("districts") == 15 and coverage.get("villages") == 202 and coverage.get("villagesInMapping") == 206 and coverage.get("unsupportedVillages") == 4, str(coverage.get("villages")) + "/" + str(coverage.get("villagesInMapping")) + " desa/kelurahan; " + str(coverage.get("unsupportedVillages")) + " belum tersedia")
     check("cuaca.json: cakupan", isinstance(days, list) and len(days) > 0 and isinstance(areas, list) and len(areas) > 0, f"{len(areas) if isinstance(areas, list) else 0} area; {len(days) if isinstance(days, list) else 0} hari")
     if isinstance(days, list) and isinstance(areas, list):
         for area in areas:
