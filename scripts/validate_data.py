@@ -114,10 +114,11 @@ bps = load("bps-ekspor.json")
 if isinstance(bps, dict):
     bps_series = bps.get("series")
     periods = [x.get("period") for x in bps_series if isinstance(x, dict)] if isinstance(bps_series, list) else []
-    period_ok = bool(periods) and periods == sorted(set(periods)) and all(re.fullmatch(r"\\d{4}-\\d{2}", str(x)) for x in periods)
+    period_ok = bool(periods) and periods == sorted(set(periods)) and all(re.fullmatch(r"\d{4}-\d{2}", str(x)) for x in periods)
     check("bps-ekspor.json: struktur", bps.get("weightTableId") == 2324 and bps.get("valueTableId") == 2323 and isinstance(bps_series, list) and len(bps_series) > 0, "tabel berat 2324 dan nilai 2323 tersedia")
-    check("bps-ekspor.json: periode", period_ok and bps.get("asOf") == periods[-1], f"asOf={bps.get('asOf')}; {len(periods)} bulan")
-    check("bps-ekspor.json: nilai", all(isinstance(x.get("weightThousandTon"), (int,float)) and x["weightThousandTon"] > 0 and isinstance(x.get("valueMillionUSD"), (int,float)) and x["valueMillionUSD"] > 0 for x in bps_series if isinstance(x, dict)), "berat dan nilai batu bara tersedia sebagai angka positif")
+    complete = [x.get("period") for x in bps_series if isinstance(x, dict) and isinstance(x.get("weightThousandTon"), (int,float)) and x["weightThousandTon"] > 0 and isinstance(x.get("valueMillionUSD"), (int,float)) and x["valueMillionUSD"] > 0]
+    check("bps-ekspor.json: periode", period_ok and len(complete) >= 3 and bps.get("asOf") == complete[-1], f"asOf={bps.get('asOf')}; {len(periods)} bulan; {len(complete)} lengkap")
+    check("bps-ekspor.json: nilai", all((x.get("weightThousandTon") is None or isinstance(x.get("weightThousandTon"), (int,float)) and x["weightThousandTon"] > 0) and (x.get("valueMillionUSD") is None or isinstance(x.get("valueMillionUSD"), (int,float)) and x["valueMillionUSD"] > 0) for x in bps_series if isinstance(x, dict)), "nilai kosong dipertahankan; angka yang tersedia positif")
     check("bps-ekspor.json: atribusi", bps.get("attribution") == "Layanan ini menggunakan API Badan Pusat Statistik (BPS).", "atribusi BPS sesuai ketentuan")
     check("bps-ekspor.json: sumber", str(bps.get("sourcePage","")).startswith("https://") and bool(bps.get("weightLastUpdated")) and bool(bps.get("valueLastUpdated")), "tautan sumber dan waktu pembaruan tersedia")
 
