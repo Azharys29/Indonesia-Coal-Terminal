@@ -194,7 +194,7 @@ def main():
         "fetchedAt":datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "units":{"value":"US$","netWeight":"kg"},
         "definition":"Nilai ekspor dalam US$ dan berat bersih dalam kg, diagregasi dari data BPS menurut negara tujuan, kode HS, pelabuhan keluar, dan bulan transaksi.",
-        "coverageNote":"Cakupan inti batubara mencakup empat pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, 27011290, dan 27011900. Ini mencakup empat pos utama kelompok HS 2701, tetapi bukan seluruh Bab 27. Pos 27012000 (briket) tidak mengembalikan record pada pengujian API dan tidak diisi nol. Lignit 27021000 diuji terpisah, tetapi tidak dimasukkan karena merupakan kelompok HS 2702 dan tidak termasuk kategori Batu bara pada tabel pembanding BPS 2323/2324. Bulan tanpa record tidak ditampilkan dan tidak diartikan sebagai ekspor nol. Pangsa negara dihitung hanya terhadap empat pos HS 2701 yang tercakup.",
+        "coverageNote":"Cakupan inti batubara mencakup empat pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, 27011290, dan 27011900. Ini mencakup empat pos utama kelompok HS 2701, tetapi bukan keseluruhan ekspor batubara nasional maupun seluruh Bab 27. Pos 27012000 (briket) tidak mengembalikan record pada pengujian API dan tidak diisi nol. Lignit 27021000 diuji terpisah, tetapi tidak dimasukkan karena merupakan kelompok HS 2702 dan tidak termasuk kategori Batu bara pada tabel pembanding BPS 2323/2324. Bulan tanpa record tidak ditampilkan dan tidak diartikan sebagai ekspor nol. Pangsa negara dihitung hanya terhadap empat pos HS 2701 yang tercakup.",
         "totalsByYear":totals_by_year,
         "hsBreakdown":hs_breakdown,
         "destinations":destinations,
