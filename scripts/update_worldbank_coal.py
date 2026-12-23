@@ -70,7 +70,7 @@ def read_monthly_series(workbook_bytes):
     for row_idx, row in enumerate(ws.iter_rows(min_row=1, max_row=min(ws.max_row, 30), values_only=True), start=1):
         for col_idx, value in enumerate(row):
             label = str(value or "").strip().replace("**", "").strip().lower()
-            if label == "coal, australia":
+            if label in ("coal, australia", "coal, australian"):
                 header_row, coal_col = row_idx, col_idx
             if label in ("date", "month", "period"):
                 date_col = col_idx
