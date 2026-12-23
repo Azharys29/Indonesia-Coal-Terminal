@@ -1,0 +1,57 @@
+name: Update BMKG weather
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test data retrieval without changing cuaca.json"
+        required: false
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_bmkg_weather.py"
+      - "data/cuaca-locations.json"
+      - ".github/workflows/update-bmkg-weather.yml"
+  schedule:
+    # 02:30 and 14:30 WIB (19:30 and 07:30 UTC)
+    - cron: "30 19,7 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-bmkg-weather
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch and aggregate BMKG forecasts
+        id: update
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/update_bmkg_weather.py --dry-run
+          else
+            python scripts/update_bmkg_weather.py
+          fi
+      - name: Validate dashboard data
+        if: ${{ inputs.dry_run != true }}
+        run: python scripts/validate_data.py
+      - name: Commit updated weather data
+        if: ${{ steps.update.outputs.changed == 'true' && inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cuaca.json
+          git commit -m "Update BMKG weather forecast"
+          git push
