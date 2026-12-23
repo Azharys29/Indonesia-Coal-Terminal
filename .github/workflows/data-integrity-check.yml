@@ -2,6 +2,12 @@ name: Data integrity check
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/*.json"
+      - "scripts/validate_data.py"
+      - ".github/workflows/data-integrity-check.yml"
   schedule:
     # 00:30 WIB setiap hari (17:30 UTC hari sebelumnya)
     - cron: "30 17 * * *"
