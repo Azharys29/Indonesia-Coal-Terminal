@@ -199,6 +199,10 @@
     [
       "Oktober 2026",
       152.3
+    ],
+    [
+      "November 2026",
+      146.4
     ]
   ],
   "log": [
@@ -226,5 +230,11 @@
       "2026-12-23",
       "Versi awal situs."
     ]
-  ]
+  ],
+  "australiaAsOf": "2026-11",
+  "australiaSource": "World Bank Commodity Price Data (The Pink Sheet), Monthly Prices",
+  "australiaSourcePage": "https://www.worldbank.org/en/research/commodity-markets?language=en",
+  "australiaSourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "australiaSpecification": "Coal, Australia; thermal coal FOB Newcastle, 6,000 kcal/kg; monthly average; nominal US$/metric tonne.",
+  "australiaFetchedAt": "2026-12-23T17:23+07:00"
 }
