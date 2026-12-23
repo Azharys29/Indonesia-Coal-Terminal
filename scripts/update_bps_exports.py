@@ -131,9 +131,16 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     serialized = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    if OUT.exists() and OUT.read_text(encoding="utf-8") == serialized:
-        print(f"UNCHANGED | asOf={payload['asOf']} | months={len(series)}")
-        return
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8"))
+            comparable_old = {k:v for k,v in old.items() if k != "fetchedAt"}
+            comparable_new = {k:v for k,v in payload.items() if k != "fetchedAt"}
+            if comparable_old == comparable_new:
+                print(f"UNCHANGED | asOf={payload['asOf']} | months={len(series)} | source data has not changed")
+                return
+        except (ValueError, TypeError):
+            pass
     temp = OUT.with_suffix(".json.tmp")
     temp.write_text(serialized, encoding="utf-8")
     json.loads(temp.read_text(encoding="utf-8"))
