@@ -43,7 +43,8 @@ def main():
     if not KEY:
         raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
     results = []
-    cases = [("2026","2701","2"),("2025","2701","2"),("2024","2701","2"),("2024","27","1")]
+    # BTKI 2022 eight-digit coal subheadings; test the reference year with confirmed chapter data.
+    cases = [("2024", code, "2") for code in ("27011100","27011210","27011290","27011900","27012000")]
     for year, hs_code, hs_type in cases:
         try:
             result = probe(year, hs_code, hs_type)
@@ -56,7 +57,7 @@ def main():
         except (URLError, TimeoutError, ValueError) as exc:
             raise RuntimeError(f"BPS dataexim gagal untuk {year}: {type(exc).__name__}: {str(exc)[:240]}") from exc
         time.sleep(1)
-    print(json.dumps({"endpoint": BASE, "query": {"sumber":1,"kodehs":"2701 (full HS) and 27 (2-digit chapter)","jenishs":"2 and 1","periode":1}, "results":results}, ensure_ascii=False, indent=2))
+    print(json.dumps({"endpoint": BASE, "query": {"sumber":1,"kodehs":"BTKI 2022 coal subheadings (8 digits)","jenishs":"2","periode":1}, "results":results}, ensure_ascii=False, indent=2))
 
 if __name__ == "__main__":
     try:
