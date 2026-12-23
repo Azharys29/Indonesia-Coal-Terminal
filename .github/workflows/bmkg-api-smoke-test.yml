@@ -1,0 +1,30 @@
+name: BMKG API smoke test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/test_bmkg_api.py"
+      - ".github/workflows/bmkg-api-smoke-test.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bmkg-api-smoke-test
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test official BMKG forecast endpoint
+        run: python scripts/test_bmkg_api.py
