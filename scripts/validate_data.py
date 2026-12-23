@@ -38,7 +38,7 @@ if isinstance(pasar, dict):
     check("pasar.json: harga Australia", isinstance(australia, list) and len(australia) > 0 and all(isinstance(row, list) and len(row) >= 2 and isinstance(row[0], str) and isinstance(row[1], (int, float)) and row[1] > 0 for row in australia), "seri harga dan nilai numerik tersedia")
     if pasar.get("australiaAsOf"):
         import re
-        asof_ok = bool(re.fullmatch(r"\\d{4}-\\d{2}", str(pasar["australiaAsOf"])))
+        asof_ok = bool(re.fullmatch(r"\d{4}-\d{2}", str(pasar["australiaAsOf"])))
         check("pasar.json: periode sumber Australia", asof_ok, "format periode YYYY-MM")
     periods = pasar.get("periods", [])
     series = pasar.get("hba", {})
