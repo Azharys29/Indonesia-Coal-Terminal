@@ -97,13 +97,16 @@ def main():
     args = parser.parse_args()
     old = json.loads(WEATHER_FILE.read_text(encoding="utf-8"))
     mapping = json.loads(LOCATIONS_FILE.read_text(encoding="utf-8"))
-    if len(mapping.get("areas",[])) != 15 or mapping.get("totalVillages") != 206:
-        raise RuntimeError("ADM4 mapping does not match 15 districts / 206 villages")
+    if len(mapping.get("areas",[])) != 15 or mapping.get("totalVillages") != 206 or mapping.get("supportedVillages") != 202 or mapping.get("unsupportedVillages") != 4:
+        raise RuntimeError("ADM4 mapping must contain 15 districts, 202 supported and 4 unsupported villages")
     collected = {a["kode"]:defaultdict(list) for a in mapping["areas"]}
-    total = sum(len(a["villages"]) for a in mapping["areas"])
+    mapped_total = sum(len(a["villages"]) for a in mapping["areas"])
+    total = sum(1 for a in mapping["areas"] for v in a["villages"] if v.get("supported", True))
     done, errors, analyses = 0, [], []
     for area in mapping["areas"]:
         for village in area["villages"]:
+            if not village.get("supported", True):
+                continue
             try:
                 payload = get_json(village["adm4"])
                 daily, analysis = extract(payload, area, village)
@@ -136,8 +139,8 @@ def main():
     new["analysisDate"] = max_analysis.astimezone(timezone.utc).isoformat().replace("+00:00","Z")
     new["source"] = "BMKG Data Terbuka - Prakiraan Cuaca Kelurahan/Desa"
     new["sourceUrl"] = "https://www.bmkg.go.id/data/prakiraan-cuaca"
-    new["aggregationMethod"] = "Kondisi cuaca terberat yang muncul pada seluruh jam prakiraan di semua desa/kelurahan dalam kecamatan; suhu adalah rentang minimum-maksimum seluruh titik prakiraan desa."
-    new["coverage"] = {"districts":15,"villages":done,
+    new["aggregationMethod"] = "Kondisi cuaca terberat yang muncul pada seluruh jam prakiraan di desa/kelurahan yang didukung BMKG; suhu adalah rentang minimum-maksimum seluruh titik prakiraan yang tersedia. Empat dari 206 desa/kelurahan belum tersedia pada endpoint BMKG dan tidak diestimasi."
+    new["coverage"] = {"districts":15,"villages":done,"villagesInMapping":mapped_total,"unsupportedVillages":mapping["unsupportedVillages"],
         "analysisDateMin":min_analysis.astimezone(timezone.utc).isoformat().replace("+00:00","Z"),
         "analysisDateMax":max_analysis.astimezone(timezone.utc).isoformat().replace("+00:00","Z")}
     new_areas = []
@@ -148,19 +151,19 @@ def main():
     new["areas"] = new_areas
     changed = (days != old.get("days") or new["analysisDate"] != old.get("analysisDate")
         or [a["w"] for a in new_areas] != [a["w"] for a in old["areas"]])
-    print(f"RESULT | {done}/{total} villages | {len(days)} days | analysis_date={new['analysisDate']} | changed={changed}", flush=True)
+    print("RESULT | " + str(done) + "/" + str(mapped_total) + " mapped villages; " + str(total) + " supported; " + str(len(days)) + " days; changed=" + str(changed), flush=True)
     for area in new_areas:
         print("SUMMARY | "+area["kec"]+" | "+" ; ".join(
             f"{d}: {v[0]} ({v[1]}-{v[2]} C)" for d,v in zip(days,area["w"])), flush=True)
     if args.dry_run:
         print("DRY RUN | cuaca.json not written", flush=True)
-        summary(f"## BMKG dry run\n\n{done}/{total} villages; 3 days; source analysis_date {new['analysisDate']}.")
+        summary("## BMKG dry run\n\n" + str(done) + "/" + str(mapped_total) + " mapped villages; " + str(total) + " supported; 3 days.")
         return
     if not changed:
         print("NO CHANGE | no commit needed", flush=True)
         with open(os.environ.get("GITHUB_OUTPUT","/dev/null"),"a",encoding="utf-8") as f:
             f.write("changed=false\n")
-        summary(f"## BMKG update\n\nNo change. {done}/{total} villages; analysis_date {new['analysisDate']}.")
+        summary("## BMKG update\n\nNo change. " + str(done) + "/" + str(mapped_total) + " mapped villages; " + str(total) + " supported.")
         return
     fd, tmp = tempfile.mkstemp(prefix="cuaca-",suffix=".json",dir=DATA)
     try:
@@ -174,7 +177,7 @@ def main():
             Path(tmp).unlink()
     with open(os.environ.get("GITHUB_OUTPUT","/dev/null"),"a",encoding="utf-8") as f:
         f.write("changed=true\n")
-    summary(f"## BMKG update\n\n{done}/{total} villages; 3 days; analysis_date {new['analysisDate']}. District condition is the most adverse observed forecast.")
+    summary("## BMKG update\n\n" + str(done) + "/" + str(mapped_total) + " mapped villages; " + str(total) + " supported; 4 unsupported; 3 days. District condition is the most adverse observed forecast.")
 
 if __name__ == "__main__":
     try:
