@@ -1,0 +1,3678 @@
+{
+  "source": "Badan Pusat Statistik (BPS) — WebAPI Foreign Trade Data",
+  "sourcePage": "https://www.bps.go.id/id/exim",
+  "apiEndpoint": "https://webapi.bps.go.id/v1/api/dataexim",
+  "attribution": "Layanan ini menggunakan API Badan Pusat Statistik (BPS).",
+  "tradeDirection": "Ekspor",
+  "periodType": "Bulanan",
+  "hsType": "BTKI 8 digit",
+  "hsCodes": [
+    {
+      "code": "27011100",
+      "description": "Antrasit"
+    },
+    {
+      "code": "27011210",
+      "description": "Batubara bituminus — coking coal"
+    },
+    {
+      "code": "27011290",
+      "description": "Batubara bituminus — selain coking coal"
+    }
+  ],
+  "years": [
+    2024,
+    2025,
+    2026
+  ],
+  "asOf": "2026-10",
+  "fetchedAt": "2026-12-23T11:09:46+00:00",
+  "units": {
+    "value": "US$",
+    "netWeight": "kg"
+  },
+  "definition": "Nilai ekspor dalam US$ dan berat bersih dalam kg, diagregasi dari data BPS menurut negara tujuan, kode HS, pelabuhan keluar, dan bulan transaksi.",
+  "coverageNote": "Cakupan hanya tiga pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, dan 27011290. Ini bukan keseluruhan ekspor batubara/Bab 27. Pos lain yang tidak tersedia dari API tidak diisi nol dan tidak dimasukkan. Pangsa negara dihitung hanya terhadap tiga pos yang tercakup.",
+  "totalsByYear": [
+    {
+      "year": 2024,
+      "valueUSD": 7971242438.46,
+      "netWeightKg": 75976561199.0,
+      "countries": 18,
+      "records": 513
+    },
+    {
+      "year": 2025,
+      "valueUSD": 6041034324.59,
+      "netWeightKg": 67737682504.0,
+      "countries": 18,
+      "records": 523
+    },
+    {
+      "year": 2026,
+      "valueUSD": 4827680705.97,
+      "netWeightKg": 44675589454.5,
+      "countries": 16,
+      "records": 349
+    }
+  ],
+  "hsBreakdown": [
+    {
+      "year": 2024,
+      "code": "27011100",
+      "description": "Antrasit",
+      "valueUSD": 132525656.7,
+      "netWeightKg": 1253648000.0,
+      "records": 21
+    },
+    {
+      "year": 2024,
+      "code": "27011210",
+      "description": "Batubara bituminus — coking coal",
+      "valueUSD": 3289695183.33,
+      "netWeightKg": 26609325575.0,
+      "records": 182
+    },
+    {
+      "year": 2024,
+      "code": "27011290",
+      "description": "Batubara bituminus — selain coking coal",
+      "valueUSD": 4549021598.43,
+      "netWeightKg": 48113587624.0,
+      "records": 310
+    },
+    {
+      "year": 2025,
+      "code": "27011100",
+      "description": "Antrasit",
+      "valueUSD": 84472589.22,
+      "netWeightKg": 930210000.0,
+      "records": 16
+    },
+    {
+      "year": 2025,
+      "code": "27011210",
+      "description": "Batubara bituminus — coking coal",
+      "valueUSD": 2451260669.28,
+      "netWeightKg": 24117205761.0,
+      "records": 181
+    },
+    {
+      "year": 2025,
+      "code": "27011290",
+      "description": "Batubara bituminus — selain coking coal",
+      "valueUSD": 3505301066.1,
+      "netWeightKg": 42690266743.0,
+      "records": 326
+    },
+    {
+      "year": 2026,
+      "code": "27011100",
+      "description": "Antrasit",
+      "valueUSD": 32224743.32,
+      "netWeightKg": 259958000.0,
+      "records": 8
+    },
+    {
+      "year": 2026,
+      "code": "27011210",
+      "description": "Batubara bituminus — coking coal",
+      "valueUSD": 2165897994.39,
+      "netWeightKg": 17401892748.5,
+      "records": 132
+    },
+    {
+      "year": 2026,
+      "code": "27011290",
+      "description": "Batubara bituminus — selain coking coal",
+      "valueUSD": 2629557968.26,
+      "netWeightKg": 27013738706.0,
+      "records": 209
+    }
+  ],
+  "destinations": [
+    {
+      "year": 2024,
+      "country": "Australia",
+      "valueUSD": 1980739.8,
+      "netWeightKg": 27100060.0,
+      "records": 2
+    },
+    {
+      "year": 2024,
+      "country": "Bangladesh",
+      "valueUSD": 9281064.04,
+      "netWeightKg": 114454000.0,
+      "records": 3
+    },
+    {
+      "year": 2024,
+      "country": "Brunei Darussalam",
+      "valueUSD": 84833034.0,
+      "netWeightKg": 1090400000.0,
+      "records": 12
+    },
+    {
+      "year": 2024,
+      "country": "Filipina",
+      "valueUSD": 130967205.67,
+      "netWeightKg": 1193706422.0,
+      "records": 34
+    },
+    {
+      "year": 2024,
+      "country": "Hongkong",
+      "valueUSD": 143205199.83,
+      "netWeightKg": 1240217000.0,
+      "records": 15
+    },
+    {
+      "year": 2024,
+      "country": "India",
+      "valueUSD": 18757256.0,
+      "netWeightKg": 190135025.0,
+      "records": 4
+    },
+    {
+      "year": 2024,
+      "country": "Italia",
+      "valueUSD": 18862968.75,
+      "netWeightKg": 154300005.0,
+      "records": 4
+    },
+    {
+      "year": 2024,
+      "country": "Jepang",
+      "valueUSD": 2967306479.74,
+      "netWeightKg": 21278475090.0,
+      "records": 134
+    },
+    {
+      "year": 2024,
+      "country": "Jerman",
+      "valueUSD": 2.0,
+      "netWeightKg": 200.0,
+      "records": 1
+    },
+    {
+      "year": 2024,
+      "country": "Kamboja",
+      "valueUSD": 21434356.21,
+      "netWeightKg": 283248695.0,
+      "records": 6
+    },
+    {
+      "year": 2024,
+      "country": "Korea Selatan",
+      "valueUSD": 329813983.88,
+      "netWeightKg": 3481186005.0,
+      "records": 41
+    },
+    {
+      "year": 2024,
+      "country": "Malaysia",
+      "valueUSD": 258259641.41,
+      "netWeightKg": 2921944000.0,
+      "records": 25
+    },
+    {
+      "year": 2024,
+      "country": "Pakistan",
+      "valueUSD": 31710367.36,
+      "netWeightKg": 344263000.0,
+      "records": 6
+    },
+    {
+      "year": 2024,
+      "country": "Papua Nugini",
+      "valueUSD": 243038.18,
+      "netWeightKg": 4500707.0,
+      "records": 1
+    },
+    {
+      "year": 2024,
+      "country": "Taiwan",
+      "valueUSD": 566539271.69,
+      "netWeightKg": 4463509000.0,
+      "records": 42
+    },
+    {
+      "year": 2024,
+      "country": "Thailand",
+      "valueUSD": 175022053.76,
+      "netWeightKg": 1857093000.0,
+      "records": 32
+    },
+    {
+      "year": 2024,
+      "country": "Tiongkok",
+      "valueUSD": 2891567595.02,
+      "netWeightKg": 33873227200.0,
+      "records": 118
+    },
+    {
+      "year": 2024,
+      "country": "Vietnam",
+      "valueUSD": 321458181.13,
+      "netWeightKg": 3458801790.0,
+      "records": 33
+    },
+    {
+      "year": 2025,
+      "country": "Australia",
+      "valueUSD": 39.13,
+      "netWeightKg": 629.0,
+      "records": 5
+    },
+    {
+      "year": 2025,
+      "country": "Bangladesh",
+      "valueUSD": 8765560.0,
+      "netWeightKg": 108000000.0,
+      "records": 2
+    },
+    {
+      "year": 2025,
+      "country": "Brunei Darussalam",
+      "valueUSD": 74767680.0,
+      "netWeightKg": 1144000000.0,
+      "records": 12
+    },
+    {
+      "year": 2025,
+      "country": "Filipina",
+      "valueUSD": 80588683.55,
+      "netWeightKg": 820710729.0,
+      "records": 27
+    },
+    {
+      "year": 2025,
+      "country": "Hongkong",
+      "valueUSD": 59169675.63,
+      "netWeightKg": 674945000.0,
+      "records": 9
+    },
+    {
+      "year": 2025,
+      "country": "India",
+      "valueUSD": 100806147.07,
+      "netWeightKg": 610487408.0,
+      "records": 13
+    },
+    {
+      "year": 2025,
+      "country": "Italia",
+      "valueUSD": 68936017.07,
+      "netWeightKg": 620401000.0,
+      "records": 8
+    },
+    {
+      "year": 2025,
+      "country": "Jepang",
+      "valueUSD": 2303640952.84,
+      "netWeightKg": 20814125040.0,
+      "records": 126
+    },
+    {
+      "year": 2025,
+      "country": "Kamboja",
+      "valueUSD": 14616745.31,
+      "netWeightKg": 180142000.0,
+      "records": 4
+    },
+    {
+      "year": 2025,
+      "country": "Korea Selatan",
+      "valueUSD": 389400385.05,
+      "netWeightKg": 4665210155.0,
+      "records": 42
+    },
+    {
+      "year": 2025,
+      "country": "Malaysia",
+      "valueUSD": 287441992.27,
+      "netWeightKg": 3897834535.0,
+      "records": 30
+    },
+    {
+      "year": 2025,
+      "country": "Maroko",
+      "valueUSD": 6092120.0,
+      "netWeightKg": 72250000.0,
+      "records": 1
+    },
+    {
+      "year": 2025,
+      "country": "Pakistan",
+      "valueUSD": 31134879.38,
+      "netWeightKg": 354172000.0,
+      "records": 6
+    },
+    {
+      "year": 2025,
+      "country": "Spanyol",
+      "valueUSD": 7183800.0,
+      "netWeightKg": 78000000.0,
+      "records": 1
+    },
+    {
+      "year": 2025,
+      "country": "Taiwan",
+      "valueUSD": 564443164.06,
+      "netWeightKg": 6504667032.0,
+      "records": 56
+    },
+    {
+      "year": 2025,
+      "country": "Thailand",
+      "valueUSD": 121676642.44,
+      "netWeightKg": 1551359000.0,
+      "records": 22
+    },
+    {
+      "year": 2025,
+      "country": "Tiongkok",
+      "valueUSD": 1606660880.36,
+      "netWeightKg": 21705672520.0,
+      "records": 107
+    },
+    {
+      "year": 2025,
+      "country": "Vietnam",
+      "valueUSD": 315708960.44,
+      "netWeightKg": 3935705456.0,
+      "records": 52
+    },
+    {
+      "year": 2026,
+      "country": "Bangladesh",
+      "valueUSD": 6231500.0,
+      "netWeightKg": 60500000.0,
+      "records": 1
+    },
+    {
+      "year": 2026,
+      "country": "Brunei Darussalam",
+      "valueUSD": 76720840.0,
+      "netWeightKg": 941700000.0,
+      "records": 10
+    },
+    {
+      "year": 2026,
+      "country": "Filipina",
+      "valueUSD": 72528123.03,
+      "netWeightKg": 751312874.0,
+      "records": 19
+    },
+    {
+      "year": 2026,
+      "country": "Hongkong",
+      "valueUSD": 44712460.5,
+      "netWeightKg": 457850000.0,
+      "records": 6
+    },
+    {
+      "year": 2026,
+      "country": "India",
+      "valueUSD": 134174133.07,
+      "netWeightKg": 681760000.0,
+      "records": 10
+    },
+    {
+      "year": 2026,
+      "country": "Jepang",
+      "valueUSD": 1790874280.71,
+      "netWeightKg": 14380778200.0,
+      "records": 94
+    },
+    {
+      "year": 2026,
+      "country": "Kamboja",
+      "valueUSD": 11299700.2,
+      "netWeightKg": 130691820.0,
+      "records": 3
+    },
+    {
+      "year": 2026,
+      "country": "Korea Selatan",
+      "valueUSD": 260531419.3,
+      "netWeightKg": 2389766150.0,
+      "records": 26
+    },
+    {
+      "year": 2026,
+      "country": "Malaysia",
+      "valueUSD": 190191767.63,
+      "netWeightKg": 2258826000.0,
+      "records": 15
+    },
+    {
+      "year": 2026,
+      "country": "Pakistan",
+      "valueUSD": 31345309.68,
+      "netWeightKg": 340735000.0,
+      "records": 6
+    },
+    {
+      "year": 2026,
+      "country": "Papua Nugini",
+      "valueUSD": 776518.85,
+      "netWeightKg": 9029289.0,
+      "records": 1
+    },
+    {
+      "year": 2026,
+      "country": "Spanyol",
+      "valueUSD": 8078538.0,
+      "netWeightKg": 80600000.0,
+      "records": 1
+    },
+    {
+      "year": 2026,
+      "country": "Taiwan",
+      "valueUSD": 297308162.41,
+      "netWeightKg": 3145074000.0,
+      "records": 29
+    },
+    {
+      "year": 2026,
+      "country": "Thailand",
+      "valueUSD": 95001991.17,
+      "netWeightKg": 1019113329.0,
+      "records": 14
+    },
+    {
+      "year": 2026,
+      "country": "Tiongkok",
+      "valueUSD": 1261650856.89,
+      "netWeightKg": 12724446398.5,
+      "records": 64
+    },
+    {
+      "year": 2026,
+      "country": "Vietnam",
+      "valueUSD": 546255104.54,
+      "netWeightKg": 5303406394.0,
+      "records": 50
+    }
+  ],
+  "monthlyDestinations": [
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Brunei Darussalam",
+      "valueUSD": 8604960.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Filipina",
+      "valueUSD": 3251867.76,
+      "netWeightKg": 31161253.0,
+      "records": 2
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Hongkong",
+      "valueUSD": 8841157.0,
+      "netWeightKg": 79300000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Jepang",
+      "valueUSD": 256622598.56,
+      "netWeightKg": 1715464000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Korea Selatan",
+      "valueUSD": 62916368.0,
+      "netWeightKg": 517880000.0,
+      "records": 5
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Malaysia",
+      "valueUSD": 7546000.0,
+      "netWeightKg": 88000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Taiwan",
+      "valueUSD": 27519273.08,
+      "netWeightKg": 163700000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Thailand",
+      "valueUSD": 28300127.01,
+      "netWeightKg": 284690000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Tiongkok",
+      "valueUSD": 249679379.69,
+      "netWeightKg": 2890356000.0,
+      "records": 11
+    },
+    {
+      "period": "2024-01",
+      "month": "Januari",
+      "country": "Vietnam",
+      "valueUSD": 23749648.6,
+      "netWeightKg": 282337000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Brunei Darussalam",
+      "valueUSD": 8572720.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Filipina",
+      "valueUSD": 9236544.0,
+      "netWeightKg": 89600000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Hongkong",
+      "valueUSD": 17771205.68,
+      "netWeightKg": 154013000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Jepang",
+      "valueUSD": 239123419.72,
+      "netWeightKg": 1762233000.0,
+      "records": 11
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Korea Selatan",
+      "valueUSD": 33629026.02,
+      "netWeightKg": 358250000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Malaysia",
+      "valueUSD": 40097939.5,
+      "netWeightKg": 461805000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Taiwan",
+      "valueUSD": 56383455.66,
+      "netWeightKg": 455861000.0,
+      "records": 5
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Thailand",
+      "valueUSD": 7732500.0,
+      "netWeightKg": 75500000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Tiongkok",
+      "valueUSD": 254803992.46,
+      "netWeightKg": 2773931000.0,
+      "records": 10
+    },
+    {
+      "period": "2024-02",
+      "month": "Februari",
+      "country": "Vietnam",
+      "valueUSD": 22394097.4,
+      "netWeightKg": 229500000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Brunei Darussalam",
+      "valueUSD": 4306640.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Filipina",
+      "valueUSD": 10907050.0,
+      "netWeightKg": 77000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Jepang",
+      "valueUSD": 277296205.03,
+      "netWeightKg": 1948374000.0,
+      "records": 12
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Kamboja",
+      "valueUSD": 5693287.88,
+      "netWeightKg": 72307419.0,
+      "records": 2
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Korea Selatan",
+      "valueUSD": 24793709.36,
+      "netWeightKg": 243017000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Malaysia",
+      "valueUSD": 20008988.5,
+      "netWeightKg": 225770000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Taiwan",
+      "valueUSD": 71801033.29,
+      "netWeightKg": 511913000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Thailand",
+      "valueUSD": 13683522.0,
+      "netWeightKg": 149633000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Tiongkok",
+      "valueUSD": 267440796.37,
+      "netWeightKg": 3124305000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-03",
+      "month": "Maret",
+      "country": "Vietnam",
+      "valueUSD": 29120795.05,
+      "netWeightKg": 302015000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Bangladesh",
+      "valueUSD": 4167914.04,
+      "netWeightKg": 54654000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Brunei Darussalam",
+      "valueUSD": 12072840.0,
+      "netWeightKg": 156000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Filipina",
+      "valueUSD": 5697510.27,
+      "netWeightKg": 52307904.0,
+      "records": 3
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Hongkong",
+      "valueUSD": 8093250.0,
+      "netWeightKg": 82500000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Jepang",
+      "valueUSD": 212679171.69,
+      "netWeightKg": 1557782015.0,
+      "records": 10
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Kamboja",
+      "valueUSD": 508535.01,
+      "netWeightKg": 7014276.0,
+      "records": 1
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Korea Selatan",
+      "valueUSD": 20093505.99,
+      "netWeightKg": 206607000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Malaysia",
+      "valueUSD": 30286484.62,
+      "netWeightKg": 345063000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Pakistan",
+      "valueUSD": 3859989.12,
+      "netWeightKg": 51549000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Taiwan",
+      "valueUSD": 53100170.9,
+      "netWeightKg": 337029000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Thailand",
+      "valueUSD": 25756611.25,
+      "netWeightKg": 284765000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Tiongkok",
+      "valueUSD": 205901513.89,
+      "netWeightKg": 2472303000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-04",
+      "month": "April",
+      "country": "Vietnam",
+      "valueUSD": 45224109.0,
+      "netWeightKg": 515113000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3993080.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Filipina",
+      "valueUSD": 5140000.0,
+      "netWeightKg": 48980000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Hongkong",
+      "valueUSD": 9520742.0,
+      "netWeightKg": 77000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "India",
+      "valueUSD": 16236406.0,
+      "netWeightKg": 157635025.0,
+      "records": 2
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Italia",
+      "valueUSD": 8722891.75,
+      "netWeightKg": 71800000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Jepang",
+      "valueUSD": 163383545.54,
+      "netWeightKg": 1238393010.0,
+      "records": 12
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Kamboja",
+      "valueUSD": 3185842.32,
+      "netWeightKg": 49347000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Korea Selatan",
+      "valueUSD": 11553707.0,
+      "netWeightKg": 129474000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Malaysia",
+      "valueUSD": 49004221.04,
+      "netWeightKg": 460408000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Pakistan",
+      "valueUSD": 5550548.0,
+      "netWeightKg": 59600000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Taiwan",
+      "valueUSD": 36140871.35,
+      "netWeightKg": 237295000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Thailand",
+      "valueUSD": 19224212.8,
+      "netWeightKg": 202986000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Tiongkok",
+      "valueUSD": 227222608.13,
+      "netWeightKg": 2468933000.0,
+      "records": 11
+    },
+    {
+      "period": "2024-05",
+      "month": "Mei",
+      "country": "Vietnam",
+      "valueUSD": 47435506.3,
+      "netWeightKg": 532915790.0,
+      "records": 3
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Brunei Darussalam",
+      "valueUSD": 7980960.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Filipina",
+      "valueUSD": 13504601.0,
+      "netWeightKg": 138272000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Hongkong",
+      "valueUSD": 18676351.3,
+      "netWeightKg": 152749000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "India",
+      "valueUSD": 1631250.0,
+      "netWeightKg": 22500000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Jepang",
+      "valueUSD": 311479396.41,
+      "netWeightKg": 2173429000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Korea Selatan",
+      "valueUSD": 22448505.0,
+      "netWeightKg": 237050000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Pakistan",
+      "valueUSD": 5690244.24,
+      "netWeightKg": 59144000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Taiwan",
+      "valueUSD": 72316368.25,
+      "netWeightKg": 514775000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Thailand",
+      "valueUSD": 11057673.2,
+      "netWeightKg": 116330000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Tiongkok",
+      "valueUSD": 227559179.03,
+      "netWeightKg": 2725976000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-06",
+      "month": "Juni",
+      "country": "Vietnam",
+      "valueUSD": 54240645.5,
+      "netWeightKg": 580379000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Brunei Darussalam",
+      "valueUSD": 7802600.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Filipina",
+      "valueUSD": 24162509.63,
+      "netWeightKg": 206441333.0,
+      "records": 5
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Hongkong",
+      "valueUSD": 18233413.0,
+      "netWeightKg": 159500000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Italia",
+      "valueUSD": 2.0,
+      "netWeightKg": 5.0,
+      "records": 1
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Jepang",
+      "valueUSD": 192117013.62,
+      "netWeightKg": 1456939030.0,
+      "records": 12
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Kamboja",
+      "valueUSD": 7382691.0,
+      "netWeightKg": 104580000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Korea Selatan",
+      "valueUSD": 19634476.6,
+      "netWeightKg": 223231000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Malaysia",
+      "valueUSD": 18787502.66,
+      "netWeightKg": 234773000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Pakistan",
+      "valueUSD": 5373936.0,
+      "netWeightKg": 55700000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Taiwan",
+      "valueUSD": 26827052.53,
+      "netWeightKg": 200701000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Thailand",
+      "valueUSD": 10918904.5,
+      "netWeightKg": 116109000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Tiongkok",
+      "valueUSD": 267357919.81,
+      "netWeightKg": 3217481000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-07",
+      "month": "Juli",
+      "country": "Vietnam",
+      "valueUSD": 20396304.75,
+      "netWeightKg": 226325000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Australia",
+      "valueUSD": 1980739.8,
+      "netWeightKg": 27100060.0,
+      "records": 2
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3891459.0,
+      "netWeightKg": 51700000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Filipina",
+      "valueUSD": 16155309.21,
+      "netWeightKg": 159929322.0,
+      "records": 5
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Hongkong",
+      "valueUSD": 9999990.0,
+      "netWeightKg": 77000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Jepang",
+      "valueUSD": 219987401.5,
+      "netWeightKg": 1569430030.0,
+      "records": 11
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Jerman",
+      "valueUSD": 2.0,
+      "netWeightKg": 200.0,
+      "records": 1
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Korea Selatan",
+      "valueUSD": 24742496.0,
+      "netWeightKg": 321580000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Malaysia",
+      "valueUSD": 9452099.7,
+      "netWeightKg": 112154000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Taiwan",
+      "valueUSD": 42116730.7,
+      "netWeightKg": 315118000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Thailand",
+      "valueUSD": 5236163.9,
+      "netWeightKg": 59066000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Tiongkok",
+      "valueUSD": 221813729.66,
+      "netWeightKg": 2861805000.0,
+      "records": 12
+    },
+    {
+      "period": "2024-08",
+      "month": "Agustus",
+      "country": "Vietnam",
+      "valueUSD": 19209886.95,
+      "netWeightKg": 169285000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3920280.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Filipina",
+      "valueUSD": 20249683.9,
+      "netWeightKg": 164887000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Hongkong",
+      "valueUSD": 8682812.5,
+      "netWeightKg": 78125000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Jepang",
+      "valueUSD": 284889628.53,
+      "netWeightKg": 1998442000.0,
+      "records": 12
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Korea Selatan",
+      "valueUSD": 51540198.4,
+      "netWeightKg": 624418000.0,
+      "records": 6
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Malaysia",
+      "valueUSD": 24746458.8,
+      "netWeightKg": 310350000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Pakistan",
+      "valueUSD": 5582200.0,
+      "netWeightKg": 58760000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Papua Nugini",
+      "valueUSD": 243038.18,
+      "netWeightKg": 4500707.0,
+      "records": 1
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Taiwan",
+      "valueUSD": 41257620.65,
+      "netWeightKg": 326341000.0,
+      "records": 5
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Thailand",
+      "valueUSD": 13577625.4,
+      "netWeightKg": 165235000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Tiongkok",
+      "valueUSD": 193094859.33,
+      "netWeightKg": 2446836000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-09",
+      "month": "September",
+      "country": "Vietnam",
+      "valueUSD": 2970000.0,
+      "netWeightKg": 39600000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Brunei Darussalam",
+      "valueUSD": 7800975.0,
+      "netWeightKg": 102700000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Filipina",
+      "valueUSD": 4548293.0,
+      "netWeightKg": 46153000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Hongkong",
+      "valueUSD": 9598697.0,
+      "netWeightKg": 73000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "India",
+      "valueUSD": 889600.0,
+      "netWeightKg": 10000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Italia",
+      "valueUSD": 10140075.0,
+      "netWeightKg": 82500000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Jepang",
+      "valueUSD": 195704140.49,
+      "netWeightKg": 1455212000.0,
+      "records": 11
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Korea Selatan",
+      "valueUSD": 22773095.9,
+      "netWeightKg": 243560000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Malaysia",
+      "valueUSD": 20036221.16,
+      "netWeightKg": 247621000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Taiwan",
+      "valueUSD": 19126276.0,
+      "netWeightKg": 196600000.0,
+      "records": 3
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Thailand",
+      "valueUSD": 9880251.0,
+      "netWeightKg": 97650000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Tiongkok",
+      "valueUSD": 250314337.14,
+      "netWeightKg": 2917891000.0,
+      "records": 9
+    },
+    {
+      "period": "2024-10",
+      "month": "Oktober",
+      "country": "Vietnam",
+      "valueUSD": 6978869.0,
+      "netWeightKg": 74800000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Bangladesh",
+      "valueUSD": 2278150.0,
+      "netWeightKg": 28300000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3980600.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Filipina",
+      "valueUSD": 12338017.6,
+      "netWeightKg": 116948548.0,
+      "records": 4
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Hongkong",
+      "valueUSD": 25249044.95,
+      "netWeightKg": 227550000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Jepang",
+      "valueUSD": 278147697.87,
+      "netWeightKg": 2013018000.0,
+      "records": 12
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Korea Selatan",
+      "valueUSD": 11906400.0,
+      "netWeightKg": 132000000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Malaysia",
+      "valueUSD": 27392741.43,
+      "netWeightKg": 326500000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Pakistan",
+      "valueUSD": 5653450.0,
+      "netWeightKg": 59510000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Taiwan",
+      "valueUSD": 55713307.38,
+      "netWeightKg": 535418000.0,
+      "records": 5
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Thailand",
+      "valueUSD": 4835700.0,
+      "netWeightKg": 45000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Tiongkok",
+      "valueUSD": 264811258.96,
+      "netWeightKg": 2979833100.0,
+      "records": 9
+    },
+    {
+      "period": "2024-11",
+      "month": "November",
+      "country": "Vietnam",
+      "valueUSD": 19330744.08,
+      "netWeightKg": 204582000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Bangladesh",
+      "valueUSD": 2835000.0,
+      "netWeightKg": 31500000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Brunei Darussalam",
+      "valueUSD": 11905920.0,
+      "netWeightKg": 156000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Filipina",
+      "valueUSD": 5775819.3,
+      "netWeightKg": 62026062.0,
+      "records": 3
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Hongkong",
+      "valueUSD": 8538536.4,
+      "netWeightKg": 79480000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Jepang",
+      "valueUSD": 335876260.78,
+      "netWeightKg": 2389759005.0,
+      "records": 13
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Kamboja",
+      "valueUSD": 4664000.0,
+      "netWeightKg": 50000000.0,
+      "records": 1
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Korea Selatan",
+      "valueUSD": 23782495.61,
+      "netWeightKg": 244119005.0,
+      "records": 4
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Malaysia",
+      "valueUSD": 10900984.0,
+      "netWeightKg": 109500000.0,
+      "records": 2
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Taiwan",
+      "valueUSD": 64237111.9,
+      "netWeightKg": 668758000.0,
+      "records": 6
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Thailand",
+      "valueUSD": 24818762.7,
+      "netWeightKg": 260129000.0,
+      "records": 4
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Tiongkok",
+      "valueUSD": 261568020.55,
+      "netWeightKg": 2993577100.0,
+      "records": 11
+    },
+    {
+      "period": "2024-12",
+      "month": "Desember",
+      "country": "Vietnam",
+      "valueUSD": 30407574.5,
+      "netWeightKg": 301950000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Bangladesh",
+      "valueUSD": 4262560.0,
+      "netWeightKg": 48000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3939520.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Filipina",
+      "valueUSD": 8148853.04,
+      "netWeightKg": 82224000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Italia",
+      "valueUSD": 9463281.0,
+      "netWeightKg": 79350000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Jepang",
+      "valueUSD": 195150906.4,
+      "netWeightKg": 1536902000.0,
+      "records": 7
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Kamboja",
+      "valueUSD": 9679763.12,
+      "netWeightKg": 106629000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Korea Selatan",
+      "valueUSD": 67801178.14,
+      "netWeightKg": 702163000.0,
+      "records": 5
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Malaysia",
+      "valueUSD": 14772556.0,
+      "netWeightKg": 184010000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Taiwan",
+      "valueUSD": 15072794.9,
+      "netWeightKg": 181070000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Thailand",
+      "valueUSD": 2152750.0,
+      "netWeightKg": 25000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Tiongkok",
+      "valueUSD": 147482380.83,
+      "netWeightKg": 1873524000.0,
+      "records": 8
+    },
+    {
+      "period": "2025-01",
+      "month": "Januari",
+      "country": "Vietnam",
+      "valueUSD": 4427819.15,
+      "netWeightKg": 55955800.0,
+      "records": 2
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Australia",
+      "valueUSD": 3.01,
+      "netWeightKg": 27.0,
+      "records": 1
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Brunei Darussalam",
+      "valueUSD": 7585240.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Filipina",
+      "valueUSD": 24391624.29,
+      "netWeightKg": 201262938.0,
+      "records": 3
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Hongkong",
+      "valueUSD": 8287181.15,
+      "netWeightKg": 76025000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Jepang",
+      "valueUSD": 217167161.29,
+      "netWeightKg": 1804905000.0,
+      "records": 11
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Korea Selatan",
+      "valueUSD": 8011575.0,
+      "netWeightKg": 82500000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Malaysia",
+      "valueUSD": 32277752.6,
+      "netWeightKg": 417621475.0,
+      "records": 2
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Taiwan",
+      "valueUSD": 67608898.74,
+      "netWeightKg": 743357016.0,
+      "records": 8
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Thailand",
+      "valueUSD": 7643495.2,
+      "netWeightKg": 108680000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Tiongkok",
+      "valueUSD": 104893652.06,
+      "netWeightKg": 1444238000.0,
+      "records": 9
+    },
+    {
+      "period": "2025-02",
+      "month": "Februari",
+      "country": "Vietnam",
+      "valueUSD": 44366946.45,
+      "netWeightKg": 481646000.0,
+      "records": 5
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3744520.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Filipina",
+      "valueUSD": 3040601.2,
+      "netWeightKg": 28840000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Italia",
+      "valueUSD": 18279623.83,
+      "netWeightKg": 156920000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Jepang",
+      "valueUSD": 141328258.66,
+      "netWeightKg": 1140334000.0,
+      "records": 11
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Korea Selatan",
+      "valueUSD": 32558388.2,
+      "netWeightKg": 364020000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Malaysia",
+      "valueUSD": 45123094.52,
+      "netWeightKg": 536657000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Pakistan",
+      "valueUSD": 5645232.0,
+      "netWeightKg": 59100000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Taiwan",
+      "valueUSD": 41313298.21,
+      "netWeightKg": 453322000.0,
+      "records": 5
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Tiongkok",
+      "valueUSD": 104172935.75,
+      "netWeightKg": 1360477020.0,
+      "records": 10
+    },
+    {
+      "period": "2025-03",
+      "month": "Maret",
+      "country": "Vietnam",
+      "valueUSD": 31315961.09,
+      "netWeightKg": 422251000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3787160.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Filipina",
+      "valueUSD": 4611205.02,
+      "netWeightKg": 53697328.0,
+      "records": 4
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Jepang",
+      "valueUSD": 117785728.67,
+      "netWeightKg": 1116789000.0,
+      "records": 8
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Korea Selatan",
+      "valueUSD": 27509886.9,
+      "netWeightKg": 311320000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Malaysia",
+      "valueUSD": 37026297.94,
+      "netWeightKg": 473484000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Taiwan",
+      "valueUSD": 57092535.0,
+      "netWeightKg": 648520000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Thailand",
+      "valueUSD": 5559300.0,
+      "netWeightKg": 65000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Tiongkok",
+      "valueUSD": 110079527.98,
+      "netWeightKg": 1505687000.0,
+      "records": 6
+    },
+    {
+      "period": "2025-04",
+      "month": "April",
+      "country": "Vietnam",
+      "valueUSD": 19933415.02,
+      "netWeightKg": 248042000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Brunei Darussalam",
+      "valueUSD": 10408840.0,
+      "netWeightKg": 156000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Filipina",
+      "valueUSD": 5788175.08,
+      "netWeightKg": 63425139.0,
+      "records": 2
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Hongkong",
+      "valueUSD": 12491423.9,
+      "netWeightKg": 154100000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "India",
+      "valueUSD": 567600.0,
+      "netWeightKg": 7500000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Italia",
+      "valueUSD": 17576007.95,
+      "netWeightKg": 157450000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Jepang",
+      "valueUSD": 146346081.58,
+      "netWeightKg": 1271158000.0,
+      "records": 10
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Korea Selatan",
+      "valueUSD": 12870172.0,
+      "netWeightKg": 167900000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Malaysia",
+      "valueUSD": 18467115.84,
+      "netWeightKg": 250500960.0,
+      "records": 2
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Taiwan",
+      "valueUSD": 51802985.54,
+      "netWeightKg": 612327000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Thailand",
+      "valueUSD": 13836054.37,
+      "netWeightKg": 166286000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Tiongkok",
+      "valueUSD": 116880376.54,
+      "netWeightKg": 1701230000.0,
+      "records": 8
+    },
+    {
+      "period": "2025-05",
+      "month": "Mei",
+      "country": "Vietnam",
+      "valueUSD": 30566365.68,
+      "netWeightKg": 413658200.0,
+      "records": 6
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Australia",
+      "valueUSD": 1.12,
+      "netWeightKg": 27.0,
+      "records": 1
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Brunei Darussalam",
+      "valueUSD": 6287840.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Filipina",
+      "valueUSD": 2288000.0,
+      "netWeightKg": 22000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Hongkong",
+      "valueUSD": 7905303.0,
+      "netWeightKg": 75500000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "India",
+      "valueUSD": 1223640.0,
+      "netWeightKg": 18000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Jepang",
+      "valueUSD": 201848750.35,
+      "netWeightKg": 1925226000.0,
+      "records": 10
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Korea Selatan",
+      "valueUSD": 6158240.0,
+      "netWeightKg": 88000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Malaysia",
+      "valueUSD": 23036455.69,
+      "netWeightKg": 328274000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Pakistan",
+      "valueUSD": 10182576.96,
+      "netWeightKg": 117524000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Taiwan",
+      "valueUSD": 71595189.52,
+      "netWeightKg": 825412016.0,
+      "records": 7
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Thailand",
+      "valueUSD": 15299502.14,
+      "netWeightKg": 210166000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Tiongkok",
+      "valueUSD": 74088103.18,
+      "netWeightKg": 1111600000.0,
+      "records": 6
+    },
+    {
+      "period": "2025-06",
+      "month": "Juni",
+      "country": "Vietnam",
+      "valueUSD": 22968523.88,
+      "netWeightKg": 266351330.0,
+      "records": 5
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Australia",
+      "valueUSD": 6.0,
+      "netWeightKg": 210.0,
+      "records": 1
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Brunei Darussalam",
+      "valueUSD": 6101160.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Filipina",
+      "valueUSD": 5843477.49,
+      "netWeightKg": 65419433.0,
+      "records": 3
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Hongkong",
+      "valueUSD": 12963804.0,
+      "netWeightKg": 149550000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "India",
+      "valueUSD": 642162.72,
+      "netWeightKg": 9816000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Italia",
+      "valueUSD": 7608209.09,
+      "netWeightKg": 79411000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Jepang",
+      "valueUSD": 247932522.09,
+      "netWeightKg": 2292446005.0,
+      "records": 12
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Korea Selatan",
+      "valueUSD": 46708789.49,
+      "netWeightKg": 603588000.0,
+      "records": 5
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Malaysia",
+      "valueUSD": 20567213.54,
+      "netWeightKg": 316953000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Maroko",
+      "valueUSD": 6092120.0,
+      "netWeightKg": 72250000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Taiwan",
+      "valueUSD": 55925467.72,
+      "netWeightKg": 653300000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Thailand",
+      "valueUSD": 21814402.28,
+      "netWeightKg": 288937000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Tiongkok",
+      "valueUSD": 87166904.86,
+      "netWeightKg": 1393769000.0,
+      "records": 5
+    },
+    {
+      "period": "2025-07",
+      "month": "Juli",
+      "country": "Vietnam",
+      "valueUSD": 22685241.53,
+      "netWeightKg": 299926000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Australia",
+      "valueUSD": 4.0,
+      "netWeightKg": 215.0,
+      "records": 1
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Brunei Darussalam",
+      "valueUSD": 6231160.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Filipina",
+      "valueUSD": 4065380.0,
+      "netWeightKg": 47000000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "India",
+      "valueUSD": 6789207.58,
+      "netWeightKg": 44000758.0,
+      "records": 2
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Italia",
+      "valueUSD": 8568252.0,
+      "netWeightKg": 78680000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Jepang",
+      "valueUSD": 217107412.61,
+      "netWeightKg": 2007264000.0,
+      "records": 13
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Korea Selatan",
+      "valueUSD": 67128510.12,
+      "netWeightKg": 941770000.0,
+      "records": 6
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Malaysia",
+      "valueUSD": 11090689.52,
+      "netWeightKg": 162181000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Taiwan",
+      "valueUSD": 51492820.0,
+      "netWeightKg": 623318000.0,
+      "records": 6
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Thailand",
+      "valueUSD": 5072480.0,
+      "netWeightKg": 56000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Tiongkok",
+      "valueUSD": 126009381.66,
+      "netWeightKg": 1980380000.0,
+      "records": 9
+    },
+    {
+      "period": "2025-08",
+      "month": "Agustus",
+      "country": "Vietnam",
+      "valueUSD": 19856295.11,
+      "netWeightKg": 282301090.0,
+      "records": 4
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Brunei Darussalam",
+      "valueUSD": 6401720.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Filipina",
+      "valueUSD": 4665095.1,
+      "netWeightKg": 52010000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Hongkong",
+      "valueUSD": 4969840.0,
+      "netWeightKg": 73000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "India",
+      "valueUSD": 21173053.8,
+      "netWeightKg": 127608000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Jepang",
+      "valueUSD": 159269886.34,
+      "netWeightKg": 1439190000.0,
+      "records": 9
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Kamboja",
+      "valueUSD": 1050722.19,
+      "netWeightKg": 16513000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Korea Selatan",
+      "valueUSD": 41351321.4,
+      "netWeightKg": 445965005.0,
+      "records": 6
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Malaysia",
+      "valueUSD": 21819328.21,
+      "netWeightKg": 321910000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Taiwan",
+      "valueUSD": 53628849.65,
+      "netWeightKg": 643805000.0,
+      "records": 6
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Thailand",
+      "valueUSD": 14938867.2,
+      "netWeightKg": 207580000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Tiongkok",
+      "valueUSD": 173123588.11,
+      "netWeightKg": 2322657100.0,
+      "records": 10
+    },
+    {
+      "period": "2025-09",
+      "month": "September",
+      "country": "Vietnam",
+      "valueUSD": 29162534.95,
+      "netWeightKg": 327331700.0,
+      "records": 4
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Bangladesh",
+      "valueUSD": 4503000.0,
+      "netWeightKg": 60000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Brunei Darussalam",
+      "valueUSD": 9810320.0,
+      "netWeightKg": 156000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Filipina",
+      "valueUSD": 5922346.88,
+      "netWeightKg": 62138383.0,
+      "records": 3
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Hongkong",
+      "valueUSD": 7227839.08,
+      "netWeightKg": 73220000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "India",
+      "valueUSD": 23077687.92,
+      "netWeightKg": 131533150.0,
+      "records": 2
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Italia",
+      "valueUSD": 7440643.2,
+      "netWeightKg": 68590000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Jepang",
+      "valueUSD": 184562745.62,
+      "netWeightKg": 1764420000.0,
+      "records": 9
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Kamboja",
+      "valueUSD": 3886260.0,
+      "netWeightKg": 57000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Korea Selatan",
+      "valueUSD": 43061310.22,
+      "netWeightKg": 548564000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Malaysia",
+      "valueUSD": 16447126.61,
+      "netWeightKg": 250181050.0,
+      "records": 3
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Pakistan",
+      "valueUSD": 5276962.0,
+      "netWeightKg": 64748000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Taiwan",
+      "valueUSD": 36900139.0,
+      "netWeightKg": 448814000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Thailand",
+      "valueUSD": 16837886.0,
+      "netWeightKg": 192155000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Tiongkok",
+      "valueUSD": 158258585.96,
+      "netWeightKg": 2034874000.0,
+      "records": 11
+    },
+    {
+      "period": "2025-10",
+      "month": "Oktober",
+      "country": "Vietnam",
+      "valueUSD": 26880852.18,
+      "netWeightKg": 346798246.0,
+      "records": 6
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Australia",
+      "valueUSD": 25.0,
+      "netWeightKg": 150.0,
+      "records": 1
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Brunei Darussalam",
+      "valueUSD": 3428360.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Filipina",
+      "valueUSD": 10885934.02,
+      "netWeightKg": 132271381.0,
+      "records": 4
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "India",
+      "valueUSD": 14391939.7,
+      "netWeightKg": 88529500.0,
+      "records": 2
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Jepang",
+      "valueUSD": 208318331.72,
+      "netWeightKg": 1957377035.0,
+      "records": 14
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Korea Selatan",
+      "valueUSD": 13929398.28,
+      "netWeightKg": 163458150.0,
+      "records": 2
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Malaysia",
+      "valueUSD": 17274679.0,
+      "netWeightKg": 250917050.0,
+      "records": 2
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Taiwan",
+      "valueUSD": 40588119.0,
+      "netWeightKg": 444724000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Thailand",
+      "valueUSD": 11694280.25,
+      "netWeightKg": 138305000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Tiongkok",
+      "valueUSD": 196027904.6,
+      "netWeightKg": 2377824000.0,
+      "records": 13
+    },
+    {
+      "period": "2025-11",
+      "month": "November",
+      "country": "Vietnam",
+      "valueUSD": 19575729.8,
+      "netWeightKg": 274702000.0,
+      "records": 4
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Brunei Darussalam",
+      "valueUSD": 7041840.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Filipina",
+      "valueUSD": 937991.43,
+      "netWeightKg": 10422127.0,
+      "records": 1
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Hongkong",
+      "valueUSD": 5324284.5,
+      "netWeightKg": 73550000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "India",
+      "valueUSD": 32940855.35,
+      "netWeightKg": 183500000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Jepang",
+      "valueUSD": 266823167.51,
+      "netWeightKg": 2558114000.0,
+      "records": 12
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Korea Selatan",
+      "valueUSD": 22311615.3,
+      "netWeightKg": 245962000.0,
+      "records": 5
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Malaysia",
+      "valueUSD": 29539682.8,
+      "netWeightKg": 405145000.0,
+      "records": 3
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Pakistan",
+      "valueUSD": 10030108.42,
+      "netWeightKg": 112800000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Spanyol",
+      "valueUSD": 7183800.0,
+      "netWeightKg": 78000000.0,
+      "records": 1
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Taiwan",
+      "valueUSD": 21422066.78,
+      "netWeightKg": 226698000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Thailand",
+      "valueUSD": 6827625.0,
+      "netWeightKg": 93250000.0,
+      "records": 2
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Tiongkok",
+      "valueUSD": 208477538.83,
+      "netWeightKg": 2599412400.0,
+      "records": 12
+    },
+    {
+      "period": "2025-12",
+      "month": "Desember",
+      "country": "Vietnam",
+      "valueUSD": 43969275.6,
+      "netWeightKg": 516742090.0,
+      "records": 5
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Brunei Darussalam",
+      "valueUSD": 6725160.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Filipina",
+      "valueUSD": 5069315.0,
+      "netWeightKg": 59639000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Hongkong",
+      "valueUSD": 7341950.0,
+      "netWeightKg": 77000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "India",
+      "valueUSD": 22374826.13,
+      "netWeightKg": 109450000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Jepang",
+      "valueUSD": 181923220.96,
+      "netWeightKg": 1704652000.0,
+      "records": 12
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Korea Selatan",
+      "valueUSD": 30077349.35,
+      "netWeightKg": 290423100.0,
+      "records": 4
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Malaysia",
+      "valueUSD": 23215977.48,
+      "netWeightKg": 342354000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Taiwan",
+      "valueUSD": 35003467.84,
+      "netWeightKg": 452586000.0,
+      "records": 4
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Tiongkok",
+      "valueUSD": 115116821.11,
+      "netWeightKg": 1610933398.5,
+      "records": 8
+    },
+    {
+      "period": "2026-01",
+      "month": "Januari",
+      "country": "Vietnam",
+      "valueUSD": 27579087.47,
+      "netWeightKg": 370610110.0,
+      "records": 5
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Brunei Darussalam",
+      "valueUSD": 6898320.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Filipina",
+      "valueUSD": 9575665.0,
+      "netWeightKg": 108900000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Hongkong",
+      "valueUSD": 5599204.0,
+      "netWeightKg": 75400000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "India",
+      "valueUSD": 7195413.75,
+      "netWeightKg": 33625000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Jepang",
+      "valueUSD": 164704755.1,
+      "netWeightKg": 1508025200.0,
+      "records": 10
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Korea Selatan",
+      "valueUSD": 24669365.81,
+      "netWeightKg": 299091000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Malaysia",
+      "valueUSD": 10814950.11,
+      "netWeightKg": 152460000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Pakistan",
+      "valueUSD": 4791598.3,
+      "netWeightKg": 58930000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Taiwan",
+      "valueUSD": 11180205.0,
+      "netWeightKg": 116299000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Thailand",
+      "valueUSD": 8734924.37,
+      "netWeightKg": 117301329.0,
+      "records": 2
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Tiongkok",
+      "valueUSD": 53080037.2,
+      "netWeightKg": 774570000.0,
+      "records": 5
+    },
+    {
+      "period": "2026-02",
+      "month": "Februari",
+      "country": "Vietnam",
+      "valueUSD": 47931589.27,
+      "netWeightKg": 540760990.0,
+      "records": 4
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Brunei Darussalam",
+      "valueUSD": 7593210.0,
+      "netWeightKg": 103700000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Filipina",
+      "valueUSD": 13354355.08,
+      "netWeightKg": 148043000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Hongkong",
+      "valueUSD": 6220852.5,
+      "netWeightKg": 75450000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "India",
+      "valueUSD": 35513764.06,
+      "netWeightKg": 200481000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Jepang",
+      "valueUSD": 223073474.12,
+      "netWeightKg": 1931266000.0,
+      "records": 10
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Korea Selatan",
+      "valueUSD": 7701228.0,
+      "netWeightKg": 82800000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Malaysia",
+      "valueUSD": 12136324.04,
+      "netWeightKg": 162700000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Pakistan",
+      "valueUSD": 4216155.0,
+      "netWeightKg": 60354000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Spanyol",
+      "valueUSD": 8078538.0,
+      "netWeightKg": 80600000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Taiwan",
+      "valueUSD": 20738869.0,
+      "netWeightKg": 248800000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Thailand",
+      "valueUSD": 18909740.0,
+      "netWeightKg": 233100000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Tiongkok",
+      "valueUSD": 92087928.2,
+      "netWeightKg": 1067438000.0,
+      "records": 6
+    },
+    {
+      "period": "2026-03",
+      "month": "Maret",
+      "country": "Vietnam",
+      "valueUSD": 66615077.25,
+      "netWeightKg": 733052723.0,
+      "records": 7
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Brunei Darussalam",
+      "valueUSD": 4348850.0,
+      "netWeightKg": 55000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Filipina",
+      "valueUSD": 2311100.0,
+      "netWeightKg": 22000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Hongkong",
+      "valueUSD": 8455832.0,
+      "netWeightKg": 77000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "India",
+      "valueUSD": 26353580.18,
+      "netWeightKg": 132484000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Jepang",
+      "valueUSD": 135814418.68,
+      "netWeightKg": 1057341000.0,
+      "records": 6
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Korea Selatan",
+      "valueUSD": 21791340.5,
+      "netWeightKg": 241951000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Malaysia",
+      "valueUSD": 32032806.66,
+      "netWeightKg": 380347000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Pakistan",
+      "valueUSD": 3792937.92,
+      "netWeightKg": 55002000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Taiwan",
+      "valueUSD": 36133203.94,
+      "netWeightKg": 387192000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Thailand",
+      "valueUSD": 6610587.9,
+      "netWeightKg": 75415000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Tiongkok",
+      "valueUSD": 87946743.26,
+      "netWeightKg": 986740000.0,
+      "records": 6
+    },
+    {
+      "period": "2026-04",
+      "month": "April",
+      "country": "Vietnam",
+      "valueUSD": 43462596.3,
+      "netWeightKg": 434518000.0,
+      "records": 6
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Brunei Darussalam",
+      "valueUSD": 8864740.0,
+      "netWeightKg": 107000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Filipina",
+      "valueUSD": 17115650.05,
+      "netWeightKg": 180067000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "India",
+      "valueUSD": 17250218.05,
+      "netWeightKg": 83815000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Jepang",
+      "valueUSD": 166776479.48,
+      "netWeightKg": 1289016000.0,
+      "records": 9
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Kamboja",
+      "valueUSD": 2292600.2,
+      "netWeightKg": 20841820.0,
+      "records": 1
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Korea Selatan",
+      "valueUSD": 17836248.02,
+      "netWeightKg": 126777000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Malaysia",
+      "valueUSD": 12515690.08,
+      "netWeightKg": 149700000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Taiwan",
+      "valueUSD": 33999935.2,
+      "netWeightKg": 342925000.0,
+      "records": 4
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Thailand",
+      "valueUSD": 4929613.05,
+      "netWeightKg": 54035000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Tiongkok",
+      "valueUSD": 110317914.02,
+      "netWeightKg": 1097320000.0,
+      "records": 8
+    },
+    {
+      "period": "2026-05",
+      "month": "Mei",
+      "country": "Vietnam",
+      "valueUSD": 50077219.79,
+      "netWeightKg": 496972000.0,
+      "records": 4
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Brunei Darussalam",
+      "valueUSD": 4597840.0,
+      "netWeightKg": 52000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Filipina",
+      "valueUSD": 7174776.28,
+      "netWeightKg": 68836000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Hongkong",
+      "valueUSD": 9766532.0,
+      "netWeightKg": 76000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "India",
+      "valueUSD": 9143420.0,
+      "netWeightKg": 44000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Jepang",
+      "valueUSD": 147762731.59,
+      "netWeightKg": 1092119000.0,
+      "records": 10
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Kamboja",
+      "valueUSD": 4290000.0,
+      "netWeightKg": 55000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Korea Selatan",
+      "valueUSD": 19616557.48,
+      "netWeightKg": 185705000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Malaysia",
+      "valueUSD": 22661894.13,
+      "netWeightKg": 247683000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Papua Nugini",
+      "valueUSD": 776518.85,
+      "netWeightKg": 9029289.0,
+      "records": 1
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Taiwan",
+      "valueUSD": 21599961.8,
+      "netWeightKg": 237475000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Thailand",
+      "valueUSD": 19247015.85,
+      "netWeightKg": 200262000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Tiongkok",
+      "valueUSD": 165549417.08,
+      "netWeightKg": 1419526000.0,
+      "records": 7
+    },
+    {
+      "period": "2026-06",
+      "month": "Juni",
+      "country": "Vietnam",
+      "valueUSD": 65281754.01,
+      "netWeightKg": 604034000.0,
+      "records": 4
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Brunei Darussalam",
+      "valueUSD": 9078680.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Filipina",
+      "valueUSD": 3143745.5,
+      "netWeightKg": 31450000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Hongkong",
+      "valueUSD": 7328090.0,
+      "netWeightKg": 77000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "India",
+      "valueUSD": 16342910.9,
+      "netWeightKg": 77905000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Jepang",
+      "valueUSD": 249055333.41,
+      "netWeightKg": 1796212000.0,
+      "records": 11
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Korea Selatan",
+      "valueUSD": 60409950.97,
+      "netWeightKg": 451897050.0,
+      "records": 5
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Malaysia",
+      "valueUSD": 34188990.37,
+      "netWeightKg": 352100000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Pakistan",
+      "valueUSD": 6448052.16,
+      "netWeightKg": 58608000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Taiwan",
+      "valueUSD": 31372336.91,
+      "netWeightKg": 316330000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Thailand",
+      "valueUSD": 6468000.0,
+      "netWeightKg": 55000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Tiongkok",
+      "valueUSD": 167425685.62,
+      "netWeightKg": 1409676000.0,
+      "records": 6
+    },
+    {
+      "period": "2026-07",
+      "month": "Juli",
+      "country": "Vietnam",
+      "valueUSD": 94337821.92,
+      "netWeightKg": 866949221.0,
+      "records": 6
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Brunei Darussalam",
+      "valueUSD": 8884200.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Filipina",
+      "valueUSD": 3320961.2,
+      "netWeightKg": 30761012.0,
+      "records": 2
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Jepang",
+      "valueUSD": 201928942.16,
+      "netWeightKg": 1575722000.0,
+      "records": 9
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Kamboja",
+      "valueUSD": 4717100.0,
+      "netWeightKg": 54850000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Korea Selatan",
+      "valueUSD": 14000132.76,
+      "netWeightKg": 147301000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Malaysia",
+      "valueUSD": 20926290.04,
+      "netWeightKg": 231400000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Pakistan",
+      "valueUSD": 5435685.3,
+      "netWeightKg": 50191000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Taiwan",
+      "valueUSD": 39220901.25,
+      "netWeightKg": 396038000.0,
+      "records": 4
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Thailand",
+      "valueUSD": 16626615.0,
+      "netWeightKg": 168500000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Tiongkok",
+      "valueUSD": 133208108.75,
+      "netWeightKg": 1311396000.0,
+      "records": 6
+    },
+    {
+      "period": "2026-08",
+      "month": "Agustus",
+      "country": "Vietnam",
+      "valueUSD": 29447911.0,
+      "netWeightKg": 259700000.0,
+      "records": 4
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Brunei Darussalam",
+      "valueUSD": 9413560.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Filipina",
+      "valueUSD": 9296416.07,
+      "netWeightKg": 80951927.0,
+      "records": 3
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Jepang",
+      "valueUSD": 177285390.43,
+      "netWeightKg": 1373281000.0,
+      "records": 9
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Korea Selatan",
+      "valueUSD": 18919122.5,
+      "netWeightKg": 171210000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Malaysia",
+      "valueUSD": 21698844.72,
+      "netWeightKg": 240082000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Pakistan",
+      "valueUSD": 6660881.0,
+      "netWeightKg": 57650000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Taiwan",
+      "valueUSD": 42792985.92,
+      "netWeightKg": 410106000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Tiongkok",
+      "valueUSD": 148365046.66,
+      "netWeightKg": 1462017000.0,
+      "records": 7
+    },
+    {
+      "period": "2026-09",
+      "month": "September",
+      "country": "Vietnam",
+      "valueUSD": 43517444.99,
+      "netWeightKg": 345950350.0,
+      "records": 5
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Bangladesh",
+      "valueUSD": 6231500.0,
+      "netWeightKg": 60500000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Brunei Darussalam",
+      "valueUSD": 10316280.0,
+      "netWeightKg": 104000000.0,
+      "records": 1
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Filipina",
+      "valueUSD": 2166138.85,
+      "netWeightKg": 20664935.0,
+      "records": 1
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Jepang",
+      "valueUSD": 142549534.78,
+      "netWeightKg": 1053144000.0,
+      "records": 8
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Korea Selatan",
+      "valueUSD": 45510123.91,
+      "netWeightKg": 392611000.0,
+      "records": 3
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Taiwan",
+      "valueUSD": 25266295.55,
+      "netWeightKg": 237323000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Thailand",
+      "valueUSD": 13475495.0,
+      "netWeightKg": 115500000.0,
+      "records": 2
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Tiongkok",
+      "valueUSD": 188553154.99,
+      "netWeightKg": 1584830000.0,
+      "records": 5
+    },
+    {
+      "period": "2026-10",
+      "month": "Oktober",
+      "country": "Vietnam",
+      "valueUSD": 78004602.54,
+      "netWeightKg": 650859000.0,
+      "records": 5
+    }
+  ],
+  "recordCount": 1385
+}
