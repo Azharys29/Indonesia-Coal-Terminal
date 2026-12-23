@@ -18,6 +18,7 @@ CODES = {
     "27011100": "Antrasit",
     "27011210": "Batubara bituminus — coking coal",
     "27011290": "Batubara bituminus — selain coking coal",
+    "27011900": "Batubara lainnya (other coal)",
 }
 MONTHS = {1:"Januari",2:"Februari",3:"Maret",4:"April",5:"Mei",6:"Juni",7:"Juli",8:"Agustus",9:"September",10:"Oktober",11:"November",12:"Desember"}
 
@@ -135,7 +136,7 @@ def main():
         "fetchedAt":datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "units":{"value":"US$","netWeight":"kg"},
         "definition":"Nilai ekspor dalam US$ dan berat bersih dalam kg, diagregasi dari data BPS menurut negara tujuan, kode HS, pelabuhan keluar, dan bulan transaksi.",
-        "coverageNote":"Cakupan hanya tiga pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, dan 27011290. Ini bukan keseluruhan ekspor batubara/Bab 27. Pos lain yang tidak tersedia dari API tidak diisi nol dan tidak dimasukkan. Bulan tanpa record tidak ditampilkan dan tidak diartikan sebagai ekspor nol; cakupan bulan dapat berbeda antarpos HS. Pangsa negara dihitung hanya terhadap tiga pos yang tercakup.",
+        "coverageNote":"Cakupan inti batubara mencakup empat pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, 27011290, dan 27011900. Ini mencakup empat pos utama kelompok HS 2701, tetapi bukan seluruh Bab 27. Pos 27012000 (briket) tidak mengembalikan record pada pengujian API dan tidak diisi nol. Lignit 27021000 diuji terpisah, tetapi tidak dimasukkan karena merupakan kelompok HS 2702 dan tidak termasuk kategori Batu bara pada tabel pembanding BPS 2323/2324. Bulan tanpa record tidak ditampilkan dan tidak diartikan sebagai ekspor nol. Pangsa negara dihitung hanya terhadap empat pos HS 2701 yang tercakup.",
         "totalsByYear":totals_by_year,
         "hsBreakdown":hs_breakdown,
         "destinations":destinations,
