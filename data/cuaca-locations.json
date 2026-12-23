@@ -18,19 +18,23 @@
       "villages": [
         {
           "adm4": "64.08.04.1010",
-          "name": "Teluk Lingga"
+          "name": "Teluk Lingga",
+          "supported": true
         },
         {
           "adm4": "64.08.04.2001",
-          "name": "Sangatta Utara"
+          "name": "Sangatta Utara",
+          "supported": true
         },
         {
           "adm4": "64.08.04.2011",
-          "name": "Singa Gembara"
+          "name": "Singa Gembara",
+          "supported": true
         },
         {
           "adm4": "64.08.04.2012",
-          "name": "Swarga Bara"
+          "name": "Swarga Bara",
+          "supported": true
         }
       ]
     },
@@ -42,47 +46,58 @@
       "villages": [
         {
           "adm4": "64.08.09.2001",
-          "name": "Sepaso"
+          "name": "Sepaso",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2002",
-          "name": "Sekerat"
+          "name": "Sekerat",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2003",
-          "name": "Keraitan"
+          "name": "Keraitan",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2004",
-          "name": "Tepian Langsat"
+          "name": "Tepian Langsat",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2005",
-          "name": "Tebangan Lembak"
+          "name": "Tebangan Lembak",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2006",
-          "name": "Sepaso Timur"
+          "name": "Sepaso Timur",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2007",
-          "name": "Sepaso Selatan"
+          "name": "Sepaso Selatan",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2008",
-          "name": "Muara Bengalon"
+          "name": "Muara Bengalon",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2009",
-          "name": "Tepian Baru"
+          "name": "Tepian Baru",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2010",
-          "name": "Tepian Indah"
+          "name": "Tepian Indah",
+          "supported": true
         },
         {
           "adm4": "64.08.09.2011",
-          "name": "Sepaso Barat"
+          "name": "Sepaso Barat",
+          "supported": true
         }
       ]
     },
@@ -94,79 +109,98 @@
       "villages": [
         {
           "adm4": "64.02.12.2001",
-          "name": "Gunung Sari"
+          "name": "Gunung Sari",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2002",
-          "name": "Long Lalang"
+          "name": "Long Lalang",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2003",
-          "name": "Muara Ritan"
+          "name": "Muara Ritan",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2004",
-          "name": "Buluk Sen"
+          "name": "Buluk Sen",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2005",
-          "name": "Umaq Dian"
+          "name": "Umaq Dian",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2006",
-          "name": "Muara Pedohon"
+          "name": "Muara Pedohon",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2007",
-          "name": "Bila Talang"
+          "name": "Bila Talang",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2008",
-          "name": "Kampung Baru"
+          "name": "Kampung Baru",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2009",
-          "name": "Umaq Tukung"
+          "name": "Umaq Tukung",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2010",
-          "name": "Sidomulyo"
+          "name": "Sidomulyo",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2011",
-          "name": "Umaq Bekuay"
+          "name": "Umaq Bekuay",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2012",
-          "name": "Tabang Lama"
+          "name": "Tabang Lama",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2013",
-          "name": "Muara Tiq"
+          "name": "Muara Tiq",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2014",
-          "name": "Muara Salung"
+          "name": "Muara Salung",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2015",
-          "name": "Muara Kebaq"
+          "name": "Muara Kebaq",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2016",
-          "name": "Muara Belinau"
+          "name": "Muara Belinau",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2017",
-          "name": "Muara Tubo"
+          "name": "Muara Tubo",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2018",
-          "name": "Ritan Baru"
+          "name": "Ritan Baru",
+          "supported": true
         },
         {
           "adm4": "64.02.12.2019",
-          "name": "Tukung Ritan"
+          "name": "Tukung Ritan",
+          "supported": true
         }
       ]
     },
@@ -178,75 +212,93 @@
       "villages": [
         {
           "adm4": "64.02.16.2001",
-          "name": "Manunggal Jaya"
+          "name": "Manunggal Jaya",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2002",
-          "name": "Bukit Raya"
+          "name": "Bukit Raya",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2003",
-          "name": "Embalut"
+          "name": "Embalut",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2004",
-          "name": "Bangun Rejo"
+          "name": "Bangun Rejo",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2005",
-          "name": "Kerta Buana"
+          "name": "Kerta Buana",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2006",
-          "name": "Separi"
+          "name": "Separi",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2007",
-          "name": "Bukit Pariaman"
+          "name": "Bukit Pariaman",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2008",
-          "name": "Bhuana Jaya"
+          "name": "Bhuana Jaya",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2009",
-          "name": "Mulawarman"
+          "name": "Mulawarman",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2010",
-          "name": "Loa Ulung"
+          "name": "Loa Ulung",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2011",
-          "name": "Loa Raya"
+          "name": "Loa Raya",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2012",
-          "name": "Perjiwa"
+          "name": "Perjiwa",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2013",
-          "name": "Teluk Dalam"
+          "name": "Teluk Dalam",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2014",
-          "name": "Loa Lepu"
+          "name": "Loa Lepu",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2015",
-          "name": "Suka Maju"
+          "name": "Suka Maju",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2016",
-          "name": "Loa Pari"
+          "name": "Loa Pari",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2017",
-          "name": "Karang Tunggal"
+          "name": "Karang Tunggal",
+          "supported": true
         },
         {
           "adm4": "64.02.16.2018",
-          "name": "Tanjung Batu"
+          "name": "Tanjung Batu",
+          "supported": true
         }
       ]
     },
@@ -258,35 +310,43 @@
       "villages": [
         {
           "adm4": "64.07.09.2001",
-          "name": "Muara Begai"
+          "name": "Muara Begai",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2002",
-          "name": "Lotaq"
+          "name": "Lotaq",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2003",
-          "name": "Payang"
+          "name": "Payang",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2004",
-          "name": "Dingin"
+          "name": "Dingin",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2005",
-          "name": "Muara Lawa"
+          "name": "Muara Lawa",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2006",
-          "name": "Lambing"
+          "name": "Lambing",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2007",
-          "name": "Benggeris"
+          "name": "Benggeris",
+          "supported": true
         },
         {
           "adm4": "64.07.09.2008",
-          "name": "Cempedas"
+          "name": "Cempedes",
+          "supported": true
         }
       ]
     },
@@ -298,39 +358,48 @@
       "villages": [
         {
           "adm4": "64.01.01.2009",
-          "name": "Samurangau"
+          "name": "Samurangau",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2010",
-          "name": "Busui"
+          "name": "Busui",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2011",
-          "name": "Batu Kajang"
+          "name": "Batu Kajang",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2012",
-          "name": "Legai"
+          "name": "Legai",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2013",
-          "name": "Sungai Terik"
+          "name": "Sungai Terik",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2014",
-          "name": "Kasungai"
+          "name": "Kasungai",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2015",
-          "name": "Rantau Buta"
+          "name": "Rantau Buta",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2016",
-          "name": "Rantau Layung"
+          "name": "Rantau Layung",
+          "supported": true
         },
         {
           "adm4": "64.01.01.2017",
-          "name": "Songka"
+          "name": "Songka",
+          "supported": true
         }
       ]
     },
@@ -342,59 +411,73 @@
       "villages": [
         {
           "adm4": "64.03.03.1013",
-          "name": "Sambaliung"
+          "name": "Sambaliung",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2001",
-          "name": "Long Lanuk"
+          "name": "Long Lanuk",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2002",
-          "name": "Tumbit Dayak"
+          "name": "Tumbit Dayak",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2004",
-          "name": "Inaran"
+          "name": "Inaran",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2005",
-          "name": "Pegat Bukur"
+          "name": "Pegat Bukur",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2006",
-          "name": "Rantau Panjang"
+          "name": "Rantau Panjang",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2007",
-          "name": "Suaran"
+          "name": "Suaran",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2008",
-          "name": "Pilanjau"
+          "name": "Pilanjau",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2009",
-          "name": "Pesayan"
+          "name": "Pesayan",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2010",
-          "name": "Sei Bebanir Bangun"
+          "name": "Sei Bebanir Bangun",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2011",
-          "name": "Gurimbang"
+          "name": "Gurimbang",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2012",
-          "name": "Sukan Tengah"
+          "name": "Sukan Tengah",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2014",
-          "name": "Tanjung Perangat"
+          "name": "Tanjung Perangat",
+          "supported": true
         },
         {
           "adm4": "64.03.03.2015",
-          "name": "Bena Baru"
+          "name": "Bena Baru",
+          "supported": true
         }
       ]
     },
@@ -406,59 +489,73 @@
       "villages": [
         {
           "adm4": "63.09.03.2001",
-          "name": "Murung Baru"
+          "name": "Murung Baru",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2002",
-          "name": "Lukbayur"
+          "name": "Lukbayur",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2003",
-          "name": "Walangkir"
+          "name": "Walangkir",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2004",
-          "name": "Warukin"
+          "name": "Warukin",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2005",
-          "name": "Barimbun"
+          "name": "Barimbun",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2006",
-          "name": "Mangkusip"
+          "name": "Mangkusip",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2007",
-          "name": "Pamarangan Kanan"
+          "name": "Pamarangan Kanan",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2008",
-          "name": "Pulau Ku'u"
+          "name": "Pulau Ku'u",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2009",
-          "name": "Tanta"
+          "name": "Tanta",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2010",
-          "name": "Padang Panjang"
+          "name": "Padang Panjang",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2011",
-          "name": "Puain Kanan"
+          "name": "Puain Kanan",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2012",
-          "name": "Padangin"
+          "name": "Padangin",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2013",
-          "name": "Tamiyang"
+          "name": "Tamiyang",
+          "supported": true
         },
         {
           "adm4": "63.09.03.2014",
-          "name": "Tanta Hulu"
+          "name": "Tanta Hulu",
+          "supported": true
         }
       ]
     },
@@ -470,67 +567,83 @@
       "villages": [
         {
           "adm4": "63.11.06.1019",
-          "name": "Paringin Timur"
+          "name": "Paringin Timur",
+          "supported": true
         },
         {
           "adm4": "63.11.06.1023",
-          "name": "Paringin Kota"
+          "name": "Paringin Kota",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2005",
-          "name": "Balang"
+          "name": "Balang",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2006",
-          "name": "Kalahiang"
+          "name": "Kalahiang",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2007",
-          "name": "Lasung Batu"
+          "name": "Lasung Batu",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2008",
-          "name": "Paran"
+          "name": "Paran",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2009",
-          "name": "Layap"
+          "name": "Layap",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2012",
-          "name": "Murung Ilung"
+          "name": "Murung Ilung",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2013",
-          "name": "Mangkayahu"
+          "name": "Mangkayahu",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2014",
-          "name": "Lok Batung"
+          "name": "Lok Batung",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2015",
-          "name": "Lamida Bawah"
+          "name": "Lamida Bawah",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2017",
-          "name": "Dahai"
+          "name": "Dahai",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2022",
-          "name": "Hujan Mas"
+          "name": "Hujan Mas",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2024",
-          "name": "Babayau"
+          "name": "Babayau",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2034",
-          "name": "Balida"
+          "name": "Balida",
+          "supported": true
         },
         {
           "adm4": "63.11.06.2038",
-          "name": "Sungai Ketapi"
+          "name": "Sungai Ketapi",
+          "supported": true
         }
       ]
     },
@@ -542,83 +655,107 @@
       "villages": [
         {
           "adm4": "63.10.04.2003",
-          "name": "Setarap"
+          "name": "Setarap",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2004",
-          "name": "Satui Timur"
+          "name": "Satui Timur",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2005",
-          "name": "Sungaicuka"
+          "name": "Sungaicuka",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2006",
-          "name": "Jombang"
+          "name": "Jombang",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2008",
-          "name": "Satui Barat"
+          "name": "Satui Barat",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2009",
-          "name": "Sekapuk"
+          "name": "Sekapuk",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2010",
-          "name": "Sungaidanau"
+          "name": "Sungaidanau",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2011",
-          "name": "Wonorejo"
+          "name": "Wonorejo",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2012",
-          "name": "Sumber Makmur"
+          "name": "Sumber Makmur",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2013",
-          "name": "Tegal Sari"
+          "name": "Tegal Sari",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2019",
-          "name": "Sumber Arum"
+          "name": "Sumber Arum",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2022",
-          "name": "Sejahtera Mulia"
+          "name": "Sejahtera Mulia",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2023",
-          "name": "Al Kautsar"
+          "name": "Al Kautsar",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2024",
-          "name": "Makmur Mulia"
+          "name": "Makmur Mulia",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2025",
-          "name": "Sinar Bulan"
+          "name": "Sinar Bulan",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2026",
-          "name": "Pandamaran Jaya"
+          "name": "Pandamaran Jaya",
+          "supported": true
         },
         {
           "adm4": "63.10.04.2027",
-          "name": "Sido Rejo"
+          "name": "Sido Rejo",
+          "supported": false,
+          "availabilityNote": "HTTP 404 dari endpoint prakiraan BMKG pada uji 23 Desember 2026; tidak diagregasikan."
         },
         {
           "adm4": "63.10.04.2028",
-          "name": "Beruntung Raya"
+          "name": "Beruntung Raya",
+          "supported": false,
+          "availabilityNote": "HTTP 404 dari endpoint prakiraan BMKG pada uji 23 Desember 2026; tidak diagregasikan."
         },
         {
           "adm4": "63.10.04.2029",
-          "name": "Barakat Mufakat"
+          "name": "Barakat Mufakat",
+          "supported": false,
+          "availabilityNote": "HTTP 404 dari endpoint prakiraan BMKG pada uji 23 Desember 2026; tidak diagregasikan."
         },
         {
           "adm4": "63.10.04.2030",
-          "name": "Makmur Jaya"
+          "name": "Makmur Jaya",
+          "supported": false,
+          "availabilityNote": "HTTP 404 dari endpoint prakiraan BMKG pada uji 23 Desember 2026; tidak diagregasikan."
         }
       ]
     },
@@ -630,47 +767,58 @@
       "villages": [
         {
           "adm4": "63.10.05.2001",
-          "name": "Lasung"
+          "name": "Lasung",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2002",
-          "name": "Manuntung"
+          "name": "Manuntung",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2003",
-          "name": "Anjir Baru"
+          "name": "Anjir Baru",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2004",
-          "name": "Binawara"
+          "name": "Binawara",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2005",
-          "name": "Pacakan"
+          "name": "Pacakan",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2012",
-          "name": "Sungai Rukam"
+          "name": "Sungai Rukam",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2015",
-          "name": "Bakarangan"
+          "name": "Bakarangan",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2019",
-          "name": "Karang Mulya"
+          "name": "Karang Mulya",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2020",
-          "name": "Harapan Jaya"
+          "name": "Harapan Jaya",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2021",
-          "name": "Wonorejo"
+          "name": "Wonorejo",
+          "supported": true
         },
         {
           "adm4": "63.10.05.2022",
-          "name": "Karang Sari"
+          "name": "Karang Sari",
+          "supported": true
         }
       ]
     },
@@ -682,31 +830,38 @@
       "villages": [
         {
           "adm4": "16.03.07.1001",
-          "name": "Tanjung Enim"
+          "name": "Tanjung Enim",
+          "supported": true
         },
         {
           "adm4": "16.03.07.1002",
-          "name": "Pasar Tanjung Enim"
+          "name": "Pasar Tanjung Enim",
+          "supported": true
         },
         {
           "adm4": "16.03.07.1003",
-          "name": "Tanjung Enim Selatan"
+          "name": "Tanjung Enim Selatan",
+          "supported": true
         },
         {
           "adm4": "16.03.07.2004",
-          "name": "Tegal Rejo"
+          "name": "Tegal Rejo",
+          "supported": true
         },
         {
           "adm4": "16.03.07.2005",
-          "name": "Lingga"
+          "name": "Lingga",
+          "supported": true
         },
         {
           "adm4": "16.03.07.2006",
-          "name": "Keban Agung"
+          "name": "Keban Agung",
+          "supported": true
         },
         {
           "adm4": "16.03.07.2007",
-          "name": "Darmo"
+          "name": "Darmo",
+          "supported": true
         }
       ]
     },
@@ -718,79 +873,98 @@
       "villages": [
         {
           "adm4": "16.04.09.2010",
-          "name": "Suka Cinta"
+          "name": "Suka Cinta",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2011",
-          "name": "Gunung Agung"
+          "name": "Gunung Agung",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2012",
-          "name": "Tanjung Pinang"
+          "name": "Tanjung Pinang",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2013",
-          "name": "Suka Marga"
+          "name": "Suka Marga",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2014",
-          "name": "Payo"
+          "name": "Payo",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2015",
-          "name": "Karang Endah"
+          "name": "Karang Endah",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2016",
-          "name": "Tanjung Telang"
+          "name": "Tanjung Telang",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2017",
-          "name": "Lubuk Kepayang"
+          "name": "Lubuk Kepayang",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2018",
-          "name": "Muara Temiang"
+          "name": "Muara Temiang",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2019",
-          "name": "Ulak Pandan"
+          "name": "Ulak Pandan",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2020",
-          "name": "Negeri Agung"
+          "name": "Negeri Agung",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2021",
-          "name": "Lebak Budi"
+          "name": "Lebak Budi",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2022",
-          "name": "Tanjung Baru"
+          "name": "Tanjung Baru",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2023",
-          "name": "Kebur"
+          "name": "Kebur",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2024",
-          "name": "Telatang"
+          "name": "Telatang",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2025",
-          "name": "Muara Maung"
+          "name": "Muara Maung",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2026",
-          "name": "Merapi"
+          "name": "Merapi",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2040",
-          "name": "Purwosari"
+          "name": "Purwosari",
+          "supported": true
         },
         {
           "adm4": "16.04.09.2041",
-          "name": "Karang Rejo"
+          "name": "Karang Rejo",
+          "supported": true
         }
       ]
     },
@@ -802,43 +976,53 @@
       "villages": [
         {
           "adm4": "62.05.01.1001",
-          "name": "Montallat I"
+          "name": "Montallat I",
+          "supported": true
         },
         {
           "adm4": "62.05.01.1002",
-          "name": "Montallat II"
+          "name": "Montallat II",
+          "supported": true
         },
         {
           "adm4": "62.05.01.1003",
-          "name": "Tumpung Laung I"
+          "name": "Tumpung Laung I",
+          "supported": true
         },
         {
           "adm4": "62.05.01.1004",
-          "name": "Tumpung Laung II"
+          "name": "Tumpung Laung II",
+          "supported": true
         },
         {
           "adm4": "62.05.01.2005",
-          "name": "Sikan"
+          "name": "Sikan",
+          "supported": true
         },
         {
           "adm4": "62.05.01.2006",
-          "name": "Rubei"
+          "name": "Rubei",
+          "supported": true
         },
         {
           "adm4": "62.05.01.2007",
-          "name": "Pepas"
+          "name": "Pepas",
+          "supported": true
         },
         {
           "adm4": "62.05.01.2008",
-          "name": "Ruji"
+          "name": "Ruji",
+          "supported": true
         },
         {
           "adm4": "62.05.01.2009",
-          "name": "Paring Lahung"
+          "name": "Paring Lahung",
+          "supported": true
         },
         {
           "adm4": "62.05.01.2010",
-          "name": "Kamawen"
+          "name": "Kamawen",
+          "supported": true
         }
       ]
     },
@@ -850,109 +1034,139 @@
       "villages": [
         {
           "adm4": "62.12.03.1003",
-          "name": "Muara Laung I"
+          "name": "Muara Laung I",
+          "supported": true
         },
         {
           "adm4": "62.12.03.1006",
-          "name": "Muara Tuhup"
+          "name": "Muara Tuhup",
+          "supported": true
         },
         {
           "adm4": "62.12.03.1031",
-          "name": "Batu Bua I"
+          "name": "Batu Bua I",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2001",
-          "name": "Batu Tuhup"
+          "name": "Batu Tuhup",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2002",
-          "name": "Tumbang Bahan"
+          "name": "Tumbang Bahan",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2004",
-          "name": "Muara Laung II"
+          "name": "Muara Laung II",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2005",
-          "name": "Beras Balange"
+          "name": "Beras Balange",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2010",
-          "name": "Pelaci"
+          "name": "Pelaci",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2011",
-          "name": "Biha"
+          "name": "Biha",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2012",
-          "name": "Dirung Pundu"
+          "name": "Dirung Pundu",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2013",
-          "name": "Dirung Pinang"
+          "name": "Dirung Pinang",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2014",
-          "name": "Muara Tupuh"
+          "name": "Muara Tupuh",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2015",
-          "name": "Narui"
+          "name": "Narui",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2016",
-          "name": "Tumbang Bana"
+          "name": "Tumbang Bana",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2017",
-          "name": "Lakutan"
+          "name": "Lakutan",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2018",
-          "name": "Tawai Haui"
+          "name": "Tawai Haui",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2026",
-          "name": "Penda Siron"
+          "name": "Penda Siron",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2027",
-          "name": "Muara Maruwei I"
+          "name": "Muara Maruwei I",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2028",
-          "name": "Muara Maruwei II"
+          "name": "Muara Maruwei II",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2029",
-          "name": "Beralang"
+          "name": "Beralang",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2030",
-          "name": "Kalang Dohong"
+          "name": "Kalang Dohong",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2032",
-          "name": "Batu Bua II"
+          "name": "Batu Bua II",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2033",
-          "name": "Tahujan Laung"
+          "name": "Tahujan Laung",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2034",
-          "name": "Tumbang Bondang"
+          "name": "Tumbang Bondang",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2035",
-          "name": "Tumbang Tonduk"
+          "name": "Tumbang Tonduk",
+          "supported": true
         },
         {
           "adm4": "62.12.03.2037",
-          "name": "Batu Karang"
+          "name": "Batu Karang",
+          "supported": true
         }
       ]
     }
-  ]
+  ],
+  "supportedVillages": 202,
+  "unsupportedVillages": 4,
+  "mappingVerifiedAt": "2026-12-23",
+  "mappingNote": "206 kode wilayah pada dataset administrasi 2025; 202 kode berhasil dilayani endpoint BMKG saat uji penuh. Empat kode HTTP 404 dikecualikan dari agregasi, tidak diisi dengan estimasi."
 }
