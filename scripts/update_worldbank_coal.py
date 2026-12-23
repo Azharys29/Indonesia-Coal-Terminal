@@ -130,7 +130,7 @@ def main():
     latest_period = max(source)
     latest_value = source[latest_period]
     existing = old.get("australia", [])
-    if not isinstanch(existing, list) or not existing:
+    if not isinstance(existing, list) or not existing:
         raise RuntimeError("Existing Australia coal price series is missing")
 
     existing_monthly = {}
