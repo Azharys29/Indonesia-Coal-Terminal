@@ -1,0 +1,32 @@
+name: Test BPS foreign trade API
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/test_bps_dataexim.py"
+      - ".github/workflows/test-bps-dataexim.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-bps-dataexim
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe official BPS dataexim for coal HS 2701
+        env:
+          INDONESIA_COAL_TERMINAL: ${{ secrets.INDONESIA_COAL_TERMINAL }}
+        run: python scripts/test_bps_dataexim.py
