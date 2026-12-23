@@ -1,0 +1,230 @@
+{
+  "updated": "2026-12-23",
+  "basis": [
+    "9M26",
+    "Januari–September 2026"
+  ],
+  "headline": "Harga acuan menutup 2026 di US$136,48 per ton, tertinggi sejak November 2023",
+  "figs": [
+    [
+      "+35,4%",
+      "HBA utama dibanding Desember 2025 periode II"
+    ],
+    [
+      "649 juta ton",
+      "produksi Januari–Oktober 2026"
+    ],
+    [
+      "421,2 juta ton",
+      "ekspor Januari–November 2026, turun 10,6% (November masih prognosis)"
+    ],
+    [
+      "US$152,3",
+      "batubara Australia, rata-rata Oktober 2026 (Bank Dunia)"
+    ]
+  ],
+  "periods": [
+    "Jan I 2026",
+    "Jan II 2026",
+    "Feb I 2026",
+    "Feb II 2026",
+    "Mar I 2026",
+    "Mar II 2026",
+    "Apr I 2026",
+    "Apr II 2026",
+    "Mei I 2026",
+    "Mei II 2026",
+    "Jun I 2026",
+    "Jun II 2026",
+    "Jul I 2026",
+    "Jul II 2026",
+    "Agu I 2026",
+    "Agu II 2026",
+    "Sep I 2026",
+    "Sep II 2026",
+    "Okt I 2026",
+    "Okt II 2026",
+    "Nov I 2026",
+    "Nov II 2026",
+    "Des I 2026",
+    "Des II 2026"
+  ],
+  "hba": {
+    "HBA 6.322": [
+      103.3,
+      null,
+      106.11,
+      null,
+      null,
+      103.01,
+      99.87,
+      103.43,
+      106.57,
+      116.32,
+      121.83,
+      123.91,
+      126.58,
+      131.85,
+      124.44,
+      null,
+      126.87,
+      123.54,
+      122.52,
+      126.81,
+      125.6,
+      130.81,
+      136.01,
+      136.48
+    ],
+    "HBA I 5.300": [
+      72.23,
+      null,
+      73.96,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      80.34,
+      84.53,
+      88.4,
+      90.94,
+      89.9,
+      93.27,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100.11,
+      103.4,
+      110.15
+    ],
+    "HBA II 4.100": [
+      null,
+      null,
+      48.21,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      58.81,
+      60.19,
+      null,
+      63.25,
+      65.48,
+      null,
+      null,
+      null,
+      63.45,
+      null,
+      69.28,
+      72.65,
+      75.52,
+      76.66
+    ],
+    "HBA III 3.400": [
+      null,
+      null,
+      35.83,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      41.19,
+      null,
+      45.08,
+      45.27,
+      null,
+      44.15,
+      44.53,
+      null,
+      null,
+      46.64,
+      null,
+      51.57,
+      54.13
+    ]
+  },
+  "derived": [
+    "Mei I 2026",
+    "Nov I 2026"
+  ],
+  "australia": [
+    [
+      "2023",
+      172.8
+    ],
+    [
+      "2024",
+      136.1
+    ],
+    [
+      "2025",
+      108.4
+    ],
+    [
+      "Jan–Mar 2026",
+      122.3
+    ],
+    [
+      "Apr–Jun 2026",
+      135.4
+    ],
+    [
+      "Juni 2026",
+      138.5
+    ],
+    [
+      "Juli 2026",
+      131.9
+    ],
+    [
+      "Agustus 2026",
+      135.2
+    ],
+    [
+      "September 2026",
+      147.1
+    ],
+    [
+      "Oktober 2026",
+      152.3
+    ]
+  ],
+  "log": [
+    [
+      "2026-12-23",
+      "Cuaca di 15 kecamatan tambang dan prediksi hujan empat provinsi penghasil terbesar, dari BMKG."
+    ],
+    [
+      "2026-12-23",
+      "Prakiraan pasang surut dan cuaca BMKG untuk Sungai Mahakam dan Muara Sungai Barito."
+    ],
+    [
+      "2026-12-23",
+      "Lima modul baru: simulasi HBA, realisasi guidance, biaya produksi, pasar pembeli, dan logistik. Produksi AADI dan HRUM serta konsesi GEMS dilengkapi."
+    ],
+    [
+      "2026-12-23",
+      "Katalis ekspor ditambahkan: delapan berita dan agenda pantauan."
+    ],
+    [
+      "2026-12-23",
+      "Menu emiten ditambahkan: delapan emiten, data sampai September 2026."
+    ],
+    [
+      "2026-12-23",
+      "Versi awal situs."
+    ]
+  ]
+}
