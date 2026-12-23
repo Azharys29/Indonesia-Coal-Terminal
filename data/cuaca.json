@@ -1,19 +1,12 @@
 {
   "asOf": "2026-12-23",
-  "taken": "23 Desember 2026, sekitar 15.45 WIB",
+  "taken": "23-12-2026 17:19 WIB",
   "title": "Cuaca tambang: Kaltim relatif kering, Sumsel paling berisiko hujan",
   "intro": "Hujan menghentikan alat berat, membuat jalan angkut licin, dan menggenangi lubang tambang terbuka. Empat provinsi ini menghasilkan sekitar sembilan dari sepuluh ton batubara Indonesia.",
   "days": [
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
+    "2026-12-25"
   ],
   "areas": [
     {
@@ -26,53 +19,18 @@
       "w": [
         [
           "Berawan",
-          25,
-          28
+          25.0,
+          28.0
         ],
         [
-          "Udara Kabur",
-          25,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          30
+          "Hujan Ringan",
+          25.0,
+          32.0
         ],
         [
           "Berawan",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          28
-        ],
-        [
-          "Berawan",
-          25,
-          29
-        ],
-        [
-          "Berawan",
-          25,
-          31
-        ],
-        [
-          "Udara Kabur",
-          25,
-          27
-        ],
-        [
-          "Udara Kabur",
-          24,
-          30
-        ],
-        [
-          "Berawan",
-          23,
-          25
+          24.0,
+          30.0
         ]
       ]
     },
@@ -86,53 +44,18 @@
       "w": [
         [
           "Berawan",
-          24,
-          27
-        ],
-        [
-          "Kabut/Asap",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          23,
-          26
-        ],
-        [
-          "Berawan",
-          24,
-          29
-        ],
-        [
-          "Udara Kabur",
-          24,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          26
+          25.0,
+          28.0
         ],
         [
           "Hujan Ringan",
-          24,
-          27
+          24.0,
+          32.0
         ],
         [
-          "Udara Kabur",
-          23,
-          24
+          "Hujan Ringan",
+          24.0,
+          30.0
         ]
       ]
     },
@@ -145,54 +68,19 @@
       "emiten": "BYAN",
       "w": [
         [
-          "Kabut/Asap",
-          22,
-          24
+          "Hujan Ringan",
+          21.0,
+          26.0
         ],
         [
-          "Kabut/Asap",
-          21,
-          29
+          "Hujan Ringan",
+          19.0,
+          32.0
         ],
         [
-          "Kabut/Asap",
-          21,
-          30
-        ],
-        [
-          "Kabut/Asap",
-          21,
-          30
-        ],
-        [
-          "Kabut/Asap",
-          21,
-          30
-        ],
-        [
-          "Berawan",
-          21,
-          30
-        ],
-        [
-          "Kabut/Asap",
-          21,
-          29
-        ],
-        [
-          "Kabut/Asap",
-          22,
-          29
-        ],
-        [
-          "Udara Kabur",
-          21,
-          26
-        ],
-        [
-          "Berawan",
-          21,
-          22
+          "Hujan Ringan",
+          19.0,
+          31.0
         ]
       ]
     },
@@ -206,53 +94,18 @@
       "w": [
         [
           "Berawan",
-          25,
-          28
-        ],
-        [
-          "Kabut/Asap",
-          24,
-          32
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          32
-        ],
-        [
-          "Berawan",
-          25,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          27
-        ],
-        [
-          "Berawan",
-          25,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          30
+          25.0,
+          26.0
         ],
         [
           "Hujan Ringan",
-          24,
-          25
+          24.0,
+          33.0
+        ],
+        [
+          "Hujan Ringan",
+          24.0,
+          31.0
         ]
       ]
     },
@@ -265,54 +118,19 @@
       "emiten": "ITMG",
       "w": [
         [
-          "Hujan Ringan",
-          25,
-          25
+          "Hujan Petir",
+          25.0,
+          26.0
         ],
         [
-          "Hujan Ringan",
-          24,
-          32
+          "Hujan Petir",
+          24.0,
+          31.0
         ],
         [
-          "Hujan Ringan",
-          23,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          23,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          25
+          "Hujan Petir",
+          23.0,
+          32.0
         ]
       ]
     },
@@ -326,53 +144,18 @@
       "w": [
         [
           "Kabut/Asap",
-          24,
-          25
-        ],
-        [
-          "Kabut/Asap",
-          23,
-          31
+          23.0,
+          25.0
         ],
         [
           "Hujan Ringan",
-          23,
-          30
-        ],
-        [
-          "Hujan Petir",
-          23,
-          30
-        ],
-        [
-          "Petir",
-          23,
-          31
-        ],
-        [
-          "Udara Kabur",
-          23,
-          29
-        ],
-        [
-          "Udara Kabur",
-          23,
-          28
+          22.0,
+          32.0
         ],
         [
           "Hujan Ringan",
-          24,
-          29
-        ],
-        [
-          "Hujan Petir",
-          23,
-          30
-        ],
-        [
-          "Udara Kabur",
-          23,
-          24
+          23.0,
+          30.0
         ]
       ]
     },
@@ -385,54 +168,19 @@
       "emiten": "",
       "w": [
         [
-          "Berawan",
-          23,
-          25
+          "Cerah Berawan",
+          23.0,
+          26.0
         ],
         [
-          "Udara Kabur",
-          23,
-          29
+          "Cerah",
+          22.0,
+          32.0
         ],
         [
-          "Udara Kabur",
-          23,
-          27
-        ],
-        [
-          "Udara Kabur",
-          23,
-          29
-        ],
-        [
-          "Udara Kabur",
-          23,
-          26
-        ],
-        [
-          "Udara Kabur",
-          23,
-          29
-        ],
-        [
-          "Berawan",
-          23,
-          26
-        ],
-        [
-          "Udara Kabur",
-          23,
-          26
-        ],
-        [
-          "Berawan",
-          24,
-          25
-        ],
-        [
-          "Berawan",
-          23,
-          24
+          "Hujan Ringan",
+          22.0,
+          29.0
         ]
       ]
     },
@@ -445,54 +193,19 @@
       "emiten": "AADI",
       "w": [
         [
-          "Hujan Petir",
-          25,
-          26
-        ],
-        [
-          "Hujan Petir",
-          24,
-          32
-        ],
-        [
-          "Hujan Petir",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Petir",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          32
-        ],
-        [
-          "Berawan",
-          24,
-          32
-        ],
-        [
           "Hujan Ringan",
-          24,
-          31
+          25.0,
+          26.0
         ],
         [
-          "Hujan Ringan",
-          24,
-          27
+          "Hujan Petir",
+          24.0,
+          33.0
         ],
         [
-          "Petir",
-          24,
-          24
+          "Hujan Petir",
+          24.0,
+          30.0
         ]
       ]
     },
@@ -505,54 +218,19 @@
       "emiten": "AADI",
       "w": [
         [
-          "Hujan Petir",
-          25,
-          26
-        ],
-        [
-          "Hujan Petir",
-          24,
-          32
-        ],
-        [
-          "Hujan Petir",
-          24,
-          32
-        ],
-        [
-          "Udara Kabur",
-          24,
-          32
-        ],
-        [
-          "Udara Kabur",
-          24,
-          32
-        ],
-        [
-          "Udara Kabur",
-          24,
-          32
-        ],
-        [
-          "Berawan",
-          24,
-          32
-        ],
-        [
           "Hujan Ringan",
-          24,
-          31
+          25.0,
+          25.0
         ],
         [
-          "Hujan Ringan",
-          24,
-          27
+          "Hujan Petir",
+          24.0,
+          33.0
         ],
         [
-          "Petir",
-          24,
-          24
+          "Hujan Petir",
+          24.0,
+          30.0
         ]
       ]
     },
@@ -565,54 +243,19 @@
       "emiten": "BUMI",
       "w": [
         [
-          "Petir",
-          25,
-          27
+          "Berawan",
+          24.0,
+          27.0
         ],
         [
           "Hujan Sedang",
-          24,
-          31
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          32
+          24.0,
+          31.0
         ],
         [
           "Hujan Petir",
-          24,
-          32
-        ],
-        [
-          "Berawan",
-          24,
-          29
-        ],
-        [
-          "Berawan",
-          24,
-          28
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          30
-        ],
-        [
-          "Petir",
-          24,
-          25
+          24.0,
+          31.0
         ]
       ]
     },
@@ -625,54 +268,19 @@
       "emiten": "GEMS",
       "w": [
         [
-          "Petir",
-          25,
-          26
-        ],
-        [
-          "Hujan Petir",
-          24,
-          32
-        ],
-        [
-          "Hujan Petir",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          32
-        ],
-        [
           "Berawan",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          25,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          29
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          31
+          25.0,
+          26.0
         ],
         [
           "Hujan Petir",
-          24,
-          28
+          24.0,
+          31.0
         ],
         [
-          "Petir",
-          24,
-          25
+          "Hujan Petir",
+          24.0,
+          30.0
         ]
       ]
     },
@@ -686,53 +294,18 @@
       "w": [
         [
           "Hujan Ringan",
-          23,
-          29
-        ],
-        [
-          "Berawan",
-          19,
-          31
-        ],
-        [
-          "Berawan",
-          20,
-          32
+          24.0,
+          27.0
         ],
         [
           "Hujan Ringan",
-          22,
-          31
+          19.0,
+          31.0
         ],
         [
           "Berawan",
-          22,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          30
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Udara Kabur",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          24
+          19.0,
+          32.0
         ]
       ]
     },
@@ -746,53 +319,18 @@
       "w": [
         [
           "Hujan Ringan",
-          23,
-          30
-        ],
-        [
-          "Berawan",
-          19,
-          31
-        ],
-        [
-          "Berawan",
-          20,
-          32
+          24.0,
+          27.0
         ],
         [
           "Hujan Ringan",
-          22,
-          30
-        ],
-        [
-          "Hujan Ringan",
-          22,
-          30
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          29
+          19.0,
+          31.0
         ],
         [
           "Berawan",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          31
-        ],
-        [
-          "Berawan",
-          24,
-          31
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          24
+          19.0,
+          31.0
         ]
       ]
     },
@@ -806,53 +344,18 @@
       "w": [
         [
           "Hujan Ringan",
-          25,
-          25
+          24.0,
+          25.0
         ],
         [
           "Hujan Ringan",
-          23,
-          32
+          23.0,
+          33.0
         ],
         [
-          "Hujan Ringan",
-          24,
-          33
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          33
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          30
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          31
-        ],
-        [
-          "Hujan Petir",
-          24,
-          31
-        ],
-        [
-          "Hujan Petir",
-          24,
-          30
-        ],
-        [
-          "Berawan",
-          24,
-          25
+          "Hujan Sedang",
+          23.0,
+          33.0
         ]
       ]
     },
@@ -866,53 +369,18 @@
       "w": [
         [
           "Hujan Ringan",
-          24,
-          25
+          23.0,
+          25.0
         ],
         [
           "Hujan Ringan",
-          23,
-          32
+          22.0,
+          33.0
         ],
         [
           "Hujan Ringan",
-          24,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          23,
-          32
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          31
-        ],
-        [
-          "Hujan Ringan",
-          23,
-          31
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          30
-        ],
-        [
-          "Hujan Ringan",
-          24,
-          30
-        ],
-        [
-          "Hujan Petir",
-          24,
-          28
-        ],
-        [
-          "Hujan Petir",
-          24,
-          24
+          23.0,
+          34.0
         ]
       ]
     }
@@ -1059,5 +527,17 @@
       "https://www.gem.wiki/Category:Coal_mines_in_Indonesia"
     ]
   ],
-  "noteProd": "Sumber produksi Kalimantan tidak menyebut tahun; 2024 disimpulkan karena cocok dengan total nasional 836 juta ton."
+  "noteProd": "Sumber produksi Kalimantan tidak menyebut tahun; 2024 disimpulkan karena cocok dengan total nasional 836 juta ton.",
+  "analysisDate": "2026-12-23T00:00:00Z",
+  "source": "BMKG Data Terbuka - Prakiraan Cuaca Kelurahan/Desa",
+  "sourceUrl": "https://www.bmkg.go.id/data/prakiraan-cuaca",
+  "aggregationMethod": "Kondisi cuaca terberat yang muncul pada seluruh jam prakiraan di desa/kelurahan yang didukung BMKG; suhu adalah rentang minimum-maksimum seluruh titik prakiraan yang tersedia. Empat dari 206 desa/kelurahan belum tersedia pada endpoint BMKG dan tidak diestimasi.",
+  "coverage": {
+    "districts": 15,
+    "villages": 202,
+    "villagesInMapping": 206,
+    "unsupportedVillages": 4,
+    "analysisDateMin": "2026-12-23T00:00:00Z",
+    "analysisDateMax": "2026-12-23T00:00:00Z"
+  }
 }
