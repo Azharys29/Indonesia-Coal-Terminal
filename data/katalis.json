@@ -1,0 +1,127 @@
+{
+  "asOf": "2026-12-23",
+  "stats": [
+    [
+      "285,5 juta ton",
+      "volume ekspor Januari–Oktober 2026 versi BPS, turun 10,9%"
+    ],
+    [
+      "US$21,4 miliar",
+      "nilai ekspor pada periode yang sama, naik 6,7%"
+    ],
+    [
+      "142,4 juta ton",
+      "ke China, Januari–November 2026 versi ESDM. India 73,1 dan Filipina 32,1 juta ton"
+    ]
+  ],
+  "statsSrc": [
+    [
+      "BPS lewat Kontan, 1 Desember 2026",
+      "https://industri.kontan.co.id/news/volume-ekspor-batubara-indonesia-turun-1091-nilainya-justru-naik"
+    ],
+    [
+      "ESDM lewat Koran Manado, 2 Desember 2026",
+      "https://www.koranmanado.co.id/ekspor-batubara-indonesia-naik"
+    ]
+  ],
+  "items": [
+    {
+      "date": "2026-12-22",
+      "title": "IEA memproyeksikan impor batubara termal India menyusut",
+      "detail": "Dari sekitar 158 juta ton tahun ini menjadi 147 juta ton pada proyeksi berikutnya. India adalah pembeli terbesar kedua.",
+      "topic": "India",
+      "volume": "turun",
+      "price": "turun",
+      "src": "BigMint",
+      "url": "https://www.bigmint.co/insights/detail/iea-global-coal-demand-to-hit-record-high-in-2026-with-china-shaping-trade-outlook-820224"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Ekspor wajib lewat Portal NADI mulai 1 Januari 2027",
+      "detail": "Eksportir harus menyampaikan kontrak dan dokumen lewat PT Danantara Sumberdaya Indonesia. Kelancaran bulan pertama menentukan jadwal pengapalan.",
+      "topic": "Kebijakan",
+      "volume": "belum jelas",
+      "price": "belum jelas",
+      "src": "Suara",
+      "url": "https://www.suara.com/bisnis/2026/12/21/160304/mulai-1-januari-2027-ekspor-batu-bara-hingga-sawit-wajib-lewat-portal-danantara"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Kuota produksi 2027 direncanakan 650–700 juta ton",
+      "detail": "Perusahaan mengajukan total 1,4 miliar ton. Kuota yang lebih ketat mengurangi ruang ekspor, tetapi menopang harga.",
+      "topic": "Kebijakan",
+      "volume": "turun",
+      "price": "naik",
+      "src": "Warta Ekonomi",
+      "url": "https://wartaekonomi.co.id/read655195/produksi-batu-bara-dibatasi-700-juta-ton-pasokan-listrik-dan-harga-jadi-taruhan"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Gangguan pasokan LNG Timur Tengah mengangkat harga batubara",
+      "detail": "Bank Dunia memperkirakan harga batubara Australia naik 25% pada 2026, lalu turun 4% per tahun pada 2027–2028.",
+      "topic": "Energi global",
+      "volume": "belum jelas",
+      "price": "naik",
+      "src": "Bank Dunia",
+      "url": "https://blogs.worldbank.org/en/opendata/middle-east-gas-disruptions-and-tight-seaborne-supply-lift-coal-"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Stok pembangkit India naik menjadi 27,3 juta ton",
+      "detail": "Stok yang lebih longgar menahan pembelian. Harga di pelabuhan India tetap stabil karena pasokan Indonesia terbatas.",
+      "topic": "India",
+      "volume": "turun",
+      "price": "belum jelas",
+      "src": "BigMint",
+      "url": "https://www.bigmint.co/insights/detail/india-portside-indonesian-thermal-coal-prices-remain-stable-power-plant-inventories-rise-817409"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Pengapalan Indonesia ke China anjlok 45% pada November",
+      "detail": "Turun menjadi 13,1 juta ton. Pembeli memakai stok sambil menunggu harga lebih rendah. Total impor batubara China turun 9%.",
+      "topic": "China",
+      "volume": "turun",
+      "price": "turun",
+      "src": "IndexBox",
+      "url": "https://www.indexbox.io/blog/china-november-coal-imports-fall-9-as-buyers-await-lower-prices/"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Pembeli China menolak klausul baru kontrak 2027",
+      "detail": "Penambang ingin klausul pengecualian bila pasokan terganggu kebijakan. Kontrak jangka panjang berisiko tertunda.",
+      "topic": "China",
+      "volume": "turun",
+      "price": "belum jelas",
+      "src": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261111124410-85-1425831/china-tolak-klausul-pasokan-batu-bara-dari-indonesia"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Kekeringan El Niño menghambat tongkang di sungai",
+      "detail": "Muka air rendah mengurangi volume yang bisa diangkut dari tambang ke pelabuhan muat.",
+      "topic": "Cuaca",
+      "volume": "turun",
+      "price": "naik",
+      "src": "Reuters lewat Mining.com",
+      "url": "https://www.mining.com/web/op-ed-chinas-steady-thermal-coal-imports-mask-supply-shifts-amid-el-nino"
+    }
+  ],
+  "watch": [
+    [
+      "1 Januari 2027",
+      "Ekspor satu pintu berlaku penuh, HBA Januari periode I"
+    ],
+    [
+      "5 Januari 2027",
+      "Rilis harga komoditas Bank Dunia"
+    ],
+    [
+      "15 Januari 2027",
+      "HBA Januari periode II"
+    ],
+    [
+      "Belum terjadwal",
+      "Persetujuan RKAB 2027 per perusahaan"
+    ]
+  ]
+}
