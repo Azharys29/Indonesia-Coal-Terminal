@@ -56,3 +56,18 @@ Pembaruan otomatis per modul belum diaktifkan karena setiap sumber memiliki meto
 3. Integrasikan seri harga World Bank dengan definisi dan frekuensi yang cocok dengan grafik dashboard.
 4. Pertahankan HBA, emiten, berita, dan data tahunan sebagai pembaruan terkurasi sampai sumber primer menyediakan jalur otomatis yang dapat diverifikasi.
 5. Setelah masing-masing adapter lolos pengujian, baru aktifkan penulisan JSON otomatis dan tampilkan timestamp sumber di dashboard.
+
+
+## Implementasi detail ekspor BPS menurut negara tujuan dan HS (23 Desember 2026)
+
+- `scripts/test_bps_dataexim.py` dan workflow `.github/workflows/test-bps-dataexim.yml` dipakai untuk menguji endpoint sebelum integrasi. Pengujian menemukan bahwa query HS 4 digit `2701` dan query chapter 27 hanya memberi data agregat yang tidak cocok untuk analisis pos HS spesifik. Query BTKI 8 digit yang teruji mengembalikan data.
+- `scripts/update_bps_trade.py` mengambil ekspor bulanan (`sumber=1`, `periode=1`, `jenishs=2`) untuk 2024–2026 pada tiga pos:
+  - `27011100` — antrasit;
+  - `27011210` — batubara bituminus coking coal;
+  - `27011290` — batubara bituminus selain coking coal.
+- Snapshot `data/bps-destinasi.json` memuat agregasi menurut negara tujuan, bulan, pelabuhan, dan kode HS. Nilai ekspor dalam US$ dan berat bersih dalam kg. Data per pelabuhan dijumlahkan untuk memperoleh agregat negara-bulan dan negara-tahun; pangsa negara hanya dihitung dari tiga pos HS yang dicakup.
+- Uji produksi pertama berhasil mengambil 1.385 record, menjadi 52 baris negara-tahun dan 397 baris negara-bulan. Periode terbaru yang memiliki data adalah Oktober 2026. Workflow lolos validasi 67/67 pemeriksaan.
+- Ringkasan 2026 sampai periode terakhir yang tersedia untuk tiga pos HS tersebut: nilai ekspor US$4,83 miliar dan berat bersih 44,68 juta ton. Tiga negara tujuan teratas menurut nilai: Jepang US$1,79 miliar; Tiongkok US$1,26 miliar; Vietnam US$546,26 juta.
+- **Cakupan parsial:** pos HS 27011900 dan 27012000 tidak mengembalikan daftar data pada pengujian pertama sehingga tidak dimasukkan. Angka ini bukan total ekspor batubara nasional atau seluruh Bab 27 dan tidak boleh disajikan sebagai total ekspor nasional. Bulan tanpa record tidak ditampilkan dan tidak diartikan sebagai nol; kelengkapan bulan dapat berbeda antarpos HS. Seri BPS dataexim juga tidak boleh dijumlahkan dengan tabel BPS 2324/2323 karena cakupan dan struktur agregasinya berbeda.
+- Workflow `.github/workflows/update-bps-trade.yml` dapat dijalankan manual dan dijadwalkan setiap tanggal 27 pukul 09.30 WIB. Secret tetap `INDONESIA_COAL_TERMINAL`; API key tidak masuk ke kode atau JSON publik. Atribusi wajib ditampilkan: **Layanan ini menggunakan API Badan Pusat Statistik (BPS).**
+- Referensi klasifikasi: BTKI 2022 / Bea Cukai, https://www.beacukai.go.id/btki-dan-tarif. Ketentuan penggunaan WebAPI BPS: https://webapi.bps.go.id/developer/.
