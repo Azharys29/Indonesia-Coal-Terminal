@@ -1,67 +1,72 @@
 #!/usr/bin/env python3
-"""Diagnostic-only probe for the official BPS foreign-trade endpoint (no public data write)."""
+"""Diagnostic-only coverage probe for official BPS coal-related export HS codes."""
 from __future__ import annotations
-import json, os, sys, time
+import json, os, time
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 KEY = os.environ.get("INDONESIA_COAL_TERMINAL", "").strip()
 BASE = "https://webapi.bps.go.id/v1/api/dataexim"
+# Core coal and coal-related BTKI 2022 lines cited in the 2026 export-control schedule.
+CODES = {
+    "27011100": "Antrasit",
+    "27011210": "Batubara bituminus — batu bara bahan bakar (deskripsi ketentuan ekspor 2026)",
+    "27011290": "Batubara bituminus — lainnya",
+    "27011900": "Batubara lainnya",
+    "27012000": "Briket dan bahan bakar padat dari batubara",
+    "27021000": "Lignit, tidak diaglomerasi",
+    "27022000": "Lignit diaglomerasi",
+    "27030010": "Gambut, dipadatkan atau tidak, tidak diaglomerasi",
+    "27030020": "Gambut diaglomerasi",
+}
+YEARS = ("2024", "2025", "2026")
 
-def probe(year: str, hs_code: str, hs_type: str) -> dict:
-    # BPS dataexim: export=1, HS full-code classification=2 or chapter=1, monthly=1.
-    url = f"{BASE}/sumber/1/kodehs/{hs_code}/jenishs/{hs_type}/tahun/{year}/periode/1/key/{KEY}/"
+def probe(year: str, code: str) -> dict:
+    url = f"{BASE}/sumber/1/kodehs/{code}/jenishs/2/tahun/{year}/periode/1/key/{quote(KEY, safe='')}/"
     req = Request(url, headers={"User-Agent":"Indonesia-Coal-Terminal/1.0","Accept":"application/json"})
-    with urlopen(req, timeout=60) as response:
-        body = response.read().decode("utf-8-sig")
-    payload = json.loads(body)
-    if not isinstance(payload, dict):
-        raise RuntimeError(f"{year}: unexpected response root")
-    if payload.get("status") != "OK":
-        raise RuntimeError(f"{year}: BPS status={payload.get('status')}; message={payload.get('message') or payload.get('error') or 'no detail'}")
-    rows = payload.get("data")
-    if not isinstance(rows, list):
-        raise RuntimeError(f"{year}: data field is not a list; availability={payload.get('data-availability')}")
-    # Summarize schema and data shape only; never print the API key or full response.
-    fields = sorted({k for row in rows if isinstance(row, dict) for k in row})
-    countries = sorted({str(row.get("ctr","")).strip() for row in rows if isinstance(row, dict) and row.get("ctr")})
-    months = sorted({str(row.get("bulan","")).strip() for row in rows if isinstance(row, dict) and row.get("bulan")})
-    codes = sorted({str(row.get("kodehs","")).strip() for row in rows if isinstance(row, dict) and row.get("kodehs")})
-    totals = {
-        "valueUSD": round(sum(float(r.get("value") or 0) for r in rows if isinstance(r,dict)), 2),
-        "netWeightKg": round(sum(float(r.get("netweight") or 0) for r in rows if isinstance(r,dict)), 2),
-    }
-    return {
-        "year": year, "availability": payload.get("data-availability"),
-        "records": len(rows), "fields": fields, "countryCount": len(countries),
-        "countrySamples": countries[:8], "monthLabels": months[:12],
-        "hsCodeSamples": codes[:4], "aggregateCheck": totals,
-        "metadataFields": sorted((payload.get("metadata") or {}).keys()) if isinstance(payload.get("metadata"),dict) else [],
-    }
+    try:
+        with urlopen(req, timeout=60) as response:
+            payload = json.loads(response.read().decode("utf-8-sig"))
+        if not isinstance(payload, dict):
+            return {"year":year,"hsCode":code,"availability":"unexpected_response","records":0}
+        rows = payload.get("data")
+        if not isinstance(rows, list):
+            rows = []
+        countries = sorted({str(row.get("ctr","")).strip() for row in rows if isinstance(row,dict) and row.get("ctr")})
+        months = sorted({str(row.get("bulan","")).strip() for row in rows if isinstance(row,dict) and row.get("bulan")})
+        codes = sorted({str(row.get("kodehs","")).strip() for row in rows if isinstance(row,dict) and row.get("kodehs")})
+        return {
+            "year":year,"hsCode":code,"description":CODES[code],
+            "status":payload.get("status"),"availability":payload.get("data-availability"),
+            "records":len(rows),"countryCount":len(countries),"countries":countries,
+            "monthCount":len(months),"months":months,"hsCodeSamples":codes[:3],
+            "valueUSD":round(sum(float(r.get("value") or 0) for r in rows if isinstance(r,dict)),2),
+            "netWeightKg":round(sum(float(r.get("netweight") or 0) for r in rows if isinstance(r,dict)),2),
+        }
+    except HTTPError as exc:
+        detail=exc.read().decode("utf-8","replace")[:160]
+        return {"year":year,"hsCode":code,"description":CODES[code],"availability":f"http_{exc.code}","records":0,"detail":detail}
+    except (URLError, TimeoutError, ValueError) as exc:
+        return {"year":year,"hsCode":code,"description":CODES[code],"availability":"request_error","records":0,"detail":f"{type(exc).__name__}: {str(exc)[:160]}"}
 
 def main():
     if not KEY:
         raise SystemExit("Secret INDONESIA_COAL_TERMINAL tidak ditemukan.")
-    results = []
-    # Test the three coal subheadings that returned records in 2024 across 2024-2026.
-    cases = [(year, code, "2") for year in ("2024","2025","2026") for code in ("27011100","27011210","27011290")]
-    for year, hs_code, hs_type in cases:
-        try:
-            result = probe(year, hs_code, hs_type)
-            result["hsQuery"] = hs_code
-            result["hsType"] = hs_type
+    results=[]
+    for year in YEARS:
+        for code in CODES:
+            result=probe(year,code)
             results.append(result)
-        except HTTPError as exc:
-            detail = exc.read().decode("utf-8","replace")[:240]
-            raise RuntimeError(f"BPS dataexim HTTP {exc.code} untuk {year}: {detail}") from exc
-        except (URLError, TimeoutError, ValueError) as exc:
-            raise RuntimeError(f"BPS dataexim gagal untuk {year}: {type(exc).__name__}: {str(exc)[:240]}") from exc
-        time.sleep(1)
-    print(json.dumps({"endpoint": BASE, "query": {"sumber":1,"kodehs":"BTKI 2022 coal subheadings (8 digits)","jenishs":"2","periode":1}, "results":results}, ensure_ascii=False, indent=2))
+            print(f"{year} | {code} | {result.get('availability')} | records={result.get('records')} | countries={result.get('countryCount',0)} | months={result.get('monthCount',0)}")
+            time.sleep(1)
+    report={
+        "endpoint":BASE,
+        "query":{"sumber":1,"jenishs":2,"periode":1,"years":list(YEARS)},
+        "classificationNote":"BTKI 2022 and the 2026 Indonesian export-control schedule; descriptions are operational labels and should be reconciled against the legally effective tariff nomenclature before formal customs use.",
+        "results":results,
+    }
+    print(json.dumps(report,ensure_ascii=False,indent=2))
 
-if __name__ == "__main__":
-    try:
-        main()
-    except Exception as exc:
-        print(f"ERROR | {type(exc).__name__}: {exc}", file=sys.stderr)
-        raise
+if __name__=="__main__":
+    main()
