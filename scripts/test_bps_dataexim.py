@@ -11,7 +11,7 @@ BASE = "https://webapi.bps.go.id/v1/api/dataexim"
 # Core coal and coal-related BTKI 2022 lines cited in the 2026 export-control schedule.
 CODES = {
     "27011100": "Antrasit",
-    "27011210": "Batubara bituminus — batu bara bahan bakar (deskripsi ketentuan ekspor 2026)",
+    "27011210": "Batubara bituminus — coking coal (uraian API BPS)",
     "27011290": "Batubara bituminus — lainnya",
     "27011900": "Batubara lainnya",
     "27012000": "Briket dan bahan bakar padat dari batubara",
