@@ -135,7 +135,7 @@ def main():
         "fetchedAt":datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "units":{"value":"US$","netWeight":"kg"},
         "definition":"Nilai ekspor dalam US$ dan berat bersih dalam kg, diagregasi dari data BPS menurut negara tujuan, kode HS, pelabuhan keluar, dan bulan transaksi.",
-        "coverageNote":"Cakupan hanya tiga pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, dan 27011290. Ini bukan keseluruhan ekspor batubara/Bab 27. Pos lain yang tidak tersedia dari API tidak diisi nol dan tidak dimasukkan. Pangsa negara dihitung hanya terhadap tiga pos yang tercakup.",
+        "coverageNote":"Cakupan hanya tiga pos BTKI 8 digit yang berhasil dikembalikan API: 27011100, 27011210, dan 27011290. Ini bukan keseluruhan ekspor batubara/Bab 27. Pos lain yang tidak tersedia dari API tidak diisi nol dan tidak dimasukkan. Bulan tanpa record tidak ditampilkan dan tidak diartikan sebagai ekspor nol; cakupan bulan dapat berbeda antarpos HS. Pangsa negara dihitung hanya terhadap tiga pos yang tercakup.",
         "totalsByYear":totals_by_year,
         "hsBreakdown":hs_breakdown,
         "destinations":destinations,
