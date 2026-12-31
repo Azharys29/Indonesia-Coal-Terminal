@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-29",
-  "taken": "29-12-2026 09:38 WIB",
+  "asOf": "2026-12-31",
+  "taken": "31-12-2026 07:38 WIB",
   "title": "Cuaca tambang: Kaltim relatif kering, Sumsel paling berisiko hujan",
   "intro": "Hujan menghentikan alat berat, membuat jalan angkut licin, dan menggenangi lubang tambang terbuka. Empat provinsi ini menghasilkan sekitar sembilan dari sepuluh ton batubara Indonesia.",
   "days": [
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
   ],
   "areas": [
     {
@@ -18,17 +18,17 @@
       "emiten": "BUMI",
       "w": [
         [
-          "Berawan",
-          25.0,
-          29.0
-        ],
-        [
-          "Cerah Berawan",
-          24.0,
+          "Hujan Ringan",
+          26.0,
           31.0
         ],
         [
-          "Berawan",
+          "Hujan Ringan",
+          24.0,
+          30.0
+        ],
+        [
+          "Hujan Ringan",
           24.0,
           30.0
         ]
@@ -43,19 +43,19 @@
       "emiten": "BUMI",
       "w": [
         [
-          "Berawan",
+          "Hujan Ringan",
+          25.0,
+          31.0
+        ],
+        [
+          "Hujan Ringan",
           24.0,
-          29.0
+          30.0
         ],
         [
-          "Berawan",
+          "Hujan Ringan",
           23.0,
-          31.0
-        ],
-        [
-          "Berawan",
-          23.0,
-          31.0
+          30.0
         ]
       ]
     },
@@ -69,18 +69,18 @@
       "w": [
         [
           "Hujan Ringan",
-          21.0,
-          30.0
+          22.0,
+          32.0
+        ],
+        [
+          "Hujan Ringan",
+          20.0,
+          31.0
         ],
         [
           "Hujan Ringan",
           19.0,
-          32.0
-        ],
-        [
-          "Hujan Petir",
-          19.0,
-          31.0
+          30.0
         ]
       ]
     },
@@ -93,19 +93,19 @@
       "emiten": "HRUM",
       "w": [
         [
-          "Hujan Ringan",
-          25.0,
+          "Berawan",
+          27.0,
           31.0
         ],
         [
           "Hujan Ringan",
-          24.0,
-          31.0
+          23.0,
+          30.0
         ],
         [
-          "Petir",
-          24.0,
-          31.0
+          "Hujan Ringan",
+          23.0,
+          30.0
         ]
       ]
     },
@@ -118,19 +118,19 @@
       "emiten": "ITMG",
       "w": [
         [
-          "Berawan",
+          "Hujan Ringan",
           25.0,
+          33.0
+        ],
+        [
+          "Hujan Ringan",
+          24.0,
           30.0
         ],
         [
-          "Petir",
-          24.0,
-          32.0
-        ],
-        [
-          "Hujan Petir",
+          "Hujan Ringan",
           23.0,
-          32.0
+          30.0
         ]
       ]
     },
@@ -143,19 +143,19 @@
       "emiten": "INDY",
       "w": [
         [
-          "Hujan Sedang",
+          "Hujan Ringan",
           23.0,
           30.0
         ],
         [
-          "Petir",
+          "Hujan Ringan",
           22.0,
-          30.0
+          27.0
         ],
         [
-          "Hujan Petir",
+          "Hujan Ringan",
           22.0,
-          30.0
+          28.0
         ]
       ]
     },
@@ -170,17 +170,17 @@
         [
           "Hujan Ringan",
           23.0,
-          28.0
+          31.0
         ],
         [
           "Hujan Ringan",
           22.0,
-          30.0
+          29.0
         ],
         [
-          "Petir",
+          "Berawan",
           22.0,
-          31.0
+          30.0
         ]
       ]
     },
@@ -193,19 +193,19 @@
       "emiten": "AADI",
       "w": [
         [
-          "Petir",
+          "Hujan Petir",
           25.0,
           32.0
         ],
         [
-          "Hujan Petir",
+          "Hujan Sedang",
           24.0,
-          32.0
+          29.0
         ],
         [
-          "Hujan Petir",
+          "Hujan Ringan",
           24.0,
-          32.0
+          30.0
         ]
       ]
     },
@@ -218,19 +218,19 @@
       "emiten": "AADI",
       "w": [
         [
-          "Petir",
+          "Hujan Petir",
           25.0,
-          32.0
-        ],
-        [
-          "Hujan Petir",
-          24.0,
-          33.0
-        ],
-        [
-          "Hujan Petir",
-          24.0,
           31.0
+        ],
+        [
+          "Hujan Sedang",
+          24.0,
+          30.0
+        ],
+        [
+          "Hujan Ringan",
+          24.0,
+          29.0
         ]
       ]
     },
@@ -243,19 +243,19 @@
       "emiten": "BUMI",
       "w": [
         [
-          "Hujan Petir",
+          "Hujan Ringan",
           24.0,
           32.0
         ],
         [
           "Hujan Ringan",
           23.0,
-          32.0
+          29.0
         ],
         [
           "Hujan Ringan",
           23.0,
-          31.0
+          30.0
         ]
       ]
     },
@@ -268,14 +268,14 @@
       "emiten": "GEMS",
       "w": [
         [
-          "Hujan Petir",
-          24.0,
-          33.0
-        ],
-        [
-          "Petir",
+          "Hujan Sedang",
           24.0,
           31.0
+        ],
+        [
+          "Hujan Sedang",
+          24.0,
+          28.0
         ],
         [
           "Hujan Ringan",
@@ -295,12 +295,12 @@
         [
           "Hujan Ringan",
           24.0,
-          32.0
+          36.0
         ],
         [
           "Hujan Ringan",
           24.0,
-          31.0
+          35.0
         ],
         [
           "Hujan Ringan",
@@ -320,17 +320,17 @@
         [
           "Hujan Ringan",
           24.0,
-          32.0
-        ],
-        [
-          "Hujan Ringan",
-          24.0,
-          30.0
+          36.0
         ],
         [
           "Hujan Ringan",
           23.0,
-          30.0
+          35.0
+        ],
+        [
+          "Hujan Ringan",
+          23.0,
+          31.0
         ]
       ]
     },
@@ -344,18 +344,18 @@
       "w": [
         [
           "Hujan Ringan",
-          25.0,
-          30.0
+          24.0,
+          33.0
         ],
         [
           "Hujan Ringan",
           24.0,
-          32.0
+          31.0
         ],
         [
-          "Hujan Ringan",
+          "Cerah Berawan",
           23.0,
-          32.0
+          31.0
         ]
       ]
     },
@@ -369,18 +369,18 @@
       "w": [
         [
           "Hujan Ringan",
-          24.0,
-          30.0
+          23.0,
+          33.0
         ],
         [
           "Hujan Ringan",
           23.0,
-          32.0
+          30.0
         ],
         [
           "Hujan Ringan",
           22.0,
-          32.0
+          29.0
         ]
       ]
     }
@@ -528,7 +528,7 @@
     ]
   ],
   "noteProd": "Sumber produksi Kalimantan tidak menyebut tahun; 2024 disimpulkan karena cocok dengan total nasional 836 juta ton.",
-  "analysisDate": "2026-12-29T00:00:00Z",
+  "analysisDate": "2026-12-30T12:00:00Z",
   "source": "BMKG Data Terbuka - Prakiraan Cuaca Kelurahan/Desa",
   "sourceUrl": "https://www.bmkg.go.id/data/prakiraan-cuaca",
   "aggregationMethod": "Kondisi cuaca terberat yang muncul pada seluruh jam prakiraan di desa/kelurahan yang didukung BMKG; suhu adalah rentang minimum-maksimum seluruh titik prakiraan yang tersedia. Empat dari 206 desa/kelurahan belum tersedia pada endpoint BMKG dan tidak diestimasi.",
@@ -537,7 +537,7 @@
     "villages": 202,
     "villagesInMapping": 206,
     "unsupportedVillages": 4,
-    "analysisDateMin": "2026-12-29T00:00:00Z",
-    "analysisDateMax": "2026-12-29T00:00:00Z"
+    "analysisDateMin": "2026-12-30T12:00:00Z",
+    "analysisDateMax": "2026-12-30T12:00:00Z"
   }
 }
